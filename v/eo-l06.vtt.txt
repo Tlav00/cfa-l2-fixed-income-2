@@ -1,0 +1,297 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.074
+Valuing a bond with an option in a tree comes down to five steps.
+
+2
+00:00:04.074 --> 00:00:06.324
+Do them in the same order every time.
+
+3
+00:00:06.944 --> 00:00:10.979
+One, write the cash flows, and note the exercise dates and price.
+
+4
+00:00:10.979 --> 00:00:15.944
+Mortlake's other bond pays three and a quarter percent, so three point two five,
+
+5
+00:00:15.944 --> 00:00:19.731
+three point two five, and a hundred and three point two five.
+
+6
+00:00:19.731 --> 00:00:22.958
+It's putable at par at the end of years one and two.
+
+7
+00:00:23.578 --> 00:00:28.725
+Two, the last column: a hundred plus the coupon, divided by one plus the rate.
+
+8
+00:00:28.725 --> 00:00:31.695
+Then apply the rule if it's an exercise date.
+
+9
+00:00:32.315 --> 00:00:36.561
+Three, step back: average the two values, add the coupon, divide.
+
+10
+00:00:36.561 --> 00:00:39.239
+Always average the values after the rule.
+
+11
+00:00:39.859 --> 00:00:42.490
+Four, apply the rule at each exercise node.
+
+12
+00:00:42.490 --> 00:00:46.651
+And five, the option is worth the difference from the straight bond,
+
+13
+00:00:46.651 --> 00:00:49.159
+valued in the same tree without the rule.
+
+14
+00:00:50.529 --> 00:00:52.822
+Here's the putable bond in the same tree.
+
+15
+00:00:53.442 --> 00:00:53.988
+Year two.
+
+16
+00:00:53.988 --> 00:00:57.021
+A hundred and three point two five over each rate.
+
+17
+00:00:57.021 --> 00:00:59.934
+At the top, ninety-eight point one four one two.
+
+18
+00:00:59.934 --> 00:01:04.605
+That's below the put price, so Hana's client puts it back and gets a hundred.
+
+19
+00:01:05.225 --> 00:01:08.222
+In the middle, ninety-nine point one eight eight three.
+
+20
+00:01:08.222 --> 00:01:10.292
+Also below a hundred, so it's put too.
+
+21
+00:01:10.912 --> 00:01:13.308
+At the bottom, a hundred point oh two eight.
+
+22
+00:01:13.308 --> 00:01:15.432
+That's above a hundred, so you keep it.
+
+23
+00:01:16.052 --> 00:01:17.390
+Year one, upper node.
+
+24
+00:01:17.390 --> 00:01:19.873
+Both values to the right are a hundred.
+
+25
+00:01:19.873 --> 00:01:22.676
+Average a hundred, add three point two five,
+
+26
+00:01:22.676 --> 00:01:25.541
+divide by one point oh three eight two seven.
+
+27
+00:01:25.541 --> 00:01:28.025
+Ninety-nine point four four four three.
+
+28
+00:01:28.025 --> 00:01:30.254
+Below a hundred, so it's put again.
+
+29
+00:01:30.874 --> 00:01:34.911
+Lower node: average a hundred and a hundred point oh two eight,
+
+30
+00:01:34.911 --> 00:01:39.653
+add three point two five, and divide by one point oh three oh one oh four.
+
+31
+00:01:39.653 --> 00:01:41.767
+A hundred point two four six two.
+
+32
+00:01:41.767 --> 00:01:42.280
+Keep it.
+
+33
+00:01:42.900 --> 00:01:47.003
+Today: average a hundred and a hundred point two four six two,
+
+34
+00:01:47.003 --> 00:01:50.180
+add the coupon, divide by one point oh two four.
+
+35
+00:01:50.180 --> 00:01:52.497
+A hundred point nine five oh three.
+
+36
+00:01:53.117 --> 00:01:57.587
+The straight bond in the same tree is ninety-nine point eight five eight six.
+
+37
+00:01:57.587 --> 00:01:59.793
+So the put is worth one point oh nine.
+
+38
+00:02:01.163 --> 00:02:01.965
+Side by side.
+
+39
+00:02:01.965 --> 00:02:06.590
+The four percent callable bond is worth a hundred and one point three five,
+
+40
+00:02:06.590 --> 00:02:09.796
+against a hundred and one point nine eight straight.
+
+41
+00:02:09.796 --> 00:02:12.324
+The call is worth nought point six three.
+
+42
+00:02:12.944 --> 00:02:16.760
+The three and a quarter percent putable bond is worth a hundred
+
+43
+00:02:16.760 --> 00:02:20.516
+point nine five, against ninety-nine point eight six straight.
+
+44
+00:02:20.516 --> 00:02:22.636
+The put is worth one point oh nine.
+
+45
+00:02:23.256 --> 00:02:25.304
+Notice where each option is used.
+
+46
+00:02:25.304 --> 00:02:27.972
+The call is used at the bottom of the tree,
+
+47
+00:02:27.972 --> 00:02:30.951
+where rates are low and the bond is worth a lot.
+
+48
+00:02:30.951 --> 00:02:33.061
+The issuer pays a hundred instead.
+
+49
+00:02:33.681 --> 00:02:38.136
+The put is used at the top, where rates are high and the bond is worth little.
+
+50
+00:02:38.136 --> 00:02:39.678
+You take a hundred instead.
+
+51
+00:02:40.298 --> 00:02:43.677
+And a quick check for any answer: a callable bond is worth
+
+52
+00:02:43.677 --> 00:02:47.114
+no more than the straight bond, and a putable bond no less.
+
+53
+00:02:48.484 --> 00:02:49.119
+Your turn.
+
+54
+00:02:49.119 --> 00:02:52.231
+Same tree, same three and a quarter percent bond,
+
+55
+00:02:52.231 --> 00:02:55.089
+but now it's putable at par at year two only.
+
+56
+00:02:55.089 --> 00:02:56.105
+What's it worth?
+
+57
+00:03:12.245 --> 00:03:14.102
+Year two is exactly as before.
+
+58
+00:03:14.102 --> 00:03:18.375
+At year one there's no put, so the upper node keeps ninety-nine point
+
+59
+00:03:18.375 --> 00:03:22.957
+four four four three, and the lower node a hundred point two four six two.
+
+60
+00:03:23.577 --> 00:03:29.178
+Today: average those two, add three point two five, divide by one point oh two four.
+
+61
+00:03:29.178 --> 00:03:30.911
+A hundred point six eight.
+
+62
+00:03:31.531 --> 00:03:32.954
+That's less than before.
+
+63
+00:03:32.954 --> 00:03:36.037
+With one exercise date fewer, the put is worth less:
+
+64
+00:03:36.037 --> 00:03:39.120
+nought point eight two instead of one point oh nine.
+
+65
+00:03:40.490 --> 00:03:41.046
+To recap.
+
+66
+00:03:41.046 --> 00:03:44.445
+Five steps, in the same order: cash flows, last column,
+
+67
+00:03:44.445 --> 00:03:47.597
+step back, apply the rule, and take the difference.
+
+68
+00:03:48.217 --> 00:03:51.987
+For a putable bond, take the higher of the put price and the value.
+
+69
+00:03:51.987 --> 00:03:53.844
+It's used at the top of the tree.
+
+70
+00:03:54.464 --> 00:03:58.065
+For a callable bond, the lower of the call price and the value.
+
+71
+00:03:58.065 --> 00:03:59.436
+It's used at the bottom.
+
+72
+00:04:00.056 --> 00:04:03.860
+Mortlake's putable bond is worth a hundred point nine five,
+
+73
+00:04:03.860 --> 00:04:06.117
+with a put worth one point oh nine.
+
+74
+00:04:06.117 --> 00:04:10.243
+Next up: the option-adjusted spread, for bonds that can default.

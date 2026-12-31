@@ -1,0 +1,373 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.310
+A plain floating-rate bond pays the one-year rate,
+
+2
+00:00:03.310 --> 00:00:06.499
+set at the start of each year and paid at the end.
+
+3
+00:00:06.499 --> 00:00:10.390
+With no margin and no default risk, it's worth exactly par at
+
+4
+00:00:10.390 --> 00:00:14.409
+every reset date, because its coupon always matches the market.
+
+5
+00:00:15.029 --> 00:00:16.831
+A capped floater has a ceiling.
+
+6
+00:00:16.831 --> 00:00:19.622
+The coupon is the lower of the rate and the cap.
+
+7
+00:00:19.622 --> 00:00:22.122
+That protects the issuer if rates shoot up.
+
+8
+00:00:22.122 --> 00:00:24.505
+You've effectively sold the issuer a cap,
+
+9
+00:00:24.505 --> 00:00:28.167
+so the capped floater is worth the plain floater minus the cap.
+
+10
+00:00:28.787 --> 00:00:30.559
+A floored floater has a floor.
+
+11
+00:00:30.559 --> 00:00:33.571
+The coupon is the higher of the rate and the floor.
+
+12
+00:00:33.571 --> 00:00:35.696
+That protects you if rates collapse.
+
+13
+00:00:35.696 --> 00:00:39.239
+You own the floor, so it's the plain floater plus the floor.
+
+14
+00:00:39.859 --> 00:00:42.820
+It's like a tracker mortgage with a cap on the rate.
+
+15
+00:00:42.820 --> 00:00:45.951
+If rates shoot up, the borrower's payments stop rising.
+
+16
+00:00:47.321 --> 00:00:49.812
+In the tree, the only change is the coupon.
+
+17
+00:00:50.432 --> 00:00:53.784
+At each node, the value is the coupon set at that node,
+
+18
+00:00:53.784 --> 00:00:58.721
+plus the average of the next two values, all divided by one plus the node's rate.
+
+19
+00:00:59.341 --> 00:01:01.984
+The coupon paid at the end of the year is set by
+
+20
+00:01:01.984 --> 00:01:04.791
+the rate at the start, the node you're standing on.
+
+21
+00:01:04.791 --> 00:01:09.030
+For a capped floater, it's a hundred times the lower of the rate and the cap.
+
+22
+00:01:09.030 --> 00:01:12.334
+For a floored floater, the higher of the rate and the floor.
+
+23
+00:01:12.954 --> 00:01:15.858
+And you always discount at the node's actual rate.
+
+24
+00:01:15.858 --> 00:01:17.949
+Never at the capped or floored rate.
+
+25
+00:01:17.949 --> 00:01:19.343
+That's the classic slip.
+
+26
+00:01:19.963 --> 00:01:22.794
+At the last nodes, the two values to the right are
+
+27
+00:01:22.794 --> 00:01:25.569
+just a hundred, the principal repaid at maturity.
+
+28
+00:01:26.939 --> 00:01:30.575
+Here's a three-year Mortlake floater paying the one-year rate,
+
+29
+00:01:30.575 --> 00:01:33.917
+capped at three point seven five percent, in Hana's tree.
+
+30
+00:01:34.537 --> 00:01:35.116
+Year two.
+
+31
+00:01:35.116 --> 00:01:38.395
+At the top, the rate is five point two one percent,
+
+32
+00:01:38.395 --> 00:01:41.609
+so the coupon is capped at three point seven five.
+
+33
+00:01:41.609 --> 00:01:46.174
+A hundred and three point seven five, discounted at the node's own rate
+
+34
+00:01:46.174 --> 00:01:50.995
+of five point two oh five six percent: ninety-eight point six one six four.
+
+35
+00:01:51.615 --> 00:01:55.381
+In the middle, four point oh nine percent, also above the cap.
+
+36
+00:01:55.381 --> 00:01:57.689
+Ninety-nine point six six eight seven.
+
+37
+00:01:58.309 --> 00:02:01.793
+At the bottom, the rate is below the cap, so it pays the full
+
+38
+00:02:01.793 --> 00:02:05.219
+rate and it's worth exactly a hundred, like a plain floater.
+
+39
+00:02:05.839 --> 00:02:07.190
+Year one, upper node.
+
+40
+00:02:07.190 --> 00:02:10.020
+The rate is three point eight three percent,
+
+41
+00:02:10.020 --> 00:02:13.557
+above the cap, so the coupon is three point seven five.
+
+42
+00:02:13.557 --> 00:02:16.258
+Add the average of the next two values and
+
+43
+00:02:16.258 --> 00:02:19.152
+divide by one point oh three eight two seven.
+
+44
+00:02:19.152 --> 00:02:20.759
+Ninety-nine point one oh.
+
+45
+00:02:21.379 --> 00:02:25.545
+Lower node: below the cap, so the coupon is three point oh one oh four.
+
+46
+00:02:25.545 --> 00:02:27.834
+Ninety-nine point eight three nine two.
+
+47
+00:02:28.454 --> 00:02:32.445
+Today, the rate is two point four percent, well below the cap.
+
+48
+00:02:32.445 --> 00:02:36.694
+Two point four plus the average, divided by one point oh two four.
+
+49
+00:02:36.694 --> 00:02:38.819
+Ninety-nine point four eight two.
+
+50
+00:02:39.439 --> 00:02:41.676
+A plain floater would be worth a hundred,
+
+51
+00:02:41.676 --> 00:02:44.296
+so the cap is worth nought point five one eight.
+
+52
+00:02:44.296 --> 00:02:46.260
+That's what you've given the issuer.
+
+53
+00:02:47.630 --> 00:02:51.098
+Now the same floater with a three and a half percent floor instead.
+
+54
+00:02:51.718 --> 00:02:55.902
+The floor only matters where the rate is below three and a half percent:
+
+55
+00:02:55.902 --> 00:02:59.854
+the bottom node at year two, the bottom node at year one, and today.
+
+56
+00:02:59.854 --> 00:03:03.108
+Each pays three point five oh instead of the lower rate.
+
+57
+00:03:03.728 --> 00:03:08.081
+Everywhere else the coupon is the rate itself, and the floater is worth a hundred.
+
+58
+00:03:08.701 --> 00:03:13.392
+Working back the same way, it's worth a hundred and one point three seven oh three.
+
+59
+00:03:13.392 --> 00:03:15.879
+So the floor is worth one point three seven.
+
+60
+00:03:16.499 --> 00:03:18.297
+Notice where each one pays off.
+
+61
+00:03:18.297 --> 00:03:21.892
+The floor pays at the bottom of the tree, where rates are low.
+
+62
+00:03:21.892 --> 00:03:24.154
+The cap at the top, where they're high.
+
+63
+00:03:25.524 --> 00:03:26.512
+What moves them?
+
+64
+00:03:26.512 --> 00:03:31.389
+Higher volatility makes both the cap and the floor worth more, like any option.
+
+65
+00:03:31.389 --> 00:03:34.785
+So a capped floater falls, and a floored floater rises.
+
+66
+00:03:35.405 --> 00:03:38.307
+If rates rise, the cap is more likely to bite,
+
+67
+00:03:38.307 --> 00:03:41.335
+so it gains value, and the capped floater loses.
+
+68
+00:03:41.335 --> 00:03:42.722
+The floor loses value.
+
+69
+00:03:43.342 --> 00:03:44.834
+If rates fall, the reverse.
+
+70
+00:03:45.454 --> 00:03:49.157
+And a floater with both a cap and a floor is called a collared floater.
+
+71
+00:03:50.527 --> 00:03:51.100
+Your turn.
+
+72
+00:03:51.100 --> 00:03:52.762
+A tree has two percent today,
+
+73
+00:03:52.762 --> 00:03:56.201
+and three and a half and two and a half percent at year one.
+
+74
+00:03:56.201 --> 00:04:00.040
+A two-year floater pays the one-year rate, capped at three percent.
+
+75
+00:04:00.040 --> 00:04:02.561
+What is it worth, and what is the cap worth?
+
+76
+00:04:18.701 --> 00:04:22.534
+At year one, the upper node is capped: a hundred and three over
+
+77
+00:04:22.534 --> 00:04:26.245
+one point oh three five, ninety-nine point five one six nine.
+
+78
+00:04:26.245 --> 00:04:29.834
+The lower node pays the full rate, so it's worth a hundred.
+
+79
+00:04:30.454 --> 00:04:32.715
+Today, the rate is below the cap.
+
+80
+00:04:32.715 --> 00:04:36.894
+Two plus the average of the two, divided by one point oh two.
+
+81
+00:04:36.894 --> 00:04:38.812
+Ninety-nine point seven six.
+
+82
+00:04:39.432 --> 00:04:41.763
+So the cap is worth nought point two four.
+
+83
+00:04:41.763 --> 00:04:44.150
+And notice you discount at three and a half
+
+84
+00:04:44.150 --> 00:04:46.980
+percent at that node, not at the three percent cap.
+
+85
+00:04:48.350 --> 00:04:48.912
+To recap.
+
+86
+00:04:48.912 --> 00:04:52.034
+A capped floater is a plain floater minus the cap.
+
+87
+00:04:52.034 --> 00:04:53.782
+The cap protects the issuer.
+
+88
+00:04:54.402 --> 00:04:57.254
+A floored floater is a plain floater plus the floor.
+
+89
+00:04:57.254 --> 00:04:58.516
+The floor protects you.
+
+90
+00:04:59.136 --> 00:05:02.957
+The coupon is set by the node's rate, and you discount at the node's rate.
+
+91
+00:05:03.577 --> 00:05:07.592
+Mortlake's cap is worth nought point five two and its floor
+
+92
+00:05:07.592 --> 00:05:11.879
+one point three seven, and both gain value as volatility rises.
+
+93
+00:05:11.879 --> 00:05:14.804
+Next up: the features of convertible bonds.

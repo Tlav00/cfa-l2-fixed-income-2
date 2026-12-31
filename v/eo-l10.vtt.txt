@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:01.418
+Here's the headline.
+
+2
+00:00:01.418 --> 00:00:05.896
+An embedded call or put can only shorten a bond's effective duration.
+
+3
+00:00:05.896 --> 00:00:09.271
+A callable bond's effective duration is never longer
+
+4
+00:00:09.271 --> 00:00:13.036
+than the straight bond's, and neither is a putable bond's.
+
+5
+00:00:13.656 --> 00:00:13.910
+Why?
+
+6
+00:00:13.910 --> 00:00:17.660
+When rates are low, a callable bond is likely to be called,
+
+7
+00:00:17.660 --> 00:00:21.219
+so it behaves like a bond that matures on the call date.
+
+8
+00:00:21.219 --> 00:00:22.172
+A shorter bond.
+
+9
+00:00:22.792 --> 00:00:26.063
+When rates are high, a putable bond is likely to be put,
+
+10
+00:00:26.063 --> 00:00:29.275
+so it behaves like a bond that matures on the put date.
+
+11
+00:00:29.895 --> 00:00:33.413
+In plain English: an option gives somebody a way out early,
+
+12
+00:00:33.413 --> 00:00:35.858
+and a way out early means a shorter bond.
+
+13
+00:00:37.228 --> 00:00:38.454
+Here's Hana's check.
+
+14
+00:00:38.454 --> 00:00:42.008
+Three three-year government bonds with a three point three
+
+15
+00:00:42.008 --> 00:00:46.359
+percent coupon: one straight, one callable at par in years one and two,
+
+16
+00:00:46.359 --> 00:00:49.056
+and one putable at par in years one and two.
+
+17
+00:00:49.676 --> 00:00:52.717
+The straight bond's effective duration barely moves:
+
+18
+00:00:52.717 --> 00:00:55.584
+about two point eight, whatever happens to rates.
+
+19
+00:00:56.204 --> 00:00:59.264
+The callable bond's is two point four five today.
+
+20
+00:00:59.264 --> 00:01:02.574
+If rates fall one percent, it drops to one point two.
+
+21
+00:01:02.574 --> 00:01:07.758
+It's now very likely to be called at year one, so it's acting like a one-year bond.
+
+22
+00:01:07.758 --> 00:01:10.756
+If rates rise one percent, the call is unlikely,
+
+23
+00:01:10.756 --> 00:01:14.066
+and it's back to the straight bond's two point eight.
+
+24
+00:01:14.686 --> 00:01:16.891
+The putable bond does the opposite.
+
+25
+00:01:16.891 --> 00:01:21.429
+One point five one today, two point five if rates fall, and nought point
+
+26
+00:01:21.429 --> 00:01:26.029
+nine seven if rates rise, because then it's likely to be put at year one.
+
+27
+00:01:26.649 --> 00:01:29.109
+And where its option is unlikely to be used,
+
+28
+00:01:29.109 --> 00:01:31.345
+each one behaves like the straight bond.
+
+29
+00:01:32.715 --> 00:01:34.881
+A yardstick worth knowing for the exam.
+
+30
+00:01:35.501 --> 00:01:38.204
+Cash has an effective duration of zero.
+
+31
+00:01:38.204 --> 00:01:42.085
+A zero-coupon bond has a duration of about its maturity.
+
+32
+00:01:42.085 --> 00:01:45.204
+A fixed-rate bond pays coupons along the way,
+
+33
+00:01:45.204 --> 00:01:48.115
+so its duration is less than its maturity.
+
+34
+00:01:48.735 --> 00:01:53.036
+A floating-rate bond's duration is about the time to its next reset.
+
+35
+00:01:53.036 --> 00:01:57.970
+Its coupon keeps resetting to the market, so its price barely reacts to rates.
+
+36
+00:01:58.590 --> 00:02:03.221
+And callable and putable bonds have durations no longer than the straight bond's.
+
+37
+00:02:04.591 --> 00:02:05.238
+Your turn.
+
+38
+00:02:05.238 --> 00:02:08.797
+Three five-year bonds from one issuer: a straight bond,
+
+39
+00:02:08.797 --> 00:02:12.549
+one callable from year two, and one putable from year two.
+
+40
+00:02:12.549 --> 00:02:14.102
+One: rates rise sharply.
+
+41
+00:02:14.102 --> 00:02:16.819
+Which has the shortest effective duration?
+
+42
+00:02:16.819 --> 00:02:18.372
+Two: rates fall sharply.
+
+43
+00:02:18.372 --> 00:02:19.084
+Which then?
+
+44
+00:02:19.084 --> 00:02:21.866
+And three: which one is never the shortest?
+
+45
+00:02:33.006 --> 00:02:34.332
+One: the putable bond.
+
+46
+00:02:34.332 --> 00:02:38.370
+It's likely to be put at year two, so it acts like a two-year bond.
+
+47
+00:02:38.990 --> 00:02:41.606
+Two: the callable bond, for the same reason.
+
+48
+00:02:42.226 --> 00:02:43.843
+Three: the straight bond.
+
+49
+00:02:43.843 --> 00:02:46.043
+Options can only shorten duration.
+
+50
+00:02:47.413 --> 00:02:47.987
+To recap.
+
+51
+00:02:47.987 --> 00:02:51.560
+A callable bond's effective duration is no more than the
+
+52
+00:02:51.560 --> 00:02:55.005
+straight bond's, and the same goes for a putable bond.
+
+53
+00:02:55.625 --> 00:02:59.500
+When rates are low, the callable bond shortens towards its call date.
+
+54
+00:03:00.120 --> 00:03:03.912
+When rates are high, the putable bond shortens towards its put date.
+
+55
+00:03:04.532 --> 00:03:09.278
+And the yardstick: cash zero, a zero-coupon bond about its maturity,
+
+56
+00:03:09.278 --> 00:03:12.279
+a floater about the time to its next reset.
+
+57
+00:03:12.279 --> 00:03:15.210
+Next up: one-sided and key rate durations.

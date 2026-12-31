@@ -1,0 +1,237 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.422
+Any option is worth more when the thing it depends on is more volatile.
+
+2
+00:00:04.422 --> 00:00:07.270
+A wider spread of possible interest rates means
+
+3
+00:00:07.270 --> 00:00:10.057
+a bigger chance the option ends up paying off.
+
+4
+00:00:10.677 --> 00:00:13.735
+For a callable bond, a more valuable call means
+
+5
+00:00:13.735 --> 00:00:16.924
+a less valuable bond, because you sold that call.
+
+6
+00:00:16.924 --> 00:00:20.112
+Holding a callable bond, you're short volatility.
+
+7
+00:00:20.732 --> 00:00:23.623
+For a putable bond, a more valuable put means
+
+8
+00:00:23.623 --> 00:00:26.579
+a more valuable bond, because you own the put.
+
+9
+00:00:26.579 --> 00:00:28.057
+You're long volatility.
+
+10
+00:00:28.677 --> 00:00:30.929
+It's like free cancellation on a holiday.
+
+11
+00:00:30.929 --> 00:00:34.445
+It's worth much more when nobody knows what the weather will do.
+
+12
+00:00:35.815 --> 00:00:38.723
+Here's Hana's government par curve, two point four,
+
+13
+00:00:38.723 --> 00:00:43.284
+two point nine and three point three percent, with three different volatilities.
+
+14
+00:00:43.904 --> 00:00:50.335
+At eight percent, the year-one rates are 3.69% and 3.14%.
+
+15
+00:00:50.335 --> 00:00:56.541
+At sixteen percent, they spread out to 3.96% and 2.88%.
+
+16
+00:00:57.161 --> 00:01:00.215
+The high rates go higher and the low rates go lower.
+
+17
+00:01:00.215 --> 00:01:04.737
+But every tree is calibrated, so it still prices the government bonds at par.
+
+18
+00:01:05.357 --> 00:01:09.772
+So a bond with no option is worth exactly the same in all three trees.
+
+19
+00:01:09.772 --> 00:01:14.061
+A hundred and one point nine eight for Mortlake's four percent bond,
+
+20
+00:01:14.061 --> 00:01:18.666
+and ninety-nine point eight six for its three and a quarter percent bond.
+
+21
+00:01:20.036 --> 00:01:21.629
+What changes is the option.
+
+22
+00:01:22.249 --> 00:01:26.232
+The callable bond is worth a hundred and one point four nine
+
+23
+00:01:26.232 --> 00:01:31.145
+at eight percent volatility, a hundred and one point three five at twelve,
+
+24
+00:01:31.145 --> 00:01:34.265
+and a hundred and one point two two at sixteen.
+
+25
+00:01:34.265 --> 00:01:36.655
+Its value falls as volatility rises.
+
+26
+00:01:37.275 --> 00:01:40.274
+Because the call is worth more: nought point four nine,
+
+27
+00:01:40.274 --> 00:01:43.110
+nought point six three, then nought point seven six.
+
+28
+00:01:43.730 --> 00:01:45.995
+The putable bond goes the other way.
+
+29
+00:01:45.995 --> 00:01:49.455
+A hundred point eight eight, a hundred point nine five,
+
+30
+00:01:49.455 --> 00:01:51.531
+a hundred and one point oh eight.
+
+31
+00:01:51.531 --> 00:01:56.376
+Its put is worth one point oh two, one point oh nine, then one point two two.
+
+32
+00:01:56.996 --> 00:01:58.898
+And the straight bonds don't move at all.
+
+33
+00:01:59.518 --> 00:02:04.226
+So the rule to remember: when volatility goes up, a callable bond goes down,
+
+34
+00:02:04.226 --> 00:02:08.067
+a putable bond goes up, and a straight bond stays where it is.
+
+35
+00:02:09.437 --> 00:02:10.944
+Here's how the exam asks it.
+
+36
+00:02:11.564 --> 00:02:16.612
+If the analyst assumed higher volatility, what happens to the callable bond's value?
+
+37
+00:02:16.612 --> 00:02:17.394
+It decreases.
+
+38
+00:02:17.394 --> 00:02:20.399
+The call is worth more, and you're short the call.
+
+39
+00:02:21.019 --> 00:02:24.909
+Which bond's value doesn't depend on the volatility assumption?
+
+40
+00:02:24.909 --> 00:02:26.205
+The option-free bond.
+
+41
+00:02:26.205 --> 00:02:28.922
+A calibrated tree always prices it the same.
+
+42
+00:02:29.542 --> 00:02:34.196
+And if volatility falls, the put is worth less, so the putable bond is worth less.
+
+43
+00:02:34.196 --> 00:02:36.976
+But it's still worth more than the straight bond,
+
+44
+00:02:36.976 --> 00:02:39.473
+because a put can't be worth less than zero.
+
+45
+00:02:40.843 --> 00:02:41.508
+Your turn.
+
+46
+00:02:41.508 --> 00:02:46.292
+An analyst raises her volatility assumption from ten to fifteen percent.
+
+47
+00:02:46.292 --> 00:02:49.482
+What happens to a callable bond, a putable bond,
+
+48
+00:02:49.482 --> 00:02:52.472
+and a bond that is both callable and putable?
+
+49
+00:03:03.612 --> 00:03:06.896
+The callable bond falls, because its call is worth more.
+
+50
+00:03:07.516 --> 00:03:10.780
+The putable bond rises, because its put is worth more.
+
+51
+00:03:11.400 --> 00:03:13.549
+And the bond with both is unclear.
+
+52
+00:03:13.549 --> 00:03:18.543
+Both options gain value, and they pull the bond's value in opposite directions.
+
+53
+00:03:18.543 --> 00:03:20.755
+It depends which option gains more.
+
+54
+00:03:22.125 --> 00:03:22.680
+To recap.
+
+55
+00:03:22.680 --> 00:03:25.642
+Higher volatility makes every option worth more.
+
+56
+00:03:26.262 --> 00:03:29.795
+So a callable bond's value falls as volatility rises.
+
+57
+00:03:30.415 --> 00:03:32.447
+And a putable bond's value rises.
+
+58
+00:03:33.067 --> 00:03:35.097
+An option-free bond doesn't change.
+
+59
+00:03:35.097 --> 00:03:39.563
+Next up: what the level and the shape of the yield curve do to these options.

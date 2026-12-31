@@ -1,0 +1,361 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.644
+Practice item set two: a putable bond, four questions in exam style.
+
+2
+00:00:04.644 --> 00:00:09.101
+Watch the detail: this put can only be used at the end of year two.
+
+3
+00:00:09.721 --> 00:00:14.250
+Ayo Bassey at Ilkley Insurance values Bond P, a three-year three percent
+
+4
+00:00:14.250 --> 00:00:18.968
+government bond that the holder can put at par at the end of year two only.
+
+5
+00:00:19.588 --> 00:00:24.227
+Exhibit one is his calibrated tree, with fifteen percent volatility.
+
+6
+00:00:24.227 --> 00:00:28.593
+The same bond with no put is worth ninety-nine point five seven.
+
+7
+00:00:29.213 --> 00:00:32.133
+And his colleague expects the yield curve to flatten,
+
+8
+00:00:32.133 --> 00:00:33.951
+with the two-year rate unchanged.
+
+9
+00:00:35.321 --> 00:00:36.549
+Question one.
+
+10
+00:00:36.549 --> 00:00:43.346
+The value of Bond P at the top node at year two is closest to: A, 97.70.
+
+11
+00:00:43.346 --> 00:00:44.573
+B, a hundred.
+
+12
+00:00:44.573 --> 00:00:45.800
+Or C, 100.70.
+
+13
+00:00:46.420 --> 00:00:48.496
+First, what type of question is this?
+
+14
+00:00:48.496 --> 00:00:49.450
+Name the pattern.
+
+15
+00:00:54.590 --> 00:00:57.777
+Now solve it, and say how sure you are: one, two or three.
+
+16
+00:01:09.567 --> 00:01:12.282
+This is the exercise check at a node, for a put:
+
+17
+00:01:12.282 --> 00:01:14.658
+the higher of the put price and the value.
+
+18
+00:01:15.278 --> 00:01:15.807
+Step one.
+
+19
+00:01:15.807 --> 00:01:19.807
+At year two, one payment is left: a hundred and three, a year later.
+
+20
+00:01:20.427 --> 00:01:21.168
+Step two.
+
+21
+00:01:21.168 --> 00:01:27.103
+Divide by one plus the top rate, five point four two eight five percent.
+
+22
+00:01:27.103 --> 00:01:27.598
+97.70.
+
+23
+00:01:28.218 --> 00:01:28.918
+Step three.
+
+24
+00:01:28.918 --> 00:01:34.078
+That's below the put price, and year two is an exercise date, so the holder puts.
+
+25
+00:01:34.078 --> 00:01:35.543
+The value is a hundred.
+
+26
+00:01:35.543 --> 00:01:36.562
+The answer is B.
+
+27
+00:01:37.182 --> 00:01:38.337
+A forgets the put.
+
+28
+00:01:38.337 --> 00:01:42.444
+C adds the year-two coupon, which a node's value never includes.
+
+29
+00:01:43.064 --> 00:01:43.815
+On the list.
+
+30
+00:01:45.185 --> 00:01:46.853
+Question two.
+
+31
+00:01:46.853 --> 00:01:53.395
+The value of Bond P today is closest to: A, 100.58.
+
+32
+00:01:53.395 --> 00:01:54.678
+B, 100.97.
+
+33
+00:01:54.678 --> 00:01:56.218
+Or C, 99.57.
+
+34
+00:01:56.838 --> 00:01:58.340
+What type of question is it?
+
+35
+00:02:03.480 --> 00:02:04.249
+Now solve it.
+
+36
+00:02:04.249 --> 00:02:05.255
+How sure are you?
+
+37
+00:02:27.045 --> 00:02:30.518
+This is backward induction, with the put rule at year two only.
+
+38
+00:02:31.138 --> 00:02:36.285
+Year two: the top and middle nodes are below par, so they're put at a hundred.
+
+39
+00:02:36.285 --> 00:02:38.397
+The bottom one, 100.02, is kept.
+
+40
+00:02:39.017 --> 00:02:43.094
+Year one: no put allowed, so whatever you get, you keep.
+
+41
+00:02:43.094 --> 00:02:49.064
+The upper node: a hundred, plus three, over one point oh three eight one six nine.
+
+42
+00:02:49.064 --> 00:02:51.831
+99.21, below par, but it can't be put.
+
+43
+00:02:51.831 --> 00:02:53.505
+The lower node: 100.18.
+
+44
+00:02:54.125 --> 00:03:02.001
+Today: average 99.21 and 100.18, add three, divide by one point oh two one.
+
+45
+00:03:02.001 --> 00:03:02.736
+100.58.
+
+46
+00:03:02.736 --> 00:03:04.416
+The answer is A.
+
+47
+00:03:05.786 --> 00:03:10.155
+B applies the put at year one as well, which would give 100.97.
+
+48
+00:03:10.155 --> 00:03:13.415
+But this put only works at the end of year two.
+
+49
+00:03:13.415 --> 00:03:15.010
+C is the straight bond.
+
+50
+00:03:15.630 --> 00:03:18.054
+So read the exercise dates before you start.
+
+51
+00:03:18.674 --> 00:03:19.425
+On the list.
+
+52
+00:03:20.795 --> 00:03:22.202
+Question three.
+
+53
+00:03:22.202 --> 00:03:25.393
+Using your answer to question two,
+
+54
+00:03:25.393 --> 00:03:31.305
+the value of the put embedded in Bond P is closest to: A, 0.58.
+
+55
+00:03:31.305 --> 00:03:32.056
+B, 0.43.
+
+56
+00:03:32.056 --> 00:03:33.089
+Or C, 1.01.
+
+57
+00:03:33.709 --> 00:03:35.211
+What type of question is it?
+
+58
+00:03:40.351 --> 00:03:41.120
+Now solve it.
+
+59
+00:03:41.120 --> 00:03:42.126
+How sure are you?
+
+60
+00:03:51.916 --> 00:03:53.543
+This is putable minus straight.
+
+61
+00:03:54.163 --> 00:03:58.808
+The putable is your answer to question two, 100.58,
+
+62
+00:03:58.808 --> 00:04:02.907
+and the straight value is in the case, 99.57.
+
+63
+00:04:02.907 --> 00:04:04.911
+The put is worth 1.01.
+
+64
+00:04:04.911 --> 00:04:06.368
+The answer is C.
+
+65
+00:04:06.988 --> 00:04:10.204
+A and B both bring in par, which isn't one of the pieces.
+
+66
+00:04:10.824 --> 00:04:11.574
+On the list.
+
+67
+00:04:12.944 --> 00:04:13.855
+Question four.
+
+68
+00:04:13.855 --> 00:04:17.302
+If the yield curve flattens as the colleague expects,
+
+69
+00:04:17.302 --> 00:04:20.684
+the value of the put would most likely: A, increase.
+
+70
+00:04:20.684 --> 00:04:21.464
+B, decrease.
+
+71
+00:04:21.464 --> 00:04:22.570
+Or C, not change.
+
+72
+00:04:23.190 --> 00:04:24.692
+What type of question is it?
+
+73
+00:04:29.832 --> 00:04:30.602
+Now solve it.
+
+74
+00:04:30.602 --> 00:04:31.608
+How sure are you?
+
+75
+00:04:41.398 --> 00:04:43.123
+This is about the shape of the curve.
+
+76
+00:04:43.743 --> 00:04:46.488
+A flatter curve, with the two-year rate unchanged,
+
+77
+00:04:46.488 --> 00:04:49.124
+means lower rates in the later part of the tree.
+
+78
+00:04:49.744 --> 00:04:53.262
+And with lower future rates, the put is less likely to be used.
+
+79
+00:04:53.882 --> 00:04:55.773
+So the put is worth less.
+
+80
+00:04:55.773 --> 00:05:01.370
+Bassey would find it worth about 0.13 with a flat curve, against 1.01 now.
+
+81
+00:05:01.370 --> 00:05:02.580
+The answer is B.
+
+82
+00:05:03.200 --> 00:05:06.923
+A is the call's logic: a flatter curve makes a call worth more.
+
+83
+00:05:06.923 --> 00:05:09.405
+C forgets that the later rates still move.
+
+84
+00:05:10.025 --> 00:05:10.776
+On the list.
+
+85
+00:05:12.146 --> 00:05:14.068
+So the answers chained together.
+
+86
+00:05:14.068 --> 00:05:16.771
+At a putable node, take the higher of the put
+
+87
+00:05:16.771 --> 00:05:19.654
+price and the value, but only on exercise dates.
+
+88
+00:05:20.274 --> 00:05:24.662
+At a node where the put can't be used, you keep whatever you get, even below par.
+
+89
+00:05:25.282 --> 00:05:28.431
+The put is the putable value minus the straight value.
+
+90
+00:05:29.051 --> 00:05:31.806
+And as the curve flattens, the put loses value.

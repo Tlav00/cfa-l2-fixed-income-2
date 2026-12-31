@@ -1,0 +1,241 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:01.555
+First, the level of rates.
+
+2
+00:00:01.555 --> 00:00:03.598
+Ask who would want to use the option.
+
+3
+00:00:04.218 --> 00:00:09.123
+The issuer calls when rates have fallen, because it can refinance more cheaply.
+
+4
+00:00:09.123 --> 00:00:12.227
+So the lower rates go, the more the call is worth.
+
+5
+00:00:12.227 --> 00:00:14.152
+As rates rise, it's worth less.
+
+6
+00:00:14.772 --> 00:00:17.163
+You put the bond when rates have risen,
+
+7
+00:00:17.163 --> 00:00:20.413
+because you can reinvest your money at a higher rate.
+
+8
+00:00:20.413 --> 00:00:24.521
+So the put gains value as rates rise, and loses value as they fall.
+
+9
+00:00:25.141 --> 00:00:29.980
+Here are Hana's numbers when the whole par curve moves by fifty basis points.
+
+10
+00:00:29.980 --> 00:00:35.008
+Mortlake's call is worth one point three seven if rates fall fifty basis points,
+
+11
+00:00:35.008 --> 00:00:39.659
+nought point six three today, and nought point two one if they rise fifty.
+
+12
+00:00:40.279 --> 00:00:41.726
+The put does the opposite.
+
+13
+00:00:41.726 --> 00:00:45.511
+Nought point four six, one point oh nine, and one point eight eight.
+
+14
+00:00:46.881 --> 00:00:48.542
+Here's what that does to the price.
+
+15
+00:00:49.162 --> 00:00:53.401
+On the left, Mortlake's four percent bond, with and without the call.
+
+16
+00:00:53.401 --> 00:00:56.227
+As rates fall, the straight bond keeps rising.
+
+17
+00:00:56.227 --> 00:00:59.974
+The callable bond rises far less, because the closer the call
+
+18
+00:00:59.974 --> 00:01:03.844
+gets to being used, the more of the gain belongs to the issuer.
+
+19
+00:01:03.844 --> 00:01:05.809
+That's called price compression.
+
+20
+00:01:06.429 --> 00:01:10.967
+On the right, the three and a quarter percent bond, with and without the put.
+
+21
+00:01:10.967 --> 00:01:13.736
+As rates rise, the straight bond keeps falling.
+
+22
+00:01:13.736 --> 00:01:16.565
+The putable bond falls far less, because the put
+
+23
+00:01:16.565 --> 00:01:19.452
+acts as a floor: you'd sell it back at a hundred.
+
+24
+00:01:20.072 --> 00:01:22.901
+So the gap between the lines is the option's value.
+
+25
+00:01:22.901 --> 00:01:26.618
+It's widest on the left for the call, and on the right for the put.
+
+26
+00:01:27.988 --> 00:01:29.606
+Now the shape of the curve.
+
+27
+00:01:29.606 --> 00:01:34.401
+Hana tries three par curves, all with a two-year rate of two point nine percent.
+
+28
+00:01:35.021 --> 00:01:37.695
+With the upward-sloping curve, the call is worth
+
+29
+00:01:37.695 --> 00:01:40.646
+nought point six three and the put one point oh nine.
+
+30
+00:01:41.266 --> 00:01:44.432
+With a flat curve, the call jumps to two point oh five,
+
+31
+00:01:44.432 --> 00:01:46.849
+and the put drops to nought point oh nine.
+
+32
+00:01:47.469 --> 00:01:50.020
+With an inverted curve, the call is worth three
+
+33
+00:01:50.020 --> 00:01:52.518
+point six eight, and the put is worth nothing.
+
+34
+00:01:53.138 --> 00:01:53.379
+Why?
+
+35
+00:01:53.379 --> 00:01:57.726
+An upward-sloping curve puts higher rates in the later part of the tree.
+
+36
+00:01:57.726 --> 00:02:02.133
+So by the time the options can be used, rates are more likely to be high.
+
+37
+00:02:02.133 --> 00:02:04.790
+Calls are less likely, and puts more likely.
+
+38
+00:02:05.410 --> 00:02:08.293
+A flat or inverted curve does the opposite.
+
+39
+00:02:08.293 --> 00:02:11.243
+So, from upward sloping to flat to inverted,
+
+40
+00:02:11.243 --> 00:02:14.261
+the call gains value and the put loses value.
+
+41
+00:02:15.631 --> 00:02:16.276
+Your turn.
+
+42
+00:02:16.276 --> 00:02:18.082
+One: rates fall one percent.
+
+43
+00:02:18.082 --> 00:02:21.308
+What happens to the call and to the callable bond?
+
+44
+00:02:21.308 --> 00:02:22.856
+Two: the curve flattens.
+
+45
+00:02:22.856 --> 00:02:24.404
+What happens to the put?
+
+46
+00:02:24.404 --> 00:02:29.372
+Three: why does a callable bond rise less than a straight bond as rates fall?
+
+47
+00:02:42.512 --> 00:02:44.045
+One: the call gains value.
+
+48
+00:02:44.045 --> 00:02:47.761
+The callable bond still rises, but less than the straight bond.
+
+49
+00:02:48.381 --> 00:02:53.464
+Two: the put loses value, because lower future rates make it less likely to be used.
+
+50
+00:02:54.084 --> 00:02:57.032
+Three: because the call gains value as rates fall,
+
+51
+00:02:57.032 --> 00:02:59.450
+and that offsets part of the bond's gain.
+
+52
+00:02:59.450 --> 00:03:00.924
+That's price compression.
+
+53
+00:03:02.294 --> 00:03:02.840
+To recap.
+
+54
+00:03:02.840 --> 00:03:06.296
+When rates fall, the call is worth more and the put less.
+
+55
+00:03:06.296 --> 00:03:07.994
+When they rise, the reverse.
+
+56
+00:03:08.614 --> 00:03:12.017
+A callable bond shows price compression when rates are low.
+
+57
+00:03:12.637 --> 00:03:16.463
+And for a putable bond, the put acts as a floor when rates are high.
+
+58
+00:03:17.083 --> 00:03:21.063
+And as the curve goes from upward sloping to flat to inverted,
+
+59
+00:03:21.063 --> 00:03:23.759
+the call gains value and the put loses it.
+
+60
+00:03:23.759 --> 00:03:27.483
+Next up: valuing a putable bond in the tree, step by step.

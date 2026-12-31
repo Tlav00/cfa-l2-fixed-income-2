@@ -1,0 +1,393 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.989
+To value a bond with an embedded option, you use the binomial
+
+2
+00:00:03.989 --> 00:00:08.240
+tree from the arbitrage-free valuation module, with one extra rule.
+
+3
+00:00:08.860 --> 00:00:12.409
+First, the tree is calibrated to the benchmark par curve,
+
+4
+00:00:12.409 --> 00:00:15.834
+so it prices every option-free government bond exactly.
+
+5
+00:00:15.834 --> 00:00:18.075
+That's what makes it arbitrage-free.
+
+6
+00:00:18.695 --> 00:00:21.529
+Then you work backwards, exactly as before.
+
+7
+00:00:21.529 --> 00:00:24.561
+At the last nodes, the value is a hundred plus
+
+8
+00:00:24.561 --> 00:00:27.659
+the final coupon, divided by one plus the rate.
+
+9
+00:00:27.659 --> 00:00:32.206
+Then step back: average the two values, add the coupon, and discount.
+
+10
+00:00:32.826 --> 00:00:35.913
+The new part: at every node where the option can be used,
+
+11
+00:00:35.913 --> 00:00:37.538
+you check whether it would be.
+
+12
+00:00:37.538 --> 00:00:39.379
+That's the rule on the next slide.
+
+13
+00:00:39.999 --> 00:00:43.998
+And for a corporate bond, which can default, you either use the
+
+14
+00:00:43.998 --> 00:00:48.378
+issuer's own curve, or add the same spread to every rate in the tree.
+
+15
+00:00:48.378 --> 00:00:52.440
+That spread is the option-adjusted spread, which comes in LOS 7.
+
+16
+00:00:53.810 --> 00:00:54.718
+Here's the rule.
+
+17
+00:00:55.338 --> 00:00:58.791
+For a callable bond, the value at an exercise node is the
+
+18
+00:00:58.791 --> 00:01:02.243
+lower of the call price and the value if it's not called.
+
+19
+00:01:02.243 --> 00:01:05.030
+If the bond is worth more than the call price,
+
+20
+00:01:05.030 --> 00:01:08.179
+the issuer calls it, so you only get the call price.
+
+21
+00:01:08.799 --> 00:01:13.571
+For a putable bond, it's the higher of the put price and the value if it's not put.
+
+22
+00:01:13.571 --> 00:01:16.158
+If the bond is worth less than the put price,
+
+23
+00:01:16.158 --> 00:01:18.572
+you put it back and collect the put price.
+
+24
+00:01:19.192 --> 00:01:23.282
+In plain English: whoever holds the option picks what's best for them.
+
+25
+00:01:23.282 --> 00:01:25.210
+The issuer pays the lower amount.
+
+26
+00:01:25.210 --> 00:01:26.788
+You collect the higher one.
+
+27
+00:01:27.408 --> 00:01:30.090
+And compare the value without that date's coupon,
+
+28
+00:01:30.090 --> 00:01:32.169
+because the coupon is paid either way.
+
+29
+00:01:33.539 --> 00:01:35.311
+Here's Hana Okoye's example.
+
+30
+00:01:35.311 --> 00:01:39.867
+She's an analyst at Ivybridge Capital, valuing a three-year four percent
+
+31
+00:01:39.867 --> 00:01:44.549
+bond from Mortlake Water, callable at par at the end of years one and two.
+
+32
+00:01:44.549 --> 00:01:47.903
+Her government tree has two point four percent today.
+
+33
+00:01:48.523 --> 00:01:49.539
+Year two first.
+
+34
+00:01:49.539 --> 00:01:52.249
+One payment is left, a hundred and four.
+
+35
+00:01:52.249 --> 00:01:55.839
+At the top, a hundred and four over one point oh five
+
+36
+00:01:55.839 --> 00:01:59.498
+two oh five six is ninety-eight point eight five four.
+
+37
+00:01:59.498 --> 00:02:00.988
+Below par, so no call.
+
+38
+00:02:01.608 --> 00:02:04.407
+In the middle, ninety-nine point nine oh eight eight.
+
+39
+00:02:04.407 --> 00:02:05.199
+No call either.
+
+40
+00:02:05.819 --> 00:02:09.009
+At the bottom, a hundred point seven five four six.
+
+41
+00:02:09.009 --> 00:02:11.573
+That's above par, so the issuer calls it.
+
+42
+00:02:11.573 --> 00:02:14.137
+The value at that node becomes a hundred.
+
+43
+00:02:14.757 --> 00:02:15.582
+Now year one.
+
+44
+00:02:15.582 --> 00:02:19.138
+At the upper node, average ninety-eight point eight five
+
+45
+00:02:19.138 --> 00:02:23.454
+four and ninety-nine point nine oh eight eight, add the four coupon,
+
+46
+00:02:23.454 --> 00:02:26.565
+and divide by one point oh three eight two seven.
+
+47
+00:02:26.565 --> 00:02:28.914
+Ninety-nine point five seven oh nine.
+
+48
+00:02:28.914 --> 00:02:30.120
+Below par: no call.
+
+49
+00:02:30.740 --> 00:02:34.230
+At the lower node, use a hundred from the called node,
+
+50
+00:02:34.230 --> 00:02:36.233
+not a hundred point seven five.
+
+51
+00:02:36.233 --> 00:02:39.657
+The average is ninety-nine point nine five four four.
+
+52
+00:02:39.657 --> 00:02:43.147
+Add four, divide by one point oh three oh one oh four:
+
+53
+00:02:43.147 --> 00:02:45.344
+a hundred point nine one six four.
+
+54
+00:02:45.344 --> 00:02:47.411
+Above par again, so it's called.
+
+55
+00:02:47.411 --> 00:02:48.058
+A hundred.
+
+56
+00:02:48.678 --> 00:02:50.215
+Today, there's no call.
+
+57
+00:02:50.215 --> 00:02:54.157
+Average ninety-nine point five seven oh nine and a hundred,
+
+58
+00:02:54.157 --> 00:02:56.964
+add four, divide by one point oh two four.
+
+59
+00:02:56.964 --> 00:02:59.704
+A hundred and one point three five three.
+
+60
+00:03:00.324 --> 00:03:03.209
+Run the same tree without the call rule and you get
+
+61
+00:03:03.209 --> 00:03:06.264
+the straight bond: a hundred and one point nine eight.
+
+62
+00:03:06.264 --> 00:03:08.752
+So the call is worth nought point six three.
+
+63
+00:03:10.122 --> 00:03:12.270
+Four slips the exam is built to catch.
+
+64
+00:03:12.890 --> 00:03:15.145
+One: carrying the uncalled value back.
+
+65
+00:03:15.145 --> 00:03:18.172
+Once a node is called, its value is the call price,
+
+66
+00:03:18.172 --> 00:03:20.961
+and that's what you average at the step before.
+
+67
+00:03:21.581 --> 00:03:26.141
+Two: applying the rule on a date when the bond can't be called, like today.
+
+68
+00:03:26.141 --> 00:03:28.877
+Three: adding that date's coupon to the value
+
+69
+00:03:28.877 --> 00:03:31.431
+before you compare it with the call price.
+
+70
+00:03:31.431 --> 00:03:34.653
+And four: using the higher value for a callable bond.
+
+71
+00:03:34.653 --> 00:03:36.478
+The issuer pays the lower one.
+
+72
+00:03:36.898 --> 00:03:41.032
+A quick check: a callable bond can never be worth more than the straight bond,
+
+73
+00:03:41.032 --> 00:03:44.742
+and at a callable node it can never be worth more than the call price.
+
+74
+00:03:46.112 --> 00:03:46.731
+Your turn.
+
+75
+00:03:46.731 --> 00:03:48.527
+A tree has two percent today,
+
+76
+00:03:48.527 --> 00:03:52.244
+and three point eight and two point six percent at year one.
+
+77
+00:03:52.244 --> 00:03:56.951
+Value a two-year three and a half percent bond, callable at par at year one.
+
+78
+00:03:56.951 --> 00:03:58.932
+Then find the value of the call.
+
+79
+00:04:15.072 --> 00:04:18.380
+At year one: a hundred and three point five over one
+
+80
+00:04:18.380 --> 00:04:21.942
+point oh three eight is ninety-nine point seven one one.
+
+81
+00:04:21.942 --> 00:04:22.451
+Keep it.
+
+82
+00:04:22.451 --> 00:04:25.440
+Over one point oh two six, it's a hundred point
+
+83
+00:04:25.440 --> 00:04:28.430
+eight seven seven, so it's called at a hundred.
+
+84
+00:04:29.050 --> 00:04:33.055
+Today: average ninety-nine point seven one one and a hundred,
+
+85
+00:04:33.055 --> 00:04:36.272
+add three point five, divide by one point oh two.
+
+86
+00:04:36.272 --> 00:04:38.636
+A hundred and one point three three.
+
+87
+00:04:39.256 --> 00:04:42.314
+Without the call it's a hundred and one point seven six,
+
+88
+00:04:42.314 --> 00:04:44.772
+so the call is worth nought point four three.
+
+89
+00:04:46.142 --> 00:04:46.687
+To recap.
+
+90
+00:04:46.687 --> 00:04:50.625
+You use the same calibrated tree and the same backward induction.
+
+91
+00:04:51.245 --> 00:04:55.350
+At a callable node, take the lower of the call price and the value.
+
+92
+00:04:55.350 --> 00:04:59.088
+At a putable node, the higher of the put price and the value.
+
+93
+00:04:59.088 --> 00:05:02.397
+Only on exercise dates, and before that date's coupon.
+
+94
+00:05:03.017 --> 00:05:05.262
+Always carry the exercise value back.
+
+95
+00:05:05.262 --> 00:05:09.146
+Mortlake's bond comes out at a hundred and one point three five,
+
+96
+00:05:09.146 --> 00:05:12.787
+against a hundred and one point nine eight without the call.
+
+97
+00:05:13.407 --> 00:05:16.965
+The option's value is the difference from the straight bond.
+
+98
+00:05:16.965 --> 00:05:20.523
+Next up: what volatility does to callable and putable bonds.

@@ -1,0 +1,269 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:05.149
+Effective duration measures a move up and a move down together, and averages them.
+
+2
+00:00:05.149 --> 00:00:09.320
+For a bond with an option, the two directions can be very different.
+
+3
+00:00:09.320 --> 00:00:12.018
+One-sided durations measure them separately.
+
+4
+00:00:12.638 --> 00:00:16.622
+The up-duration uses only the move up: today's value minus the
+
+5
+00:00:16.622 --> 00:00:20.671
+value after the rise, divided by the shift times today's value.
+
+6
+00:00:21.291 --> 00:00:23.903
+The down-duration uses only the move down:
+
+7
+00:00:23.903 --> 00:00:28.007
+the value after the fall minus today's value, over the same thing.
+
+8
+00:00:28.627 --> 00:00:31.293
+Here are Hana's three point three percent bonds.
+
+9
+00:00:31.293 --> 00:00:34.070
+For the straight bond, the two are about the same:
+
+10
+00:00:34.070 --> 00:00:36.569
+two point eight one and two point eight four.
+
+11
+00:00:37.189 --> 00:00:40.766
+For the callable bond, the down-duration is much smaller:
+
+12
+00:00:40.766 --> 00:00:43.778
+two point one six, against two point seven five.
+
+13
+00:00:43.778 --> 00:00:47.166
+When rates fall, the call stops the price rising much.
+
+14
+00:00:47.786 --> 00:00:50.867
+For the putable bond, the up-duration is smaller:
+
+15
+00:00:50.867 --> 00:00:54.010
+one point four five, against one point five eight.
+
+16
+00:00:54.010 --> 00:00:57.404
+When rates rise, the put stops the price falling much.
+
+17
+00:00:58.024 --> 00:01:01.814
+A single effective duration averages the two and hides this.
+
+18
+00:01:01.814 --> 00:01:03.835
+The one-sided durations show it.
+
+19
+00:01:05.205 --> 00:01:05.948
+So the rule.
+
+20
+00:01:05.948 --> 00:01:10.341
+For a callable bond, the down-duration is smaller than the up-duration.
+
+21
+00:01:10.341 --> 00:01:14.733
+The price can't rise much as rates fall, because the issuer would call.
+
+22
+00:01:15.353 --> 00:01:18.199
+For a putable bond, the up-duration is smaller.
+
+23
+00:01:18.199 --> 00:01:21.771
+The price can't fall much as rates rise, because you'd put.
+
+24
+00:01:22.391 --> 00:01:27.030
+A way to remember it: the side the option protects has the smaller duration.
+
+25
+00:01:27.030 --> 00:01:30.082
+The issuer's side for a call, and yours for a put.
+
+26
+00:01:31.452 --> 00:01:36.182
+Key rate durations tell you where along the curve a bond's sensitivity sits.
+
+27
+00:01:36.182 --> 00:01:40.663
+You move one point of the par curve at a time, recalibrate, and revalue.
+
+28
+00:01:40.663 --> 00:01:43.587
+Add them up and you get the effective duration.
+
+29
+00:01:44.207 --> 00:01:46.235
+Hana runs four three-year bonds.
+
+30
+00:01:46.235 --> 00:01:50.607
+A two and a half percent callable bond is unlikely ever to be called.
+
+31
+00:01:50.607 --> 00:01:55.738
+All its sensitivity sits at three years, its maturity, just like a straight bond.
+
+32
+00:01:56.358 --> 00:02:00.619
+A five percent callable bond is very likely to be called at year one.
+
+33
+00:02:00.619 --> 00:02:03.520
+All its sensitivity moves to the one-year rate.
+
+34
+00:02:04.140 --> 00:02:05.918
+Putable bonds flip it round.
+
+35
+00:02:05.918 --> 00:02:09.538
+The two and a half percent putable bond is very likely to
+
+36
+00:02:09.538 --> 00:02:13.094
+be put at year one, so its sensitivity sits at one year.
+
+37
+00:02:13.094 --> 00:02:16.396
+The five percent putable bond is unlikely to be put,
+
+38
+00:02:16.396 --> 00:02:19.064
+so most of its sensitivity is at maturity.
+
+39
+00:02:19.684 --> 00:02:24.679
+So: when the option is unlikely to be used, the sensitivity sits at maturity.
+
+40
+00:02:24.679 --> 00:02:28.830
+When it's very likely to be used, it moves to the exercise date.
+
+41
+00:02:29.450 --> 00:02:31.336
+One detail on straight bonds.
+
+42
+00:02:31.336 --> 00:02:36.082
+The shorter key rate durations are slightly negative for a discount bond,
+
+43
+00:02:36.082 --> 00:02:40.764
+slightly positive for a premium bond, and zero for a bond priced at par.
+
+44
+00:02:42.134 --> 00:02:42.771
+Your turn.
+
+45
+00:02:42.771 --> 00:02:45.317
+A bond is worth a hundred point five oh.
+
+46
+00:02:45.317 --> 00:02:49.201
+With the curve twenty basis points lower it's worth a hundred
+
+47
+00:02:49.201 --> 00:02:53.403
+and one point one oh, and twenty higher, ninety-nine point six oh.
+
+48
+00:02:53.403 --> 00:02:55.695
+What are its up- and down-durations?
+
+49
+00:02:55.695 --> 00:02:58.369
+And is it more likely callable or putable?
+
+50
+00:03:14.509 --> 00:03:18.568
+Up-duration: a hundred point five minus ninety-nine point six,
+
+51
+00:03:18.568 --> 00:03:22.168
+over nought point oh oh two times a hundred point five.
+
+52
+00:03:22.168 --> 00:03:23.608
+Four point four eight.
+
+53
+00:03:23.608 --> 00:03:26.881
+Down-duration: a hundred and one point one minus a
+
+54
+00:03:26.881 --> 00:03:30.677
+hundred point five, over the same nought point two oh one.
+
+55
+00:03:30.677 --> 00:03:31.986
+Two point nine nine.
+
+56
+00:03:32.606 --> 00:03:36.812
+The down-duration is smaller, so the price is held back when rates fall.
+
+57
+00:03:36.812 --> 00:03:38.156
+That's a callable bond.
+
+58
+00:03:39.526 --> 00:03:40.138
+To recap.
+
+59
+00:03:40.138 --> 00:03:45.102
+The up-duration uses only a rise in rates, the down-duration only a fall.
+
+60
+00:03:45.102 --> 00:03:47.482
+They differ for bonds with options.
+
+61
+00:03:48.102 --> 00:03:51.207
+For a callable bond, the down-duration is smaller.
+
+62
+00:03:51.207 --> 00:03:53.629
+For a putable bond, the up-duration is.
+
+63
+00:03:54.249 --> 00:03:58.287
+Key rate durations show where along the curve the sensitivity sits,
+
+64
+00:03:58.287 --> 00:04:00.818
+and they add up to the effective duration.
+
+65
+00:04:01.438 --> 00:04:05.364
+If the option is unlikely to be used, it sits at maturity.
+
+66
+00:04:05.364 --> 00:04:08.815
+If it's very likely, it moves to the exercise date.
+
+67
+00:04:08.815 --> 00:04:10.778
+Next up: effective convexity.

@@ -1,0 +1,317 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.706
+A bond with an embedded option comes with a right attached.
+
+2
+00:00:03.706 --> 00:00:06.381
+You can't buy or sell that right on its own.
+
+3
+00:00:06.381 --> 00:00:07.901
+It travels with the bond.
+
+4
+00:00:08.520 --> 00:00:11.951
+Whoever holds the right will only use it when it pays them to,
+
+5
+00:00:11.951 --> 00:00:14.496
+so the first question is always: who holds it?
+
+6
+00:00:14.916 --> 00:00:18.894
+If the issuer holds it, as with a call option or the options on a
+
+7
+00:00:18.894 --> 00:00:23.423
+sinking fund bond, it works against you, so the bond is worth less to you.
+
+8
+00:00:24.043 --> 00:00:27.711
+If you, the investor, hold it, as with a put, an extension,
+
+9
+00:00:27.711 --> 00:00:32.746
+an estate put or a conversion right, it works for you, so the bond is worth more.
+
+10
+00:00:33.366 --> 00:00:34.666
+You already know one.
+
+11
+00:00:34.666 --> 00:00:37.391
+A fixed-rate mortgage you can pay off early.
+
+12
+00:00:37.391 --> 00:00:40.797
+If rates fall, you repay and borrow again more cheaply.
+
+13
+00:00:40.797 --> 00:00:43.583
+The borrower holds a call option on the loan.
+
+14
+00:00:44.953 --> 00:00:47.278
+A callable bond lets the issuer buy the
+
+15
+00:00:47.278 --> 00:00:49.960
+bond back before maturity, at the call price.
+
+16
+00:00:50.580 --> 00:00:51.345
+When would it?
+
+17
+00:00:51.345 --> 00:00:52.602
+When rates have fallen.
+
+18
+00:00:52.602 --> 00:00:56.754
+It can pay you off and borrow again at a lower rate, just like remortgaging.
+
+19
+00:00:57.174 --> 00:00:58.964
+The exam names three styles.
+
+20
+00:00:58.964 --> 00:01:03.693
+American: the issuer can call at any time once the lockout period is over.
+
+21
+00:01:04.313 --> 00:01:06.737
+European: only once, on one set date.
+
+22
+00:01:07.357 --> 00:01:10.842
+Bermudan: on a list of set dates, often the coupon dates.
+
+23
+00:01:10.842 --> 00:01:12.493
+It's the most common style.
+
+24
+00:01:13.113 --> 00:01:15.931
+The lockout period, also called call protection,
+
+25
+00:01:15.931 --> 00:01:19.452
+is the first few years when the bond can't be called at all.
+
+26
+00:01:20.072 --> 00:01:22.904
+A typical one: a ten-year five percent bond,
+
+27
+00:01:22.904 --> 00:01:27.666
+callable at a hundred and two from year three, and at par from year seven.
+
+28
+00:01:27.666 --> 00:01:31.076
+The call price often starts above par and steps down.
+
+29
+00:01:32.446 --> 00:01:34.711
+A putable bond is the mirror image.
+
+30
+00:01:34.711 --> 00:01:39.372
+You, the investor, can sell it back to the issuer early, usually at par.
+
+31
+00:01:39.992 --> 00:01:41.884
+You'd do that when rates have gone up.
+
+32
+00:01:41.884 --> 00:01:44.922
+You get your hundred back and reinvest it at the higher rate.
+
+33
+00:01:45.342 --> 00:01:49.954
+An extendible bond lets you keep it beyond its maturity, at the same coupon.
+
+34
+00:01:49.954 --> 00:01:53.353
+That's the same thing as a put, seen from the other end.
+
+35
+00:01:53.973 --> 00:01:57.180
+A three-year bond you can extend by two years is worth
+
+36
+00:01:57.180 --> 00:02:00.921
+exactly the same as a five-year bond you can put at year three.
+
+37
+00:02:00.921 --> 00:02:05.613
+Either way, at year three you choose: keep it to year five, or take your money.
+
+38
+00:02:06.033 --> 00:02:08.786
+It's like a holiday booked with free cancellation.
+
+39
+00:02:08.786 --> 00:02:12.254
+If a better deal turns up, you hand it back and get your money.
+
+40
+00:02:13.624 --> 00:02:15.091
+Now the more complex ones.
+
+41
+00:02:15.711 --> 00:02:18.581
+An estate put, also called a survivor's option.
+
+42
+00:02:18.581 --> 00:02:23.039
+If the holder dies, the heirs can put the bond back to the issuer at par.
+
+43
+00:02:23.039 --> 00:02:27.924
+It's worth more the older the holder, and the further below par the bond trades.
+
+44
+00:02:28.544 --> 00:02:29.820
+A sinking fund bond.
+
+45
+00:02:29.820 --> 00:02:32.881
+The issuer has to retire part of the issue every
+
+46
+00:02:32.881 --> 00:02:35.688
+year instead of repaying it all at maturity.
+
+47
+00:02:35.688 --> 00:02:38.749
+That spreads out the repayment, which lowers the
+
+48
+00:02:38.749 --> 00:02:41.683
+risk of one big payment the issuer can't make.
+
+49
+00:02:42.303 --> 00:02:45.031
+These usually come with options for the issuer.
+
+50
+00:02:45.031 --> 00:02:48.629
+A call provision lets it redeem bonds early at the call price.
+
+51
+00:02:49.249 --> 00:02:52.199
+An acceleration provision lets it repurchase more
+
+52
+00:02:52.199 --> 00:02:55.330
+than the required amount, at the sinking fund price.
+
+53
+00:02:55.950 --> 00:02:57.288
+And a delivery option.
+
+54
+00:02:57.288 --> 00:03:00.935
+If the bonds trade below par, the issuer can buy them in the
+
+55
+00:03:00.935 --> 00:03:04.460
+market and hand those over, instead of paying cash at par.
+
+56
+00:03:04.460 --> 00:03:08.715
+All three belong to the issuer, so they all work against the investor.
+
+57
+00:03:09.335 --> 00:03:10.272
+One last term.
+
+58
+00:03:10.272 --> 00:03:15.756
+A contingency provision is any clause that allows some action if an event happens.
+
+59
+00:03:15.756 --> 00:03:19.032
+Every embedded option is a contingency provision.
+
+60
+00:03:20.402 --> 00:03:21.057
+Your turn.
+
+61
+00:03:21.057 --> 00:03:22.168
+Three quick ones.
+
+62
+00:03:22.168 --> 00:03:26.878
+One: a four-year bond you can extend by three years is the same as what?
+
+63
+00:03:26.878 --> 00:03:30.933
+Two: who benefits from a delivery option, and when is it used?
+
+64
+00:03:30.933 --> 00:03:34.988
+Three: an issuer can call only on coupon dates after year two.
+
+65
+00:03:34.988 --> 00:03:36.297
+Which style is that?
+
+66
+00:03:49.437 --> 00:03:52.297
+One: a seven-year bond, putable at year four.
+
+67
+00:03:52.917 --> 00:03:53.878
+Two: the issuer.
+
+68
+00:03:53.878 --> 00:03:57.002
+When the bonds trade below par, it buys them cheaply
+
+69
+00:03:57.002 --> 00:04:00.246
+in the market and delivers them instead of paying par.
+
+70
+00:04:00.866 --> 00:04:01.909
+Three: Bermudan.
+
+71
+00:04:01.909 --> 00:04:03.213
+A list of set dates.
+
+72
+00:04:04.583 --> 00:04:05.153
+To recap.
+
+73
+00:04:05.153 --> 00:04:07.561
+Always ask first who holds the option.
+
+74
+00:04:08.181 --> 00:04:12.758
+A callable bond can be redeemed early by the issuer, when rates fall.
+
+75
+00:04:12.758 --> 00:04:15.943
+American, European or Bermudan, after a lockout.
+
+76
+00:04:16.563 --> 00:04:20.208
+A putable bond can be sold back by you, when rates rise.
+
+77
+00:04:20.208 --> 00:04:25.154
+An extendible bond is a longer bond that's putable at the original maturity.
+
+78
+00:04:25.774 --> 00:04:29.732
+The estate put and the sinking fund options are the complex ones.
+
+79
+00:04:29.732 --> 00:04:34.724
+Next up: how the option, the plain bond and the bond with the option fit together.

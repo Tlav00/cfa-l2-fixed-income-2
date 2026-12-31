@@ -1,0 +1,185 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:01.834
+The market price is a fact.
+
+2
+00:00:01.834 --> 00:00:02.850
+The O A S isn't.
+
+3
+00:00:02.850 --> 00:00:06.089
+It depends on the volatility you put into the tree.
+
+4
+00:00:06.709 --> 00:00:10.033
+Take a callable bond, and assume a higher volatility.
+
+5
+00:00:10.033 --> 00:00:11.475
+The call is worth more.
+
+6
+00:00:11.795 --> 00:00:15.182
+So at any spread, the tree gives the bond a lower value.
+
+7
+00:00:15.182 --> 00:00:19.294
+So you need less spread to bring the value down to the market price.
+
+8
+00:00:19.294 --> 00:00:20.866
+The O A S comes out lower.
+
+9
+00:00:21.486 --> 00:00:23.694
+A putable bond is the mirror image.
+
+10
+00:00:23.694 --> 00:00:27.163
+The put is worth more, the tree values the bond higher,
+
+11
+00:00:27.163 --> 00:00:30.506
+you need more spread, and the O A S comes out higher.
+
+12
+00:00:31.876 --> 00:00:33.381
+Here are Hana's numbers.
+
+13
+00:00:33.381 --> 00:00:38.085
+Mortlake's four percent callable bond, at its market price of a hundred and
+
+14
+00:00:38.085 --> 00:00:42.977
+one point oh seven, has an O A S of twenty-two basis points with eight percent
+
+15
+00:00:42.977 --> 00:00:47.493
+volatility, fifteen with twelve percent, and eight with sixteen percent.
+
+16
+00:00:48.113 --> 00:00:52.514
+The three and a quarter percent putable bond, at a hundred point eight oh,
+
+17
+00:00:52.514 --> 00:00:55.904
+goes the other way: five, ten, then sixteen basis points.
+
+18
+00:00:56.524 --> 00:00:59.487
+In plain English: if you think the call is worth more,
+
+19
+00:00:59.487 --> 00:01:01.298
+you think the bond is worth less.
+
+20
+00:01:01.298 --> 00:01:04.754
+So you need less spread to explain why it trades where it does.
+
+21
+00:01:05.374 --> 00:01:08.790
+So the rule is: higher volatility, lower O A S for
+
+22
+00:01:08.790 --> 00:01:12.411
+a callable bond, and higher O A S for a putable bond.
+
+23
+00:01:13.781 --> 00:01:14.934
+Why does this matter?
+
+24
+00:01:15.554 --> 00:01:19.398
+Because comparing O A S across bonds only works if they were
+
+25
+00:01:19.398 --> 00:01:23.242
+all calculated with the same volatility, and the same model.
+
+26
+00:01:23.242 --> 00:01:26.446
+Otherwise you're comparing assumptions, not bonds.
+
+27
+00:01:27.066 --> 00:01:31.668
+If the volatility is set too high, a callable bond's O A S is understated.
+
+28
+00:01:31.668 --> 00:01:35.337
+It seems to pay less than it really does, so it looks rich.
+
+29
+00:01:35.957 --> 00:01:40.941
+If it's set too low, the callable bond's O A S is overstated, and it looks cheap.
+
+30
+00:01:40.941 --> 00:01:44.140
+That's a trap for anyone chasing the highest spread.
+
+31
+00:01:45.510 --> 00:01:46.145
+Your turn.
+
+32
+00:01:46.145 --> 00:01:50.273
+An analyst values a callable bond with twenty percent volatility,
+
+33
+00:01:50.273 --> 00:01:53.257
+while the market's estimate is fifteen percent.
+
+34
+00:01:53.257 --> 00:01:56.242
+Is her O A S higher or lower than it should be?
+
+35
+00:01:56.242 --> 00:01:59.036
+And does the bond look cheap or rich to her?
+
+36
+00:02:10.176 --> 00:02:10.514
+Lower.
+
+37
+00:02:10.514 --> 00:02:15.087
+She values the call too highly, so the bond needs less spread to match its price.
+
+38
+00:02:15.707 --> 00:02:20.302
+So the bond looks rich to her, because its O A S looks smaller than similar bonds'.
+
+39
+00:02:20.922 --> 00:02:23.650
+For a putable bond, the same mistake would give
+
+40
+00:02:23.650 --> 00:02:26.321
+a higher O A S, and the bond would look cheap.
+
+41
+00:02:27.691 --> 00:02:28.267
+To recap.
+
+42
+00:02:28.267 --> 00:02:31.278
+The O A S depends on the volatility you assume.
+
+43
+00:02:31.898 --> 00:02:35.713
+For a callable bond, higher volatility gives a lower O A S.
+
+44
+00:02:36.333 --> 00:02:38.333
+For a putable bond, a higher one.
+
+45
+00:02:38.953 --> 00:02:43.529
+So compare O A S only under the same volatility and the same model.
+
+46
+00:02:43.529 --> 00:02:48.447
+Next up: effective duration, for bonds whose cash flows move with rates.

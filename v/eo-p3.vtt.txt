@@ -1,0 +1,401 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.412
+Practice item set three: two holdings, four questions.
+
+2
+00:00:03.412 --> 00:00:06.155
+A capped floater, and a callable convertible.
+
+3
+00:00:06.775 --> 00:00:11.514
+Mia Hart at Padstow Capital holds a two-year floater paying the one-year rate,
+
+4
+00:00:11.514 --> 00:00:14.492
+set each year, capped at three point two percent.
+
+5
+00:00:14.492 --> 00:00:16.375
+The tree has two percent today,
+
+6
+00:00:16.375 --> 00:00:19.900
+and three point six and two point six percent at year one.
+
+7
+00:00:20.520 --> 00:00:23.340
+She also holds Quantock Energy's convertible:
+
+8
+00:00:23.340 --> 00:00:26.913
+price a thousand and eighty-five, conversion ratio forty,
+
+9
+00:00:26.913 --> 00:00:31.552
+shares at twenty-three eighty, and a straight value of a thousand and ten.
+
+10
+00:00:31.552 --> 00:00:34.373
+Quantock can call it at a thousand and fifty.
+
+11
+00:00:34.993 --> 00:00:38.875
+And she wonders what higher rate volatility would do to the floater,
+
+12
+00:00:38.875 --> 00:00:43.043
+and what to do if Quantock calls the bond after its shares rise to forty.
+
+13
+00:00:44.413 --> 00:00:45.711
+Question one.
+
+14
+00:00:45.711 --> 00:00:51.707
+The value of the capped floater is closest to: A, a hundred.
+
+15
+00:00:51.707 --> 00:00:52.606
+B, 99.81.
+
+16
+00:00:52.606 --> 00:00:53.805
+Or C, 99.61.
+
+17
+00:00:54.425 --> 00:00:56.501
+First, what type of question is this?
+
+18
+00:00:56.501 --> 00:00:57.454
+Name the pattern.
+
+19
+00:01:02.594 --> 00:01:05.782
+Now solve it, and say how sure you are: one, two or three.
+
+20
+00:01:21.572 --> 00:01:24.680
+This is a capped floater: the coupon is the lower of the
+
+21
+00:01:24.680 --> 00:01:27.899
+rate and the cap, and you discount at the node's own rate.
+
+22
+00:01:28.519 --> 00:01:29.167
+Step one.
+
+23
+00:01:29.167 --> 00:01:33.772
+At the upper year-one node, the rate is three point six percent,
+
+24
+00:01:33.772 --> 00:01:37.225
+above the cap, so the coupon is three point two.
+
+25
+00:01:37.225 --> 00:01:41.902
+A hundred and three point two over one point oh three six: 99.61.
+
+26
+00:01:42.522 --> 00:01:43.042
+Step two.
+
+27
+00:01:43.042 --> 00:01:45.643
+At the lower node, the rate is below the cap,
+
+28
+00:01:45.643 --> 00:01:48.822
+so it's a plain floater there: worth exactly a hundred.
+
+29
+00:01:49.442 --> 00:01:50.276
+Step three.
+
+30
+00:01:50.276 --> 00:01:53.684
+Today the rate is two percent, below the cap.
+
+31
+00:01:53.684 --> 00:01:59.516
+Two plus the average of the two year-one values, divided by one point oh two.
+
+32
+00:01:59.516 --> 00:01:59.970
+99.81.
+
+33
+00:01:59.970 --> 00:02:01.182
+The answer is B.
+
+34
+00:02:01.802 --> 00:02:02.902
+A ignores the cap.
+
+35
+00:02:02.902 --> 00:02:05.042
+C stops at the upper year-one node.
+
+36
+00:02:05.662 --> 00:02:06.413
+On the list.
+
+37
+00:02:07.783 --> 00:02:08.689
+Question two.
+
+38
+00:02:08.689 --> 00:02:11.059
+If interest rate volatility rises,
+
+39
+00:02:11.059 --> 00:02:15.171
+the value of the capped floater would most likely: A, fall.
+
+40
+00:02:15.171 --> 00:02:15.728
+B, rise.
+
+41
+00:02:15.728 --> 00:02:16.913
+Or C, not change.
+
+42
+00:02:17.533 --> 00:02:19.036
+What type of question is it?
+
+43
+00:02:24.176 --> 00:02:24.945
+Now solve it.
+
+44
+00:02:24.945 --> 00:02:25.951
+How sure are you?
+
+45
+00:02:33.741 --> 00:02:36.215
+This is volatility and an option, again.
+
+46
+00:02:36.835 --> 00:02:39.453
+A capped floater is a plain floater minus the cap.
+
+47
+00:02:40.073 --> 00:02:43.540
+Higher volatility makes the cap worth more, like any option.
+
+48
+00:02:44.160 --> 00:02:47.617
+The plain floater stays at par, so the capped floater falls.
+
+49
+00:02:47.617 --> 00:02:48.539
+The answer is A.
+
+50
+00:02:49.159 --> 00:02:51.496
+B is what a floored floater would do.
+
+51
+00:02:51.496 --> 00:02:55.982
+C forgets that the cap is an option, and options care about volatility.
+
+52
+00:02:56.602 --> 00:02:57.353
+On the list.
+
+53
+00:02:58.723 --> 00:02:59.764
+Question three.
+
+54
+00:02:59.764 --> 00:03:03.442
+The market conversion premium per share of Quantock's
+
+55
+00:03:03.442 --> 00:03:07.189
+convertible is closest to: A, three point three three.
+
+56
+00:03:07.189 --> 00:03:08.786
+B, two point one three.
+
+57
+00:03:08.786 --> 00:03:10.590
+Or C, one point four five.
+
+58
+00:03:11.210 --> 00:03:12.712
+What type of question is it?
+
+59
+00:03:17.852 --> 00:03:18.622
+Now solve it.
+
+60
+00:03:18.622 --> 00:03:19.627
+How sure are you?
+
+61
+00:03:33.417 --> 00:03:36.225
+This is the premium per share: work per share first.
+
+62
+00:03:36.845 --> 00:03:37.445
+Step one.
+
+63
+00:03:37.445 --> 00:03:42.117
+The market conversion price is the convertible's price over the ratio:
+
+64
+00:03:42.117 --> 00:03:46.856
+a thousand and eighty-five over forty, twenty-seven point one two five.
+
+65
+00:03:47.476 --> 00:03:48.010
+Step two.
+
+66
+00:03:48.010 --> 00:03:52.398
+Take off the share price, twenty-three eighty: three point three two five.
+
+67
+00:03:52.398 --> 00:03:53.347
+The answer is A.
+
+68
+00:03:53.967 --> 00:03:58.300
+B takes off the conversion price, twenty-five, instead of the share price.
+
+69
+00:03:58.300 --> 00:04:01.871
+C starts from the straight value instead of the market price.
+
+70
+00:04:02.491 --> 00:04:03.242
+On the list.
+
+71
+00:04:04.612 --> 00:04:05.544
+Question four.
+
+72
+00:04:05.544 --> 00:04:07.676
+Quantock's shares rise to forty,
+
+73
+00:04:07.676 --> 00:04:11.207
+and it calls the convertible at a thousand and fifty.
+
+74
+00:04:11.207 --> 00:04:16.003
+Hart should most likely: A, take the call price of a thousand and fifty.
+
+75
+00:04:16.003 --> 00:04:17.935
+B, hold the bond to maturity.
+
+76
+00:04:17.935 --> 00:04:21.532
+Or C, convert into forty shares worth sixteen hundred.
+
+77
+00:04:22.152 --> 00:04:23.654
+What type of question is it?
+
+78
+00:04:28.794 --> 00:04:29.564
+Now solve it.
+
+79
+00:04:29.564 --> 00:04:30.570
+How sure are you?
+
+80
+00:04:38.360 --> 00:04:39.813
+This is forced conversion.
+
+81
+00:04:40.433 --> 00:04:40.983
+Step one.
+
+82
+00:04:40.983 --> 00:04:44.406
+Converting gives forty shares at forty: sixteen hundred.
+
+83
+00:04:45.026 --> 00:04:45.626
+Step two.
+
+84
+00:04:45.626 --> 00:04:48.227
+The call price is a thousand and fifty,
+
+85
+00:04:48.227 --> 00:04:51.629
+so converting is worth five hundred and fifty more.
+
+86
+00:04:51.629 --> 00:04:52.563
+Hart converts.
+
+87
+00:04:52.563 --> 00:04:53.630
+The answer is C.
+
+88
+00:04:54.250 --> 00:04:54.923
+Step three.
+
+89
+00:04:54.923 --> 00:04:59.210
+That's exactly why issuers call convertibles once the shares are high:
+
+90
+00:04:59.210 --> 00:05:02.395
+to force conversion, which caps the holder's upside.
+
+91
+00:05:03.015 --> 00:05:05.085
+A gives up five hundred and fifty.
+
+92
+00:05:05.085 --> 00:05:09.407
+B ignores the call: once the bond is called, it won't be there to hold.
+
+93
+00:05:10.027 --> 00:05:10.778
+On the list.
+
+94
+00:05:12.148 --> 00:05:13.945
+So this one tested four things.
+
+95
+00:05:13.945 --> 00:05:16.552
+A capped floater's coupon is the lower of the
+
+96
+00:05:16.552 --> 00:05:19.334
+rate and the cap, discounted at the node's rate.
+
+97
+00:05:19.954 --> 00:05:23.794
+Higher volatility makes the cap worth more, so the capped floater falls.
+
+98
+00:05:24.414 --> 00:05:26.619
+For convertibles, work per share first.
+
+99
+00:05:27.239 --> 00:05:30.814
+And when a convertible is called with the shares high, you convert.
+
+100
+00:05:30.814 --> 00:05:32.149
+That's forced conversion.

@@ -1,0 +1,429 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.391
+This is end-of-chapter item set A for bonds with embedded options:
+
+2
+00:00:04.391 --> 00:00:06.851
+four exam-style questions on one case.
+
+3
+00:00:06.851 --> 00:00:10.993
+Each one is asked first, so try it before you watch the working.
+
+4
+00:00:11.613 --> 00:00:12.666
+Here's the case.
+
+5
+00:00:12.666 --> 00:00:17.538
+Grace Ng at Northcote Partners values Bond X, a three-year three point six
+
+6
+00:00:17.538 --> 00:00:22.345
+percent government bond, callable at par at the end of years one and two.
+
+7
+00:00:22.965 --> 00:00:26.623
+Exhibit one is the government par curve: one point nine,
+
+8
+00:00:26.623 --> 00:00:29.694
+two point five and two point nine five percent.
+
+9
+00:00:29.694 --> 00:00:34.594
+Exhibit two is the tree calibrated to it, with fourteen percent volatility.
+
+10
+00:00:35.214 --> 00:00:39.766
+The same bond with no call is worth a hundred and one point eight five.
+
+11
+00:00:39.766 --> 00:00:42.972
+And Ng's manager asks what would happen to Bond X,
+
+12
+00:00:42.972 --> 00:00:46.883
+and to its call, if volatility were raised to twenty percent.
+
+13
+00:00:47.503 --> 00:00:51.550
+The case stays on the left, and your answers build up along the bottom.
+
+14
+00:00:51.550 --> 00:00:54.571
+Name the pattern, solve it, and say how sure you are.
+
+15
+00:00:55.941 --> 00:00:57.197
+Question one.
+
+16
+00:00:57.197 --> 00:01:04.836
+The value of Bond X at the lowest node at year two is closest to: A, a hundred.
+
+17
+00:01:04.836 --> 00:01:05.803
+B, 100.68.
+
+18
+00:01:05.803 --> 00:01:07.060
+Or C, 104.28.
+
+19
+00:01:07.680 --> 00:01:09.755
+First, what type of question is this?
+
+20
+00:01:09.755 --> 00:01:10.709
+Name the pattern.
+
+21
+00:01:15.849 --> 00:01:19.036
+Now solve it, and say how sure you are: one, two or three.
+
+22
+00:01:30.826 --> 00:01:33.063
+This is an exercise check at one node.
+
+23
+00:01:33.063 --> 00:01:37.418
+The value is the lower of the call price and the value if it's not called.
+
+24
+00:01:38.038 --> 00:01:38.589
+Step one.
+
+25
+00:01:38.589 --> 00:01:41.592
+At the lowest year-two node, one payment is left:
+
+26
+00:01:41.592 --> 00:01:44.289
+a hundred and three point six, a year later.
+
+27
+00:01:44.909 --> 00:01:45.605
+Step two.
+
+28
+00:01:45.605 --> 00:01:51.944
+Divide by one plus the lowest year-two rate, two point eight nine six two percent.
+
+29
+00:01:51.944 --> 00:01:52.485
+100.68.
+
+30
+00:01:53.105 --> 00:01:53.781
+Step three.
+
+31
+00:01:53.781 --> 00:01:58.573
+That's above the call price of a hundred, so Northcote's bond is called there.
+
+32
+00:01:58.573 --> 00:02:00.785
+Its value at that node is a hundred.
+
+33
+00:02:00.785 --> 00:02:01.769
+The answer is A.
+
+34
+00:02:02.389 --> 00:02:03.894
+B forgets the call rule.
+
+35
+00:02:03.894 --> 00:02:06.027
+C adds the year-two coupon on top,
+
+36
+00:02:06.027 --> 00:02:09.980
+but a node's value never includes the coupon paid on that date.
+
+37
+00:02:10.600 --> 00:02:11.351
+On the list.
+
+38
+00:02:12.721 --> 00:02:14.513
+Question two.
+
+39
+00:02:14.513 --> 00:02:21.545
+The value of Bond X today is closest to: A, 101.85.
+
+40
+00:02:21.545 --> 00:02:22.924
+B, 101.31.
+
+41
+00:02:22.924 --> 00:02:24.716
+Or C, 101.69.
+
+42
+00:02:25.336 --> 00:02:26.838
+What type of question is it?
+
+43
+00:02:31.978 --> 00:02:32.748
+Now solve it.
+
+44
+00:02:32.748 --> 00:02:33.754
+How sure are you?
+
+45
+00:02:55.544 --> 00:02:59.485
+This is backward induction, with the call rule at both exercise dates.
+
+46
+00:03:00.105 --> 00:03:04.498
+Year two: a hundred and three point six over each rate.
+
+47
+00:03:04.498 --> 00:03:06.894
+98.60 and 99.78 are below par.
+
+48
+00:03:06.894 --> 00:03:11.607
+The bottom node, from question one, is called at a hundred.
+
+49
+00:03:12.227 --> 00:03:13.037
+Year one.
+
+50
+00:03:13.037 --> 00:03:18.531
+The upper node: average 98.60 and 99.78, add three point six,
+
+51
+00:03:18.531 --> 00:03:22.854
+divide by one point oh three five five four six.
+
+52
+00:03:22.854 --> 00:03:23.395
+99.26.
+
+53
+00:03:23.395 --> 00:03:30.329
+The lower node comes out at 100.78, above par, so it's called too: a hundred.
+
+54
+00:03:30.949 --> 00:03:34.247
+Today: average 99.26 and a hundred,
+
+55
+00:03:34.247 --> 00:03:39.617
+add three point six, and divide by one point oh one nine.
+
+56
+00:03:39.617 --> 00:03:40.277
+101.31.
+
+57
+00:03:40.277 --> 00:03:41.784
+The answer is B.
+
+58
+00:03:43.154 --> 00:03:46.822
+On the calculator: the year-two values in memories one and two,
+
+59
+00:03:46.822 --> 00:03:49.908
+the upper year-one value in memory three, then today.
+
+60
+00:03:50.528 --> 00:03:53.357
+A is the straight bond, which ignores the call.
+
+61
+00:03:53.357 --> 00:03:58.412
+C applies the rule at year two only, and misses the call at the lower year-one node.
+
+62
+00:03:59.032 --> 00:03:59.783
+On the list.
+
+63
+00:04:01.153 --> 00:04:02.599
+Question three.
+
+64
+00:04:02.599 --> 00:04:07.517
+Using your answer to question two, the value of the
+
+65
+00:04:07.517 --> 00:04:12.724
+call option embedded in Bond X is closest to: A, 1.31.
+
+66
+00:04:12.724 --> 00:04:13.496
+B, 1.85.
+
+67
+00:04:13.496 --> 00:04:14.556
+Or C, 0.55.
+
+68
+00:04:15.176 --> 00:04:16.679
+What type of question is it?
+
+69
+00:04:21.819 --> 00:04:22.588
+Now solve it.
+
+70
+00:04:22.588 --> 00:04:23.594
+How sure are you?
+
+71
+00:04:33.384 --> 00:04:37.966
+This is the identity from the second lesson: callable equals straight minus call.
+
+72
+00:04:38.586 --> 00:04:41.949
+So the call is the straight value minus the callable value.
+
+73
+00:04:42.569 --> 00:04:47.098
+The straight value is given in the case, 101.85,
+
+74
+00:04:47.098 --> 00:04:52.949
+and the callable value is your answer to question two, 101.31.
+
+75
+00:04:52.949 --> 00:04:55.120
+The call is worth 0.55.
+
+76
+00:04:55.120 --> 00:04:56.630
+The answer is C.
+
+77
+00:04:57.250 --> 00:05:01.508
+A and B both compare with par, which has nothing to do with the option's value.
+
+78
+00:05:02.128 --> 00:05:02.879
+On the list.
+
+79
+00:05:04.249 --> 00:05:05.183
+Question four.
+
+80
+00:05:05.183 --> 00:05:09.852
+If volatility were raised to twenty percent and the tree recalibrated,
+
+81
+00:05:09.852 --> 00:05:14.521
+the values of Bond X and its call would most likely: A, both increase.
+
+82
+00:05:14.521 --> 00:05:17.323
+B, Bond X decrease, and the call increase.
+
+83
+00:05:17.323 --> 00:05:20.658
+Or C, Bond X stay the same, and the call increase.
+
+84
+00:05:21.278 --> 00:05:22.780
+What type of question is it?
+
+85
+00:05:27.920 --> 00:05:28.689
+Now solve it.
+
+86
+00:05:28.689 --> 00:05:29.695
+How sure are you?
+
+87
+00:05:39.485 --> 00:05:42.348
+This is about volatility and an embedded option.
+
+88
+00:05:42.968 --> 00:05:43.529
+Step one.
+
+89
+00:05:43.529 --> 00:05:47.330
+Higher volatility makes the call worth more, like any option.
+
+90
+00:05:47.950 --> 00:05:48.504
+Step two.
+
+91
+00:05:48.504 --> 00:05:51.830
+The callable bond is the straight bond minus the call,
+
+92
+00:05:51.830 --> 00:05:56.018
+and the straight bond's value doesn't change in a recalibrated tree.
+
+93
+00:05:56.638 --> 00:05:57.663
+Step three.
+
+94
+00:05:57.663 --> 00:05:59.154
+So Bond X falls.
+
+95
+00:05:59.154 --> 00:06:05.863
+At twenty percent, Ng would find it worth 101.11, with the call at 0.74.
+
+96
+00:06:05.863 --> 00:06:07.354
+The answer is B.
+
+97
+00:06:07.974 --> 00:06:10.631
+A assumes more volatility means more value.
+
+98
+00:06:10.631 --> 00:06:13.042
+That's only true if you own the option.
+
+99
+00:06:13.042 --> 00:06:17.245
+C is thinking of the straight bond, which is the one that stays put.
+
+100
+00:06:17.865 --> 00:06:18.616
+On the list.
+
+101
+00:06:19.986 --> 00:06:21.967
+So item set A tested four things.
+
+102
+00:06:21.967 --> 00:06:25.988
+At a callable node, take the lower of the call price and the value.
+
+103
+00:06:26.608 --> 00:06:31.235
+Apply that rule at every exercise date, and carry the exercise value back.
+
+104
+00:06:31.855 --> 00:06:35.459
+The call is worth the straight value minus the callable value.
+
+105
+00:06:36.079 --> 00:06:39.567
+And higher volatility raises the option's value:
+
+106
+00:06:39.567 --> 00:06:42.473
+callable bonds fall, putable bonds rise.
+
+107
+00:06:42.473 --> 00:06:43.708
+Next, item set B.

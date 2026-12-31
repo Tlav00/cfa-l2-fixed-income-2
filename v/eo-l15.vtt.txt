@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.861
+Ventnor Robotics' three percent convertible:
+
+2
+00:00:02.861 --> 00:00:06.038
+a thousand of par converts into twenty-five shares.
+
+3
+00:00:06.038 --> 00:00:11.146
+The shares trade at thirty-two forty, and the convertible at a thousand and fifty.
+
+4
+00:00:11.146 --> 00:00:14.448
+The same bond without conversion, its straight value,
+
+5
+00:00:14.448 --> 00:00:16.815
+would be worth nine hundred and sixty.
+
+6
+00:00:17.435 --> 00:00:21.134
+The convertible's minimum value is the higher of two things.
+
+7
+00:00:21.134 --> 00:00:26.067
+Its conversion value: twenty-five times thirty-two forty, eight hundred and ten.
+
+8
+00:00:26.067 --> 00:00:28.964
+And its straight value: nine hundred and sixty.
+
+9
+00:00:28.964 --> 00:00:31.369
+So the floor is nine hundred and sixty.
+
+10
+00:00:31.989 --> 00:00:32.232
+Why?
+
+11
+00:00:32.232 --> 00:00:37.342
+If it traded below its conversion value, you'd buy it and convert for a sure profit.
+
+12
+00:00:37.342 --> 00:00:42.147
+If it traded below its straight value, you'd buy it and just hold it as a bond.
+
+13
+00:00:43.517 --> 00:00:44.423
+Now the premium.
+
+14
+00:00:44.423 --> 00:00:48.386
+If you buy the convertible and convert, what are you paying per share?
+
+15
+00:00:49.006 --> 00:00:50.838
+The market conversion price:
+
+16
+00:00:50.838 --> 00:00:54.501
+the convertible's price divided by the conversion ratio.
+
+17
+00:00:54.501 --> 00:00:57.706
+A thousand and fifty over twenty-five: forty-two.
+
+18
+00:00:58.326 --> 00:01:00.946
+The market conversion premium per share is
+
+19
+00:01:00.946 --> 00:01:03.628
+how much more that is than the share price.
+
+20
+00:01:03.628 --> 00:01:06.436
+Forty-two minus thirty-two forty: nine sixty.
+
+21
+00:01:07.056 --> 00:01:11.304
+And the premium ratio is that premium as a share of the share price.
+
+22
+00:01:11.304 --> 00:01:15.677
+Nine sixty over thirty-two forty: twenty-nine point six three percent.
+
+23
+00:01:16.297 --> 00:01:16.956
+Why pay it?
+
+24
+00:01:16.956 --> 00:01:19.834
+The extra nine sixty a share buys you the floor:
+
+25
+00:01:19.834 --> 00:01:22.472
+the right to keep a bond if the shares fall.
+
+26
+00:01:23.842 --> 00:01:24.945
+Two more numbers.
+
+27
+00:01:24.945 --> 00:01:28.255
+The downside risk: the premium over straight value.
+
+28
+00:01:28.255 --> 00:01:32.474
+The convertible's price divided by its straight value, minus one.
+
+29
+00:01:32.474 --> 00:01:37.666
+A thousand and fifty over nine sixty, minus one: nine point three eight percent.
+
+30
+00:01:38.286 --> 00:01:42.720
+That's roughly how far the convertible could fall if the shares collapsed,
+
+31
+00:01:42.720 --> 00:01:45.656
+because the bond would still be worth nine sixty.
+
+32
+00:01:45.656 --> 00:01:48.113
+The higher it is, the more downside risk.
+
+33
+00:01:48.533 --> 00:01:51.235
+But careful: the straight value isn't fixed.
+
+34
+00:01:51.235 --> 00:01:54.798
+It falls if rates rise, or if Ventnor's credit gets worse.
+
+35
+00:01:55.418 --> 00:01:56.338
+And the upside.
+
+36
+00:01:56.338 --> 00:02:01.364
+If the shares rise to fifty, the shareholders make fifty-four point three percent.
+
+37
+00:02:01.364 --> 00:02:04.920
+The convertible is worth at least twenty-five times fifty,
+
+38
+00:02:04.920 --> 00:02:09.579
+a thousand two hundred and fifty, which is nineteen percent above its price.
+
+39
+00:02:10.199 --> 00:02:13.304
+So you share in the upside, but less than a shareholder,
+
+40
+00:02:13.304 --> 00:02:16.022
+because the premium you paid comes off your gain.
+
+41
+00:02:17.392 --> 00:02:18.020
+Your turn.
+
+42
+00:02:18.020 --> 00:02:22.674
+Kirkby Biotech's convertible: a thousand par, a conversion ratio of forty,
+
+43
+00:02:22.674 --> 00:02:27.014
+shares at twenty-one fifty, the convertible at a thousand and twenty,
+
+44
+00:02:27.014 --> 00:02:29.969
+and a straight value of nine hundred and forty.
+
+45
+00:02:29.969 --> 00:02:32.862
+Find the minimum value, the premium per share,
+
+46
+00:02:32.862 --> 00:02:36.321
+the premium ratio, and the premium over straight value.
+
+47
+00:02:52.461 --> 00:02:56.761
+The minimum value: the higher of eight hundred and sixty and nine forty.
+
+48
+00:02:56.761 --> 00:02:57.418
+Nine forty.
+
+49
+00:02:58.038 --> 00:03:03.078
+The market conversion price is a thousand and twenty over forty, twenty-five fifty.
+
+50
+00:03:03.078 --> 00:03:05.081
+So the premium per share is four.
+
+51
+00:03:05.701 --> 00:03:10.783
+The premium ratio: four over twenty-one fifty, eighteen point six percent.
+
+52
+00:03:10.783 --> 00:03:13.256
+And the premium over straight value:
+
+53
+00:03:13.256 --> 00:03:16.621
+a thousand and twenty over nine forty, minus one.
+
+54
+00:03:16.621 --> 00:03:18.612
+Eight point five one percent.
+
+55
+00:03:19.982 --> 00:03:20.517
+To recap.
+
+56
+00:03:20.517 --> 00:03:25.208
+The minimum value is the higher of the conversion value and the straight value.
+
+57
+00:03:25.828 --> 00:03:30.631
+The market conversion price is the convertible's price over the conversion ratio,
+
+58
+00:03:30.631 --> 00:03:33.952
+and the premium per share is that minus the share price.
+
+59
+00:03:34.572 --> 00:03:38.345
+The premium ratio is the premium per share over the share price.
+
+60
+00:03:38.965 --> 00:03:42.830
+And the premium over straight value measures the downside risk.
+
+61
+00:03:42.830 --> 00:03:46.696
+Next up: valuing a convertible in the arbitrage-free framework.

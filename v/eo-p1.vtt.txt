@@ -1,0 +1,461 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:05.250
+These are practice questions on bonds with embedded options, with brand new numbers.
+
+2
+00:00:05.250 --> 00:00:09.280
+Each one stands on its own, and the routine is the same as always.
+
+3
+00:00:09.900 --> 00:00:11.727
+Answer before you see anything.
+
+4
+00:00:11.727 --> 00:00:13.083
+Name the pattern first.
+
+5
+00:00:13.083 --> 00:00:14.320
+Say how sure you are.
+
+6
+00:00:14.320 --> 00:00:16.914
+And learn the trap behind each wrong answer.
+
+7
+00:00:17.534 --> 00:00:19.034
+Six quick ones to start.
+
+8
+00:00:20.404 --> 00:00:21.175
+Question one.
+
+9
+00:00:21.175 --> 00:00:24.615
+A straight bond is worth a hundred and one point one five.
+
+10
+00:00:24.615 --> 00:00:28.174
+The same bond, callable, is worth ninety-nine point four oh,
+
+11
+00:00:28.174 --> 00:00:30.843
+and putable, a hundred and two point oh five.
+
+12
+00:00:30.843 --> 00:00:33.986
+The values of the call and the put are closest to: A,
+
+13
+00:00:33.986 --> 00:00:37.071
+call one point seven five, put nought point nine oh.
+
+14
+00:00:37.071 --> 00:00:40.333
+B, call nought point nine oh, put one point seven five.
+
+15
+00:00:40.333 --> 00:00:43.654
+Or C, call two point six five, put nought point nine oh.
+
+16
+00:00:44.274 --> 00:00:46.350
+First, what type of question is this?
+
+17
+00:00:46.350 --> 00:00:47.304
+Name the pattern.
+
+18
+00:00:52.444 --> 00:00:55.631
+Now solve it, and say how sure you are: one, two or three.
+
+19
+00:01:07.421 --> 00:01:10.356
+This is the pair of identities: callable is straight
+
+20
+00:01:10.356 --> 00:01:13.348
+minus the call, and putable is straight plus the put.
+
+21
+00:01:13.968 --> 00:01:16.984
+So the call is a hundred and one point one five
+
+22
+00:01:16.984 --> 00:01:20.258
+minus ninety-nine point four: one point seven five.
+
+23
+00:01:20.878 --> 00:01:24.085
+And the put is a hundred and two point oh five minus
+
+24
+00:01:24.085 --> 00:01:27.293
+a hundred and one point one five: nought point nine.
+
+25
+00:01:27.293 --> 00:01:28.280
+The answer is A.
+
+26
+00:01:28.900 --> 00:01:29.687
+B swaps them.
+
+27
+00:01:29.687 --> 00:01:34.105
+C takes the callable from the putable, which gives both options together.
+
+28
+00:01:35.475 --> 00:01:36.334
+Question two.
+
+29
+00:01:36.334 --> 00:01:40.035
+At a year-two node, a bond callable at a hundred and one
+
+30
+00:01:40.035 --> 00:01:44.066
+would be worth a hundred and one point six two if not called.
+
+31
+00:01:44.066 --> 00:01:49.353
+The value to use at that node is closest to: A, a hundred and one point six two.
+
+32
+00:01:49.353 --> 00:01:50.741
+B, a hundred and one.
+
+33
+00:01:50.741 --> 00:01:51.798
+Or C, a hundred.
+
+34
+00:01:52.418 --> 00:01:53.920
+What type of question is it?
+
+35
+00:01:59.060 --> 00:01:59.829
+Now solve it.
+
+36
+00:01:59.829 --> 00:02:00.835
+How sure are you?
+
+37
+00:02:08.625 --> 00:02:13.060
+This is the exercise check at a node: the lower of the call price and the value.
+
+38
+00:02:13.680 --> 00:02:16.515
+The lower of a hundred and one and a hundred
+
+39
+00:02:16.515 --> 00:02:19.286
+and one point six two is a hundred and one.
+
+40
+00:02:19.286 --> 00:02:21.992
+The issuer calls, and pays the call price.
+
+41
+00:02:21.992 --> 00:02:23.023
+The answer is B.
+
+42
+00:02:23.643 --> 00:02:24.895
+A ignores the call.
+
+43
+00:02:24.895 --> 00:02:28.848
+C uses par, but this bond's call price is a hundred and one.
+
+44
+00:02:30.218 --> 00:02:31.319
+Question three.
+
+45
+00:02:31.319 --> 00:02:35.065
+A callable bond is worth ninety-eight point two oh.
+
+46
+00:02:35.065 --> 00:02:40.426
+With the benchmark curve thirty basis points lower it's worth ninety-nine
+
+47
+00:02:40.426 --> 00:02:45.860
+point oh five, and thirty basis points higher, ninety-seven point four oh.
+
+48
+00:02:45.860 --> 00:02:49.238
+Its effective duration is closest to: A, 2.80.
+
+49
+00:02:49.238 --> 00:02:49.826
+B, 5.60.
+
+50
+00:02:49.826 --> 00:02:50.634
+Or C, 1.40.
+
+51
+00:02:51.254 --> 00:02:52.756
+What type of question is it?
+
+52
+00:02:57.896 --> 00:02:58.665
+Now solve it.
+
+53
+00:02:58.665 --> 00:02:59.671
+How sure are you?
+
+54
+00:03:13.461 --> 00:03:16.165
+This is effective duration: down minus up,
+
+55
+00:03:16.165 --> 00:03:19.061
+over two times the shift times today's value.
+
+56
+00:03:19.681 --> 00:03:24.776
+Ninety-nine point oh five minus ninety-seven point four is one point six five.
+
+57
+00:03:24.776 --> 00:03:28.238
+Two times nought point oh oh three times ninety-eight
+
+58
+00:03:28.238 --> 00:03:31.243
+point two is nought point five eight nine two.
+
+59
+00:03:31.863 --> 00:03:34.418
+One point six five over that: 2.80.
+
+60
+00:03:34.418 --> 00:03:35.586
+The answer is A.
+
+61
+00:03:36.206 --> 00:03:37.351
+B forgets the two.
+
+62
+00:03:37.351 --> 00:03:38.623
+C doubles the shift.
+
+63
+00:03:38.623 --> 00:03:42.883
+Thirty basis points is the move each way, nought point oh oh three.
+
+64
+00:03:44.253 --> 00:03:45.209
+Question four.
+
+65
+00:03:45.209 --> 00:03:50.671
+A convertible bond converts into twenty shares, which trade at forty-four fifty.
+
+66
+00:03:50.671 --> 00:03:53.812
+Its straight value is nine hundred and twenty.
+
+67
+00:03:53.812 --> 00:03:57.977
+Its minimum value is closest to: A, eight hundred and ninety.
+
+68
+00:03:57.977 --> 00:03:59.821
+B, nine hundred and twenty.
+
+69
+00:03:59.821 --> 00:04:00.982
+Or C, a thousand.
+
+70
+00:04:01.602 --> 00:04:03.104
+What type of question is it?
+
+71
+00:04:08.244 --> 00:04:09.013
+Now solve it.
+
+72
+00:04:09.013 --> 00:04:10.019
+How sure are you?
+
+73
+00:04:19.809 --> 00:04:22.090
+This is the convertible's minimum value:
+
+74
+00:04:22.090 --> 00:04:25.397
+the higher of its conversion value and its straight value.
+
+75
+00:04:26.017 --> 00:04:30.497
+The conversion value is twenty times forty-four fifty: eight hundred and ninety.
+
+76
+00:04:31.117 --> 00:04:34.569
+The higher of eight ninety and nine twenty is nine twenty.
+
+77
+00:04:34.569 --> 00:04:35.521
+The answer is B.
+
+78
+00:04:36.141 --> 00:04:37.880
+A takes the lower of the two.
+
+79
+00:04:37.880 --> 00:04:40.339
+C assumes par is a floor, which it isn't.
+
+80
+00:04:41.709 --> 00:04:42.728
+Question five.
+
+81
+00:04:42.728 --> 00:04:43.966
+Volatility falls.
+
+82
+00:04:43.966 --> 00:04:48.479
+A putable bond's model value, at a fixed O A S, and its O A S,
+
+83
+00:04:48.479 --> 00:04:52.338
+at its market price, would most likely: A, both rise.
+
+84
+00:04:52.338 --> 00:04:55.032
+B, the value fall and the O A S rise.
+
+85
+00:04:55.032 --> 00:04:56.197
+Or C, both fall.
+
+86
+00:04:56.816 --> 00:04:58.319
+What type of question is it?
+
+87
+00:05:03.459 --> 00:05:04.228
+Now solve it.
+
+88
+00:05:04.228 --> 00:05:05.234
+How sure are you?
+
+89
+00:05:15.024 --> 00:05:16.929
+This is volatility and a put.
+
+90
+00:05:17.549 --> 00:05:22.485
+Lower volatility makes the put worth less, so the putable bond's model value falls.
+
+91
+00:05:23.105 --> 00:05:26.005
+And at its market price, a lower model value
+
+92
+00:05:26.005 --> 00:05:28.905
+at every spread means less spread is needed.
+
+93
+00:05:28.905 --> 00:05:30.421
+So the O A S falls too.
+
+94
+00:05:30.421 --> 00:05:31.476
+The answer is C.
+
+95
+00:05:32.096 --> 00:05:34.491
+A and B both borrow callable logic,
+
+96
+00:05:34.491 --> 00:05:38.186
+where lower volatility raises the value and the O A S.
+
+97
+00:05:39.556 --> 00:05:40.522
+Question six.
+
+98
+00:05:40.522 --> 00:05:44.016
+A callable bond has a Z-spread of a hundred and
+
+99
+00:05:44.016 --> 00:05:47.510
+forty basis points and an O A S of ninety-five.
+
+100
+00:05:47.510 --> 00:05:52.267
+Its option cost is closest to: A, minus forty-five basis points.
+
+101
+00:05:52.267 --> 00:05:54.572
+B, two hundred and thirty-five.
+
+102
+00:05:54.572 --> 00:05:55.836
+Or C, forty-five.
+
+103
+00:05:56.456 --> 00:05:57.958
+What type of question is it?
+
+104
+00:06:03.098 --> 00:06:03.867
+Now solve it.
+
+105
+00:06:03.867 --> 00:06:04.873
+How sure are you?
+
+106
+00:06:12.663 --> 00:06:16.027
+This is the option cost: the Z-spread minus the O A S.
+
+107
+00:06:16.647 --> 00:06:21.000
+A hundred and forty minus ninety-five: forty-five basis points,
+
+108
+00:06:21.000 --> 00:06:24.179
+positive, as you'd expect for a callable bond.
+
+109
+00:06:24.179 --> 00:06:25.284
+The answer is C.
+
+110
+00:06:25.904 --> 00:06:28.100
+A takes them the wrong way round.
+
+111
+00:06:28.100 --> 00:06:31.361
+A negative option cost belongs to a putable bond.
+
+112
+00:06:31.361 --> 00:06:32.160
+B adds them.
+
+113
+00:06:33.530 --> 00:06:37.599
+Six patterns for your library: straight plus or minus the option,
+
+114
+00:06:37.599 --> 00:06:40.667
+the exercise check at a node, effective duration,
+
+115
+00:06:40.667 --> 00:06:45.175
+the convertible's floor, volatility and the option, and the option cost.

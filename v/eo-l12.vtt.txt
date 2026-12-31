@@ -1,0 +1,285 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.909
+Duration is the straight-line part of how a bond's price reacts to rates.
+
+2
+00:00:04.909 --> 00:00:09.502
+Convexity is the curve: how the duration itself changes as rates move.
+
+3
+00:00:10.122 --> 00:00:15.166
+Effective convexity uses the same three values as effective duration:
+
+4
+00:00:15.166 --> 00:00:18.966
+P V minus plus P V plus, minus two times P V nought,
+
+5
+00:00:18.966 --> 00:00:22.621
+all divided by the shift squared times P V nought.
+
+6
+00:00:23.241 --> 00:00:28.027
+If it's positive, the price gains more when rates fall than it loses when they rise.
+
+7
+00:00:28.027 --> 00:00:31.388
+That's good for the holder, and every straight bond has it.
+
+8
+00:00:32.008 --> 00:00:35.256
+If it's negative, the price gains less than it loses.
+
+9
+00:00:35.256 --> 00:00:39.302
+That's a callable bond when rates are low: the call caps the gain.
+
+10
+00:00:39.922 --> 00:00:43.679
+And since it uses the same three values as effective duration,
+
+11
+00:00:43.679 --> 00:00:46.892
+the exam often asks for both from one set of numbers.
+
+12
+00:00:48.262 --> 00:00:51.296
+Here are Hana's three point three percent bonds again,
+
+13
+00:00:51.296 --> 00:00:53.038
+with thirty basis point shifts.
+
+14
+00:00:53.658 --> 00:00:56.835
+The straight bond has a convexity of about plus eleven.
+
+15
+00:00:57.455 --> 00:01:00.969
+The callable bond's is minus one hundred and ninety-eight.
+
+16
+00:01:00.969 --> 00:01:04.544
+Its price rises only nought point six five when rates fall,
+
+17
+00:01:04.544 --> 00:01:07.573
+but drops nought point eight three when they rise.
+
+18
+00:01:08.193 --> 00:01:12.185
+The putable bond's is plus forty-four, even more than the straight bond.
+
+19
+00:01:12.805 --> 00:01:17.809
+The callable bond's working: a hundred point six two nine one, plus ninety-nine
+
+20
+00:01:17.809 --> 00:01:22.749
+point one five six six, minus two times ninety-nine point nine eight one nine.
+
+21
+00:01:22.749 --> 00:01:25.663
+That's minus nought point one seven eight one.
+
+22
+00:01:25.663 --> 00:01:28.323
+Divide by nought point oh oh three squared
+
+23
+00:01:28.323 --> 00:01:31.110
+times ninety-nine point nine eight one nine.
+
+24
+00:01:31.730 --> 00:01:33.138
+So: straight, positive.
+
+25
+00:01:33.138 --> 00:01:34.302
+Callable, negative.
+
+26
+00:01:34.302 --> 00:01:37.426
+Putable, positive, and more than the straight bond.
+
+27
+00:01:38.796 --> 00:01:40.183
+Here's what that looks like.
+
+28
+00:01:40.803 --> 00:01:44.674
+The straight bond's price line curves up gently, like a smile.
+
+29
+00:01:44.674 --> 00:01:46.297
+That's positive convexity.
+
+30
+00:01:46.917 --> 00:01:50.763
+The callable bond sits right on top of it when rates are high,
+
+31
+00:01:50.763 --> 00:01:54.547
+but on the left, where rates are low, it bends the other way.
+
+32
+00:01:54.547 --> 00:01:55.973
+The call holds it back.
+
+33
+00:01:55.973 --> 00:01:57.586
+That's negative convexity.
+
+34
+00:01:58.206 --> 00:02:01.676
+The putable bond follows the straight bond when rates are low,
+
+35
+00:02:01.676 --> 00:02:05.314
+and bends up more on the right, where the put holds its price up.
+
+36
+00:02:06.684 --> 00:02:10.117
+You can put the two together to estimate a price change:
+
+37
+00:02:10.117 --> 00:02:12.630
+minus effective duration times the shift,
+
+38
+00:02:12.630 --> 00:02:16.430
+plus a half times effective convexity times the shift squared.
+
+39
+00:02:17.050 --> 00:02:21.103
+For Hana's callable bond, if the curve rises fifty basis points:
+
+40
+00:02:21.103 --> 00:02:25.790
+minus two point four five times nought point oh oh five, plus a half times
+
+41
+00:02:25.790 --> 00:02:30.413
+minus one hundred and ninety-eight times nought point oh oh five squared.
+
+42
+00:02:31.033 --> 00:02:33.668
+That's minus one point two three percent,
+
+43
+00:02:33.668 --> 00:02:36.496
+minus another nought point two five percent.
+
+44
+00:02:36.496 --> 00:02:39.132
+About minus one point four seven percent.
+
+45
+00:02:39.752 --> 00:02:42.696
+Negative convexity works against you both ways.
+
+46
+00:02:42.696 --> 00:02:45.765
+A smaller gain when rates fall, and a bigger loss
+
+47
+00:02:45.765 --> 00:02:48.898
+when they rise, than duration alone would suggest.
+
+48
+00:02:49.518 --> 00:02:52.589
+That's part of why callable bonds pay a higher yield.
+
+49
+00:02:52.589 --> 00:02:55.312
+You're being paid to accept negative convexity.
+
+50
+00:02:56.682 --> 00:02:57.316
+Your turn.
+
+51
+00:02:57.316 --> 00:02:58.964
+A bond is worth a hundred.
+
+52
+00:02:58.964 --> 00:03:03.402
+With the curve twenty-five basis points lower it's worth a hundred and
+
+53
+00:03:03.402 --> 00:03:07.712
+one point two oh, and twenty-five higher, ninety-eight point six oh.
+
+54
+00:03:07.712 --> 00:03:08.917
+Effective duration?
+
+55
+00:03:08.917 --> 00:03:10.185
+Effective convexity?
+
+56
+00:03:10.185 --> 00:03:11.959
+And what kind of bond is it?
+
+57
+00:03:28.099 --> 00:03:31.930
+Duration: two point six divided by two times nought point
+
+58
+00:03:31.930 --> 00:03:35.895
+oh oh two five times a hundred, which is nought point five.
+
+59
+00:03:35.895 --> 00:03:36.903
+Five point two.
+
+60
+00:03:37.523 --> 00:03:41.180
+Convexity: a hundred and one point two plus ninety-eight
+
+61
+00:03:41.180 --> 00:03:44.707
+point six minus two hundred is minus nought point two.
+
+62
+00:03:44.707 --> 00:03:48.756
+Divide by nought point oh oh two five squared times a hundred.
+
+63
+00:03:48.756 --> 00:03:50.781
+Minus three hundred and twenty.
+
+64
+00:03:51.401 --> 00:03:53.952
+Negative convexity, so it's a callable bond,
+
+65
+00:03:53.952 --> 00:03:56.561
+with rates low enough for the call to matter.
+
+66
+00:03:57.931 --> 00:03:58.561
+To recap.
+
+67
+00:03:58.561 --> 00:04:03.389
+Effective convexity uses the same three values as effective duration.
+
+68
+00:04:04.009 --> 00:04:06.361
+A straight bond's convexity is positive.
+
+69
+00:04:06.981 --> 00:04:11.722
+A callable bond's is negative when rates are low, because the call caps the gain.
+
+70
+00:04:12.342 --> 00:04:16.314
+And a putable bond's is positive, and more than the straight bond's.
+
+71
+00:04:16.314 --> 00:04:19.118
+Next up: capped and floored floating-rate bonds.

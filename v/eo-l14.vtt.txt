@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.793
+A convertible bond is a bond whose holder can
+
+2
+00:00:02.793 --> 00:00:06.000
+exchange it for a fixed number of the issuer's shares.
+
+3
+00:00:06.620 --> 00:00:07.881
+Four terms you need.
+
+4
+00:00:07.881 --> 00:00:11.727
+The conversion ratio is how many shares you get for one bond.
+
+5
+00:00:11.727 --> 00:00:14.816
+Ventnor Robotics has a three percent convertible:
+
+6
+00:00:14.816 --> 00:00:18.221
+each thousand of par converts into twenty-five shares.
+
+7
+00:00:18.841 --> 00:00:22.619
+The conversion price is par divided by the conversion ratio.
+
+8
+00:00:22.619 --> 00:00:24.823
+A thousand over twenty-five: forty.
+
+9
+00:00:24.823 --> 00:00:28.916
+It's the share price at which converting just gives you back par.
+
+10
+00:00:29.536 --> 00:00:32.880
+The conversion value is what you'd get by converting now:
+
+11
+00:00:32.880 --> 00:00:35.402
+the share price times the conversion ratio.
+
+12
+00:00:35.402 --> 00:00:39.626
+With Ventnor's shares at thirty-two forty, that's eight hundred and ten.
+
+13
+00:00:40.246 --> 00:00:43.348
+And the conversion period is when you're allowed to convert.
+
+14
+00:00:44.718 --> 00:00:46.341
+Why do both sides like it?
+
+15
+00:00:46.341 --> 00:00:49.773
+The issuer pays a lower coupon than on a straight bond,
+
+16
+00:00:49.773 --> 00:00:53.206
+because investors are paying for the conversion option.
+
+17
+00:00:53.206 --> 00:00:56.326
+The cost to the issuer is possible dilution later.
+
+18
+00:00:56.946 --> 00:01:00.149
+The investor gets a share of the upside if the share
+
+19
+00:01:00.149 --> 00:01:03.104
+price rises, and still has a bond if it doesn't.
+
+20
+00:01:03.104 --> 00:01:05.875
+The cost to the investor is the lower coupon.
+
+21
+00:01:06.495 --> 00:01:10.240
+Think of a season ticket you could swap for a share in the club.
+
+22
+00:01:10.240 --> 00:01:11.995
+The ticket is your safety net.
+
+23
+00:01:11.995 --> 00:01:14.687
+The swap is your upside if the club takes off.
+
+24
+00:01:16.057 --> 00:01:17.806
+Now the features the exam names.
+
+25
+00:01:18.426 --> 00:01:21.646
+The conversion ratio is adjusted for stock splits and
+
+26
+00:01:21.646 --> 00:01:25.108
+stock dividends, so a split doesn't wipe out your option.
+
+27
+00:01:25.108 --> 00:01:29.117
+It's often adjusted for cash dividends above a set threshold, too.
+
+28
+00:01:29.737 --> 00:01:33.975
+A change-of-control clause protects you if the issuer is taken over.
+
+29
+00:01:33.975 --> 00:01:36.967
+You may get a put, or a better conversion ratio.
+
+30
+00:01:37.587 --> 00:01:39.393
+Many convertibles are callable.
+
+31
+00:01:39.393 --> 00:01:42.422
+When the shares are well above the conversion price,
+
+32
+00:01:42.422 --> 00:01:46.267
+the issuer calls, and you convert rather than take the call price.
+
+33
+00:01:46.267 --> 00:01:49.180
+That's forced conversion, and it caps your upside.
+
+34
+00:01:49.800 --> 00:01:50.909
+Some are putable.
+
+35
+00:01:50.909 --> 00:01:53.649
+A hard put means the issuer must pay cash.
+
+36
+00:01:53.649 --> 00:01:58.737
+A soft put means the issuer chooses how to pay: cash, shares, notes, or a mix.
+
+37
+00:02:00.107 --> 00:02:01.740
+Three relatives to tell apart.
+
+38
+00:02:02.360 --> 00:02:07.367
+An exchangeable bond converts into shares of a different company, not the issuer.
+
+39
+00:02:07.367 --> 00:02:10.952
+A company holding a stake in another firm might issue one.
+
+40
+00:02:11.572 --> 00:02:15.033
+A mandatorily convertible bond must convert at maturity.
+
+41
+00:02:15.033 --> 00:02:18.928
+There's no bond to fall back on, so it's much more like equity.
+
+42
+00:02:19.548 --> 00:02:22.031
+And a contingent convertible, or CoCo.
+
+43
+00:02:22.031 --> 00:02:25.821
+It converts automatically into shares, or is written down,
+
+44
+00:02:25.821 --> 00:02:31.179
+when a trigger is hit, typically a bank's capital ratio falling below a set level.
+
+45
+00:02:31.179 --> 00:02:32.812
+The holder has no choice.
+
+46
+00:02:32.812 --> 00:02:35.491
+It's there to absorb losses for the bank.
+
+47
+00:02:36.861 --> 00:02:37.541
+Your turn.
+
+48
+00:02:37.541 --> 00:02:38.493
+Name each one.
+
+49
+00:02:38.493 --> 00:02:42.639
+One: a bond that converts into shares of a different company.
+
+50
+00:02:42.639 --> 00:02:45.766
+Two: a bond that converts automatically if the
+
+51
+00:02:45.766 --> 00:02:48.961
+bank's capital ratio falls below seven percent.
+
+52
+00:02:48.961 --> 00:02:53.243
+Three: a put where the issuer chooses to pay in cash or shares.
+
+53
+00:03:04.383 --> 00:03:06.123
+One: an exchangeable bond.
+
+54
+00:03:06.743 --> 00:03:09.312
+Two: a contingent convertible, a CoCo.
+
+55
+00:03:09.932 --> 00:03:11.198
+Three: a soft put.
+
+56
+00:03:12.568 --> 00:03:13.168
+To recap.
+
+57
+00:03:13.168 --> 00:03:17.173
+The conversion price is par divided by the conversion ratio.
+
+58
+00:03:17.793 --> 00:03:21.849
+The conversion value is the share price times the conversion ratio.
+
+59
+00:03:22.469 --> 00:03:26.417
+An issuer call forces conversion, and puts can be hard or soft.
+
+60
+00:03:27.037 --> 00:03:31.633
+And know the three relatives: exchangeable, mandatory and contingent.
+
+61
+00:03:31.633 --> 00:03:34.964
+Next up: the pieces of a convertible bond's value.

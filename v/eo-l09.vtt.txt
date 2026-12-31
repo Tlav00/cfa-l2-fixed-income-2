@@ -1,0 +1,289 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:05.119
+For a straight bond, you can measure interest rate risk with modified duration.
+
+2
+00:00:05.119 --> 00:00:10.055
+But modified duration assumes the cash flows stay the same when yields change.
+
+3
+00:00:10.675 --> 00:00:12.925
+A callable bond's cash flows don't.
+
+4
+00:00:12.925 --> 00:00:17.105
+If rates fall, it may be called, and the later coupons disappear.
+
+5
+00:00:17.105 --> 00:00:19.098
+So you need effective duration.
+
+6
+00:00:19.518 --> 00:00:22.391
+Effective duration lets the cash flows change,
+
+7
+00:00:22.391 --> 00:00:26.638
+by revaluing the bond in the model after the benchmark curve shifts.
+
+8
+00:00:27.258 --> 00:00:31.295
+The formula: the value when the curve shifts down, minus the value
+
+9
+00:00:31.295 --> 00:00:35.577
+when it shifts up, divided by two times the shift times today's value.
+
+10
+00:00:36.197 --> 00:00:39.178
+P V minus is the value after a downward shift,
+
+11
+00:00:39.178 --> 00:00:43.392
+P V plus after an upward one, and the shift goes in as a decimal:
+
+12
+00:00:43.392 --> 00:00:46.503
+thirty basis points is nought point oh oh three.
+
+13
+00:00:47.873 --> 00:00:49.785
+Here's how it's done, in four steps.
+
+14
+00:00:50.405 --> 00:00:53.619
+One: start from the market price and find the O A S.
+
+15
+00:00:53.619 --> 00:00:56.709
+For Mortlake's callable bond, that's a hundred and
+
+16
+00:00:56.709 --> 00:00:59.862
+one point oh seven, and about fifteen basis points.
+
+17
+00:01:00.482 --> 00:01:03.226
+Two: shift the benchmark par curve down,
+
+18
+00:01:03.226 --> 00:01:07.410
+recalibrate the tree, add the same O A S, and value the bond.
+
+19
+00:01:07.410 --> 00:01:08.576
+That's P V minus.
+
+20
+00:01:09.196 --> 00:01:12.409
+Three: shift it up by the same amount and do it again.
+
+21
+00:01:12.409 --> 00:01:13.361
+That's P V plus.
+
+22
+00:01:13.981 --> 00:01:16.713
+Four: put the three values in the formula.
+
+23
+00:01:16.713 --> 00:01:20.030
+And notice the O A S stays the same in both shifts.
+
+24
+00:01:20.030 --> 00:01:21.981
+Only the benchmark rates move.
+
+25
+00:01:23.351 --> 00:01:26.884
+Here are Hana's numbers, with a thirty basis point shift.
+
+26
+00:01:26.884 --> 00:01:30.478
+Today, the bond is worth a hundred and one point oh seven.
+
+27
+00:01:31.098 --> 00:01:33.786
+With the par curve thirty basis points lower,
+
+28
+00:01:33.786 --> 00:01:37.251
+the tree gives a hundred and one point six six four seven.
+
+29
+00:01:37.251 --> 00:01:40.416
+With it thirty higher, a hundred point four six nine.
+
+30
+00:01:41.036 --> 00:01:45.352
+So the effective duration is a hundred and one point six six four
+
+31
+00:01:45.352 --> 00:01:49.535
+seven minus a hundred point four six nine, divided by two times
+
+32
+00:01:49.535 --> 00:01:53.784
+nought point oh oh three times a hundred and one point oh seven.
+
+33
+00:01:54.404 --> 00:01:59.881
+That's one point one nine five seven, divided by nought point six oh six four two.
+
+34
+00:01:59.881 --> 00:02:01.284
+One point nine seven.
+
+35
+00:02:01.904 --> 00:02:06.805
+On the calculator, in A O S mode: open a bracket, the two values subtracted,
+
+36
+00:02:06.805 --> 00:02:10.739
+close it, divide, then a second bracket with two times nought
+
+37
+00:02:10.739 --> 00:02:14.415
+point oh oh three times a hundred and one point oh seven.
+
+38
+00:02:15.035 --> 00:02:17.120
+So if the curve rises one percent,
+
+39
+00:02:17.120 --> 00:02:20.187
+the bond falls about one point nine seven percent.
+
+40
+00:02:20.187 --> 00:02:22.885
+The same bond without the call would have an
+
+41
+00:02:22.885 --> 00:02:25.829
+effective duration of about two point eight one.
+
+42
+00:02:25.829 --> 00:02:27.424
+The call makes it shorter.
+
+43
+00:02:28.794 --> 00:02:30.394
+Three things the exam checks.
+
+44
+00:02:31.014 --> 00:02:33.920
+One: effective duration works for any bond.
+
+45
+00:02:33.920 --> 00:02:39.327
+For a bond with no option, it gives almost the same answer as modified duration.
+
+46
+00:02:39.947 --> 00:02:41.602
+Two: it's a curve duration.
+
+47
+00:02:41.602 --> 00:02:44.240
+It measures a shift in the benchmark curve,
+
+48
+00:02:44.240 --> 00:02:47.245
+not a change in the bond's own yield to maturity.
+
+49
+00:02:47.865 --> 00:02:49.846
+Three: the order in the formula.
+
+50
+00:02:49.846 --> 00:02:53.993
+P V minus comes first, because the price is higher when rates fall.
+
+51
+00:02:53.993 --> 00:02:57.832
+Get it the wrong way round and you'll get a negative duration.
+
+52
+00:02:59.202 --> 00:02:59.816
+Your turn.
+
+53
+00:02:59.816 --> 00:03:02.951
+A putable bond is worth ninety-eight point four oh.
+
+54
+00:03:02.951 --> 00:03:07.131
+With the curve twenty-five basis points lower it's worth ninety-nine
+
+55
+00:03:07.131 --> 00:03:11.188
+point one oh, and twenty-five higher, ninety-seven point eight oh.
+
+56
+00:03:11.188 --> 00:03:13.032
+What's its effective duration?
+
+57
+00:03:13.032 --> 00:03:17.457
+And roughly how much does it fall if the curve rises fifty basis points?
+
+58
+00:03:33.597 --> 00:03:38.314
+Ninety-nine point one minus ninety-seven point eight is one point three.
+
+59
+00:03:38.314 --> 00:03:41.786
+Divide by two times nought point oh oh two five times
+
+60
+00:03:41.786 --> 00:03:45.782
+ninety-eight point four, which is nought point four nine two.
+
+61
+00:03:45.782 --> 00:03:47.027
+Two point six four.
+
+62
+00:03:47.647 --> 00:03:51.157
+So a fifty basis point rise knocks off about two point six
+
+63
+00:03:51.157 --> 00:03:54.849
+four times half a percent: about one point three two percent.
+
+64
+00:03:56.219 --> 00:03:56.903
+To recap.
+
+65
+00:03:56.903 --> 00:04:00.556
+Effective duration is P V minus, minus P V plus,
+
+66
+00:04:00.556 --> 00:04:04.208
+divided by two times the shift times P V nought.
+
+67
+00:04:04.208 --> 00:04:07.328
+It lets the cash flows change with rates.
+
+68
+00:04:07.948 --> 00:04:12.857
+You shift the benchmark par curve, recalibrate the tree and keep the same O A S.
+
+69
+00:04:13.477 --> 00:04:17.015
+Mortlake's callable bond has an effective duration of one
+
+70
+00:04:17.015 --> 00:04:20.925
+point nine seven, against two point eight one without the call.
+
+71
+00:04:21.545 --> 00:04:24.514
+It's a curve duration and it works for any bond.
+
+72
+00:04:24.514 --> 00:04:29.153
+Next up: how the durations of callable, putable and straight bonds compare.

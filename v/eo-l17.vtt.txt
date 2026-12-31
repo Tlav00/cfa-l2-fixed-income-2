@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.725
+Here's how a convertible's value depends on the share price.
+
+2
+00:00:03.725 --> 00:00:06.369
+It's a simplified picture of Ventnor's bond.
+
+3
+00:00:06.989 --> 00:00:09.720
+The dashed blue line is the straight value:
+
+4
+00:00:09.720 --> 00:00:12.577
+the bond's worth as a plain bond, nine sixty.
+
+5
+00:00:12.577 --> 00:00:17.658
+The dashed grey line is the conversion value: twenty-five times the share price.
+
+6
+00:00:18.278 --> 00:00:20.041
+The convertible sits above both.
+
+7
+00:00:20.041 --> 00:00:24.063
+It's never worth less than the higher of the two, and it's furthest above
+
+8
+00:00:24.063 --> 00:00:28.250
+them near the conversion price of forty, where the option is most uncertain.
+
+9
+00:00:28.870 --> 00:00:33.103
+On the left, with the shares far below forty, it's a busted convertible.
+
+10
+00:00:33.103 --> 00:00:34.808
+It acts like a straight bond.
+
+11
+00:00:35.428 --> 00:00:39.151
+In the middle, near forty, it's a hybrid: part bond, part shares.
+
+12
+00:00:39.771 --> 00:00:43.458
+On the right, with the shares well above forty, it's equity-like.
+
+13
+00:00:43.458 --> 00:00:46.520
+It moves almost one for one with the conversion value.
+
+14
+00:00:47.890 --> 00:00:49.272
+So which risks matter where?
+
+15
+00:00:49.892 --> 00:00:52.195
+A busted convertible is mostly a bond.
+
+16
+00:00:52.195 --> 00:00:55.347
+Its price moves with interest rates and the issuer's
+
+17
+00:00:55.347 --> 00:00:58.317
+credit spread, and hardly at all with the shares.
+
+18
+00:00:58.937 --> 00:01:03.836
+A hybrid reacts to everything: rates, spreads, the share price, and its volatility.
+
+19
+00:01:04.456 --> 00:01:07.360
+An equity-like convertible moves with the share price.
+
+20
+00:01:07.980 --> 00:01:12.201
+And if it's callable, an equity-like convertible has a ceiling of sorts.
+
+21
+00:01:12.201 --> 00:01:15.836
+The issuer calls, you convert rather than take the call price,
+
+22
+00:01:15.836 --> 00:01:18.181
+and your ride on the shares stops there.
+
+23
+00:01:19.551 --> 00:01:22.530
+Finally, next to the straight bond and the shares.
+
+24
+00:01:22.530 --> 00:01:26.819
+If Ventnor's shares rise to fifty, shareholders make fifty-four percent.
+
+25
+00:01:26.819 --> 00:01:29.679
+The convertible makes at least nineteen percent.
+
+26
+00:01:29.679 --> 00:01:31.645
+The straight bond doesn't change.
+
+27
+00:01:32.265 --> 00:01:36.402
+If the shares fall to twenty, shareholders lose thirty-eight percent.
+
+28
+00:01:36.402 --> 00:01:40.118
+The convertible can't fall much below its floor of nine sixty:
+
+29
+00:01:40.118 --> 00:01:43.115
+a loss of about eight and a half percent at worst,
+
+30
+00:01:43.115 --> 00:01:45.273
+as long as the straight value holds.
+
+31
+00:01:45.893 --> 00:01:49.028
+So against the shares, the convertible has less upside,
+
+32
+00:01:49.028 --> 00:01:53.189
+because you paid a premium, and much less downside, because of the floor.
+
+33
+00:01:53.809 --> 00:01:56.768
+Against a straight bond, it pays a lower coupon,
+
+34
+00:01:56.768 --> 00:01:58.988
+but gives you a share of the upside.
+
+35
+00:01:58.988 --> 00:02:02.255
+The lower yield is the cost of the conversion option.
+
+36
+00:02:03.625 --> 00:02:04.284
+Your turn.
+
+37
+00:02:04.284 --> 00:02:06.658
+Ventnor's conversion price is forty.
+
+38
+00:02:06.658 --> 00:02:08.768
+One: the shares fall to fifteen.
+
+39
+00:02:08.768 --> 00:02:12.989
+Which zone is the convertible in, and what moves its price most?
+
+40
+00:02:12.989 --> 00:02:18.462
+Two: the shares rise to seventy and Ventnor calls the bond at a thousand and fifty.
+
+41
+00:02:18.462 --> 00:02:19.451
+What do you do?
+
+42
+00:02:30.591 --> 00:02:31.575
+One: it's busted.
+
+43
+00:02:31.575 --> 00:02:34.353
+It acts like a straight bond, so its price moves
+
+44
+00:02:34.353 --> 00:02:37.131
+with interest rates and Ventnor's credit spread.
+
+45
+00:02:37.751 --> 00:02:38.767
+Two: you convert.
+
+46
+00:02:38.767 --> 00:02:41.696
+Twenty-five shares at seventy are worth seventeen
+
+47
+00:02:41.696 --> 00:02:44.564
+hundred and fifty, far more than the call price.
+
+48
+00:02:45.934 --> 00:02:46.467
+To recap.
+
+49
+00:02:46.467 --> 00:02:50.732
+A convertible is worth at least the higher of its straight value and its
+
+50
+00:02:50.732 --> 00:02:55.233
+conversion value, and it sits furthest above them near the conversion price.
+
+51
+00:02:55.853 --> 00:02:57.600
+Busted, it acts like a bond.
+
+52
+00:02:57.600 --> 00:02:58.722
+Hybrid, like both.
+
+53
+00:02:58.722 --> 00:03:00.531
+Equity-like, like the shares.
+
+54
+00:03:01.151 --> 00:03:04.707
+Against the shares, it has less upside and much less downside.
+
+55
+00:03:05.327 --> 00:03:09.452
+Against a straight bond, a lower coupon, plus a share of the upside.
+
+56
+00:03:09.452 --> 00:03:10.786
+And that's the module.
+
+57
+00:03:10.786 --> 00:03:13.091
+Next up: the end-of-chapter questions.

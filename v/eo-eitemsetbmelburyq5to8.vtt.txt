@@ -1,0 +1,457 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.756
+Item set B: four more questions, this time on a corporate callable bond.
+
+2
+00:00:04.756 --> 00:00:09.070
+Duration, convexity, and what the option-adjusted spread tells you.
+
+3
+00:00:09.690 --> 00:00:14.456
+Leo Banks at Melbury Asset Management holds a five-year four point two
+
+4
+00:00:14.456 --> 00:00:19.561
+percent callable corporate bond, priced at a hundred and one point four oh.
+
+5
+00:00:19.561 --> 00:00:24.463
+Its O A S is eighty-five basis points, using fifteen percent volatility.
+
+6
+00:00:25.083 --> 00:00:28.583
+Exhibit one gives the model values, with the same O A S,
+
+7
+00:00:28.583 --> 00:00:33.333
+when the benchmark par curve shifts down and up by twenty-five basis points:
+
+8
+00:00:33.333 --> 00:00:37.395
+a hundred and one point nine five, and a hundred point seven two.
+
+9
+00:00:38.015 --> 00:00:41.684
+Bonds with the same rating and liquidity have an O A S of
+
+10
+00:00:41.684 --> 00:00:45.738
+about seventy basis points, also at fifteen percent volatility.
+
+11
+00:00:45.738 --> 00:00:48.892
+And this bond's Z-spread is a hundred and twenty.
+
+12
+00:00:49.512 --> 00:00:52.069
+Finally, Banks asks what would happen to
+
+13
+00:00:52.069 --> 00:00:54.946
+the O A S with a lower volatility assumption.
+
+14
+00:00:54.946 --> 00:00:56.417
+Same routine as before.
+
+15
+00:00:57.787 --> 00:00:59.198
+Question five.
+
+16
+00:00:59.198 --> 00:01:06.758
+Based on Exhibit one, the bond's effective duration is closest to: A, 2.43.
+
+17
+00:01:06.758 --> 00:01:07.564
+B, 4.85.
+
+18
+00:01:07.564 --> 00:01:08.673
+Or C, 0.24.
+
+19
+00:01:09.293 --> 00:01:11.368
+First, what type of question is this?
+
+20
+00:01:11.368 --> 00:01:12.322
+Name the pattern.
+
+21
+00:01:17.462 --> 00:01:20.649
+Now solve it, and say how sure you are: one, two or three.
+
+22
+00:01:34.439 --> 00:01:37.277
+This is effective duration from three values:
+
+23
+00:01:37.277 --> 00:01:41.816
+the value after a downward shift, minus the value after an upward shift,
+
+24
+00:01:41.816 --> 00:01:44.653
+over two times the shift times today's value.
+
+25
+00:01:45.273 --> 00:01:45.882
+Step one.
+
+26
+00:01:45.882 --> 00:01:50.346
+P V minus is a hundred and one point nine five, P V plus a hundred
+
+27
+00:01:50.346 --> 00:01:54.405
+point seven two, today's value a hundred and one point four,
+
+28
+00:01:54.405 --> 00:01:59.207
+and the shift is twenty-five basis points: nought point oh oh two five.
+
+29
+00:01:59.827 --> 00:02:00.381
+Step two.
+
+30
+00:02:00.381 --> 00:02:02.718
+The difference is one point two three.
+
+31
+00:02:02.718 --> 00:02:05.978
+Two times nought point oh oh two five times a hundred
+
+32
+00:02:05.978 --> 00:02:08.992
+and one point four is nought point five oh seven.
+
+33
+00:02:09.612 --> 00:02:10.422
+Step three.
+
+34
+00:02:10.422 --> 00:02:14.690
+One point two three over nought point five oh seven: 2.43.
+
+35
+00:02:14.690 --> 00:02:15.867
+The answer is A.
+
+36
+00:02:16.487 --> 00:02:18.875
+B forgets the two in the bottom line.
+
+37
+00:02:18.875 --> 00:02:21.135
+There are two shifts, one each way.
+
+38
+00:02:21.135 --> 00:02:24.363
+C turns twenty-five basis points into nought point
+
+39
+00:02:24.363 --> 00:02:27.655
+oh two five instead of nought point oh oh two five.
+
+40
+00:02:28.275 --> 00:02:29.026
+On the list.
+
+41
+00:02:30.396 --> 00:02:31.826
+Question six.
+
+42
+00:02:31.826 --> 00:02:40.850
+Based on Exhibit one, the bond's effective convexity is closest to: A, plus 205.1.
+
+43
+00:02:40.850 --> 00:02:42.501
+B, minus 102.6.
+
+44
+00:02:42.501 --> 00:02:44.482
+Or C, minus 205.1.
+
+45
+00:02:45.102 --> 00:02:46.604
+What type of question is it?
+
+46
+00:02:51.744 --> 00:02:52.513
+Now solve it.
+
+47
+00:02:52.513 --> 00:02:53.519
+How sure are you?
+
+48
+00:03:09.309 --> 00:03:12.505
+This is effective convexity, from the same three values.
+
+49
+00:03:13.125 --> 00:03:14.638
+Step one, the top line.
+
+50
+00:03:14.638 --> 00:03:18.912
+A hundred and one point nine five plus a hundred point seven two,
+
+51
+00:03:18.912 --> 00:03:21.871
+minus two times a hundred and one point four.
+
+52
+00:03:21.871 --> 00:03:23.778
+Minus nought point one three.
+
+53
+00:03:24.398 --> 00:03:25.988
+Step two, the bottom line.
+
+54
+00:03:25.988 --> 00:03:30.390
+Nought point oh oh two five squared, times a hundred and one point four.
+
+55
+00:03:30.390 --> 00:03:33.386
+Nought point oh oh oh six three three seven five.
+
+56
+00:03:34.006 --> 00:03:34.853
+Step three.
+
+57
+00:03:34.853 --> 00:03:39.398
+Minus nought point one three, divided by that: minus 205.1.
+
+58
+00:03:39.398 --> 00:03:44.404
+Negative, as you'd expect for a callable bond whose call matters.
+
+59
+00:03:44.404 --> 00:03:45.637
+The answer is C.
+
+60
+00:03:46.257 --> 00:03:47.777
+A drops the minus sign.
+
+61
+00:03:47.777 --> 00:03:52.865
+B puts a two in the bottom line, the way duration has, but convexity doesn't.
+
+62
+00:03:53.485 --> 00:03:54.236
+On the list.
+
+63
+00:03:55.606 --> 00:03:56.637
+Question seven.
+
+64
+00:03:56.637 --> 00:04:01.929
+Compared with bonds of the same rating and liquidity, Melbury's callable bond
+
+65
+00:04:01.929 --> 00:04:07.152
+is most likely: A, overvalued, because its Z-spread is well above its O A S.
+
+66
+00:04:07.152 --> 00:04:10.588
+B, undervalued, because its O A S is above theirs.
+
+67
+00:04:10.588 --> 00:04:14.849
+Or C, fairly valued, because the option cost explains the gap.
+
+68
+00:04:15.469 --> 00:04:16.971
+What type of question is it?
+
+69
+00:04:22.111 --> 00:04:22.881
+Now solve it.
+
+70
+00:04:22.881 --> 00:04:23.887
+How sure are you?
+
+71
+00:04:33.677 --> 00:04:35.887
+This is relative value with the O A S.
+
+72
+00:04:36.507 --> 00:04:37.168
+Step one.
+
+73
+00:04:37.168 --> 00:04:40.470
+The peers have the same rating and liquidity,
+
+74
+00:04:40.470 --> 00:04:43.479
+and their O A S uses the same volatility.
+
+75
+00:04:43.479 --> 00:04:45.534
+So compare O A S with O A S.
+
+76
+00:04:46.154 --> 00:04:46.734
+Step two.
+
+77
+00:04:46.734 --> 00:04:51.566
+Melbury's bond has eighty-five basis points, against seventy for the peers.
+
+78
+00:04:51.566 --> 00:04:54.853
+That's fifteen basis points more for the same risk.
+
+79
+00:04:55.473 --> 00:04:56.169
+Step three.
+
+80
+00:04:56.169 --> 00:05:00.411
+More spread for the same risk means the bond is cheap: undervalued.
+
+81
+00:05:00.411 --> 00:05:01.424
+The answer is B.
+
+82
+00:05:02.044 --> 00:05:05.948
+A and C both look at the gap between the Z-spread and the O A S.
+
+83
+00:05:05.948 --> 00:05:10.400
+That gap, thirty-five basis points, is the option cost: pay for the call.
+
+84
+00:05:10.400 --> 00:05:13.205
+It doesn't tell you whether the bond is cheap.
+
+85
+00:05:13.825 --> 00:05:14.576
+On the list.
+
+86
+00:05:15.946 --> 00:05:17.027
+Question eight.
+
+87
+00:05:17.027 --> 00:05:20.196
+If Banks used a lower volatility assumption,
+
+88
+00:05:20.196 --> 00:05:23.653
+the bond's O A S would most likely: A, increase.
+
+89
+00:05:23.653 --> 00:05:24.518
+B, decrease.
+
+90
+00:05:24.518 --> 00:05:25.742
+Or C, not change.
+
+91
+00:05:26.362 --> 00:05:27.864
+What type of question is it?
+
+92
+00:05:33.004 --> 00:05:33.774
+Now solve it.
+
+93
+00:05:33.774 --> 00:05:34.779
+How sure are you?
+
+94
+00:05:44.569 --> 00:05:48.191
+This is about volatility and the O A S, for a callable bond.
+
+95
+00:05:48.811 --> 00:05:49.369
+Step one.
+
+96
+00:05:49.369 --> 00:05:52.031
+Lower volatility makes the call worth less.
+
+97
+00:05:52.651 --> 00:05:53.172
+Step two.
+
+98
+00:05:53.172 --> 00:05:56.065
+So at any spread, the tree values the bond higher.
+
+99
+00:05:56.685 --> 00:05:57.403
+Step three.
+
+100
+00:05:57.403 --> 00:06:02.238
+To bring that higher value down to the market price, you need more spread.
+
+101
+00:06:02.238 --> 00:06:03.740
+So the O A S increases.
+
+102
+00:06:03.740 --> 00:06:04.786
+The answer is A.
+
+103
+00:06:05.406 --> 00:06:08.399
+B is what a putable bond's O A S would do.
+
+104
+00:06:08.399 --> 00:06:12.104
+C assumes the O A S is fixed, but only the price is.
+
+105
+00:06:12.104 --> 00:06:15.667
+The O A S depends on the model and its volatility.
+
+106
+00:06:16.287 --> 00:06:17.038
+On the list.
+
+107
+00:06:18.408 --> 00:06:20.600
+So item set B tested four things.
+
+108
+00:06:20.600 --> 00:06:23.059
+Effective duration from three values.
+
+109
+00:06:23.679 --> 00:06:26.110
+Effective convexity from the same three,
+
+110
+00:06:26.110 --> 00:06:29.028
+negative for a callable bond whose call matters.
+
+111
+00:06:29.648 --> 00:06:32.334
+Relative value: compare O A S with O A S,
+
+112
+00:06:32.334 --> 00:06:36.002
+because the gap to the Z-spread is just the option cost.
+
+113
+00:06:36.622 --> 00:06:40.905
+And for a callable bond, lower volatility means a higher O A S.
+
+114
+00:06:40.905 --> 00:06:42.673
+Next, the short questions.

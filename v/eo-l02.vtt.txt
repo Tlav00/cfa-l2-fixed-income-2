@@ -1,0 +1,233 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.626
+Every bond with an embedded option can be split into two
+
+2
+00:00:03.626 --> 00:00:07.320
+pieces you already understand: a plain bond, and an option.
+
+3
+00:00:07.940 --> 00:00:10.847
+A callable bond is a straight bond minus a call.
+
+4
+00:00:10.847 --> 00:00:15.633
+You own the straight bond, and you've sold the issuer the right to buy it back.
+
+5
+00:00:15.633 --> 00:00:18.056
+So the value of the callable bond is the
+
+6
+00:00:18.056 --> 00:00:20.842
+straight bond's value, minus the call's value.
+
+7
+00:00:21.462 --> 00:00:24.138
+A putable bond is a straight bond plus a put.
+
+8
+00:00:24.138 --> 00:00:28.004
+You own the straight bond, and you own the right to sell it back.
+
+9
+00:00:28.004 --> 00:00:29.610
+So you add the put's value.
+
+10
+00:00:30.230 --> 00:00:33.567
+The straight bond, also called the option-free bond,
+
+11
+00:00:33.567 --> 00:00:38.507
+is the same bond without the option: same issuer, same coupon, same maturity.
+
+12
+00:00:39.877 --> 00:00:40.935
+Here's an example.
+
+13
+00:00:40.935 --> 00:00:43.462
+Torrington Power has three five-year bonds,
+
+14
+00:00:43.462 --> 00:00:45.931
+all with a four and a half percent coupon.
+
+15
+00:00:46.551 --> 00:00:49.836
+The straight bond is worth a hundred and four point three oh.
+
+16
+00:00:50.456 --> 00:00:54.218
+The callable bond trades at a hundred and two point one five.
+
+17
+00:00:54.218 --> 00:00:57.487
+The gap is the value of the call: two point one five.
+
+18
+00:00:57.487 --> 00:01:00.695
+That's what the issuer's right to buy back is worth.
+
+19
+00:01:01.315 --> 00:01:04.806
+The putable bond is worth a hundred and five point seven oh.
+
+20
+00:01:04.806 --> 00:01:09.636
+It's worth more than the straight bond, by the value of the put: one point four oh.
+
+21
+00:01:10.256 --> 00:01:12.631
+If one bond had both a call and a put,
+
+22
+00:01:12.631 --> 00:01:16.880
+its value would be the straight value, minus the call, plus the put.
+
+23
+00:01:16.880 --> 00:01:19.129
+A hundred and three point five five.
+
+24
+00:01:19.749 --> 00:01:23.660
+So if you know any two of the three pieces, you can work out the third.
+
+25
+00:01:23.660 --> 00:01:24.762
+The exam loves that.
+
+26
+00:01:26.132 --> 00:01:27.576
+What does that mean in the market?
+
+27
+00:01:28.196 --> 00:01:32.611
+A callable bond is always worth less than the same bond without the call.
+
+28
+00:01:32.611 --> 00:01:36.482
+So it trades at a lower price, or it has to pay a higher coupon.
+
+29
+00:01:36.482 --> 00:01:39.627
+That extra is your payment for the call you've sold.
+
+30
+00:01:40.247 --> 00:01:43.388
+A putable bond is worth more than the straight bond.
+
+31
+00:01:43.388 --> 00:01:46.046
+So it trades higher, or pays a lower coupon.
+
+32
+00:01:46.046 --> 00:01:47.496
+You've paid for the put.
+
+33
+00:01:48.116 --> 00:01:50.109
+Think of it like selling insurance.
+
+34
+00:01:50.109 --> 00:01:54.208
+With a callable bond, you're the insurer: the issuer pays you a premium,
+
+35
+00:01:54.208 --> 00:01:57.225
+in the form of a higher yield, for the right to call.
+
+36
+00:01:57.845 --> 00:02:00.966
+The straight bond's value comes from the yield curve.
+
+37
+00:02:00.966 --> 00:02:02.909
+The option's value needs a model.
+
+38
+00:02:02.909 --> 00:02:04.205
+That's the next video.
+
+39
+00:02:05.575 --> 00:02:06.228
+Your turn.
+
+40
+00:02:06.228 --> 00:02:10.537
+Exford Telecom's straight bond is worth ninety-eight point six oh,
+
+41
+00:02:10.537 --> 00:02:13.671
+and its putable bond a hundred point three five.
+
+42
+00:02:13.671 --> 00:02:18.373
+A callable bond with the same terms trades at ninety-seven point two oh.
+
+43
+00:02:18.373 --> 00:02:19.809
+What is the put worth?
+
+44
+00:02:19.809 --> 00:02:20.397
+The call?
+
+45
+00:02:20.397 --> 00:02:21.768
+And a bond with both?
+
+46
+00:02:34.908 --> 00:02:39.083
+The put: a hundred point three five minus ninety-eight point six.
+
+47
+00:02:39.083 --> 00:02:40.432
+One point seven five.
+
+48
+00:02:41.052 --> 00:02:44.876
+The call: ninety-eight point six minus ninety-seven point two.
+
+49
+00:02:44.876 --> 00:02:45.986
+One point four oh.
+
+50
+00:02:46.606 --> 00:02:51.010
+A bond with both: ninety-eight point six, minus the call, plus the put.
+
+51
+00:02:51.010 --> 00:02:52.809
+Ninety-eight point nine five.
+
+52
+00:02:54.179 --> 00:02:54.750
+To recap.
+
+53
+00:02:54.750 --> 00:02:58.048
+A callable bond is the straight bond minus the call.
+
+54
+00:02:58.668 --> 00:03:01.565
+A putable bond is the straight bond plus the put.
+
+55
+00:03:02.185 --> 00:03:05.198
+So the call is the straight bond minus the callable,
+
+56
+00:03:05.198 --> 00:03:08.154
+and the put is the putable minus the straight bond.
+
+57
+00:03:08.774 --> 00:03:13.491
+A callable bond trades lower and yields more; a putable bond the reverse.
+
+58
+00:03:13.491 --> 00:03:17.046
+Next up: valuing all of this in an arbitrage-free tree.

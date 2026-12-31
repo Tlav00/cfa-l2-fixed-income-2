@@ -1,0 +1,665 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.182
+This is the first end-of-chapter video for bonds with embedded options.
+
+2
+00:00:04.182 --> 00:00:07.443
+It puts every formula and every fact you need to remember
+
+3
+00:00:07.443 --> 00:00:10.590
+in one place, so you can write them into your notebook.
+
+4
+00:00:11.210 --> 00:00:12.849
+First, nine formula cards.
+
+5
+00:00:12.849 --> 00:00:17.263
+Each one says what the letters mean, gives you a trick to remember it,
+
+6
+00:00:17.263 --> 00:00:20.227
+and works one example with the calculator keys.
+
+7
+00:00:20.227 --> 00:00:24.830
+Most use Mortlake Water's bonds, valued on a par curve of two point four,
+
+8
+00:00:24.830 --> 00:00:29.685
+two point nine and three point three percent, with twelve percent volatility.
+
+9
+00:00:30.305 --> 00:00:33.579
+Then the facts that aren't calculations, by learning outcome.
+
+10
+00:00:34.199 --> 00:00:37.270
+After each card there's a short pause to write it down.
+
+11
+00:00:37.270 --> 00:00:39.950
+Pause the video for longer whenever you need to.
+
+12
+00:00:41.320 --> 00:00:41.904
+Card one.
+
+13
+00:00:41.904 --> 00:00:45.282
+A callable bond is the straight bond minus the call.
+
+14
+00:00:45.282 --> 00:00:48.465
+A putable bond is the straight bond plus the put.
+
+15
+00:00:49.085 --> 00:00:52.379
+The straight bond is the same bond with no option:
+
+16
+00:00:52.379 --> 00:00:55.015
+same issuer, same coupon, same maturity.
+
+17
+00:00:55.635 --> 00:00:59.428
+The trick: with a callable bond you've sold a call, so it's minus.
+
+18
+00:00:59.428 --> 00:01:02.187
+With a putable bond you own a put, so it's plus.
+
+19
+00:01:02.807 --> 00:01:08.576
+The example: Mortlake's four percent callable is worth 101.35,
+
+20
+00:01:08.576 --> 00:01:13.322
+against 101.98 straight, so the call is worth 0.63.
+
+21
+00:01:13.322 --> 00:01:20.952
+Its three and a quarter percent putable is worth 100.95, so the put is worth 1.09.
+
+22
+00:01:28.742 --> 00:01:31.268
+Card two, the rule at each exercise node.
+
+23
+00:01:31.268 --> 00:01:33.855
+For a callable bond, take the lower of the
+
+24
+00:01:33.855 --> 00:01:36.565
+call price and the value if it's not called.
+
+25
+00:01:36.565 --> 00:01:41.370
+For a putable bond, the higher of the put price and the value if it's not put.
+
+26
+00:01:41.990 --> 00:01:46.122
+V H and V L are the two values a year later, after their own rule.
+
+27
+00:01:46.122 --> 00:01:49.190
+And r is the rate at the node you're standing on.
+
+28
+00:01:49.810 --> 00:01:53.738
+The trick: the issuer pays the lower amount, and you collect the higher one.
+
+29
+00:01:54.358 --> 00:01:58.825
+The example: Mortlake's four percent bond at the lower year-one node.
+
+30
+00:01:58.825 --> 00:02:02.710
+Average ninety-nine point nine oh eight eight and a hundred,
+
+31
+00:02:02.710 --> 00:02:06.854
+add four, divide by one point oh three oh one oh four: 100.9164.
+
+32
+00:02:06.854 --> 00:02:10.092
+Above the call price, so it's called at a hundred.
+
+33
+00:02:17.882 --> 00:02:18.590
+Card three.
+
+34
+00:02:18.590 --> 00:02:22.707
+The option-adjusted spread is the constant spread added to every
+
+35
+00:02:22.707 --> 00:02:26.695
+rate in the tree, so the tree's value equals the market price.
+
+36
+00:02:26.695 --> 00:02:29.783
+The option cost is the Z-spread minus the O A S.
+
+37
+00:02:30.403 --> 00:02:34.475
+The Z-spread is measured over the spot curve and ignores the option.
+
+38
+00:02:34.475 --> 00:02:38.128
+The O A S is measured in the tree, with the option taken out.
+
+39
+00:02:38.748 --> 00:02:40.778
+The trick: for a callable bond,
+
+40
+00:02:40.778 --> 00:02:44.445
+the Z-spread is above the O A S, a positive option cost.
+
+41
+00:02:44.445 --> 00:02:47.458
+For a putable bond it's below, a negative one.
+
+42
+00:02:48.078 --> 00:02:51.793
+The example: Mortlake's callable at a hundred and one
+
+43
+00:02:51.793 --> 00:02:55.859
+point oh seven has an O A S of about fifteen basis points,
+
+44
+00:02:55.859 --> 00:02:59.925
+a Z-spread of about 32, and so an option cost of about 17.
+
+45
+00:03:07.715 --> 00:03:10.018
+Card four, effective duration.
+
+46
+00:03:10.018 --> 00:03:15.777
+P V minus, minus P V plus, divided by two times the shift times P V nought.
+
+47
+00:03:16.397 --> 00:03:19.556
+P V minus and P V plus are the values after the
+
+48
+00:03:19.556 --> 00:03:23.320
+benchmark curve shifts down and up, with the same O A S.
+
+49
+00:03:23.320 --> 00:03:25.404
+The shift goes in as a decimal.
+
+50
+00:03:26.024 --> 00:03:28.521
+The trick: down minus up, over two shifts.
+
+51
+00:03:28.521 --> 00:03:32.981
+Because the price is higher when rates fall, the answer comes out positive.
+
+52
+00:03:33.601 --> 00:03:37.905
+The example: Mortlake's callable, with thirty basis point shifts.
+
+53
+00:03:37.905 --> 00:03:43.136
+A hundred and one point six six four seven minus a hundred point four six nine,
+
+54
+00:03:43.136 --> 00:03:48.367
+over two times nought point oh oh three times a hundred and one point oh seven.
+
+55
+00:03:48.367 --> 00:03:49.757
+One point nine seven.
+
+56
+00:03:57.547 --> 00:03:59.760
+Card five, one-sided durations.
+
+57
+00:03:59.760 --> 00:04:02.830
+The up-duration uses only the upward shift.
+
+58
+00:04:02.830 --> 00:04:06.185
+The down-duration uses only the downward shift.
+
+59
+00:04:06.805 --> 00:04:10.403
+Each uses one shift only, so there's no two in the bottom line.
+
+60
+00:04:11.023 --> 00:04:15.124
+The trick: the side the option protects has the smaller duration.
+
+61
+00:04:15.124 --> 00:04:18.152
+Down for a callable bond, up for a putable bond.
+
+62
+00:04:18.772 --> 00:04:22.920
+The example: Hana's three point three percent callable
+
+63
+00:04:22.920 --> 00:04:27.145
+has an up-duration of 2.75 and a down-duration of 2.16.
+
+64
+00:04:27.145 --> 00:04:29.834
+The putable is the other way round.
+
+65
+00:04:37.624 --> 00:04:39.723
+Card six, effective convexity.
+
+66
+00:04:39.723 --> 00:04:43.360
+P V minus plus P V plus, minus two times P V nought,
+
+67
+00:04:43.360 --> 00:04:46.438
+all over the shift squared times P V nought.
+
+68
+00:04:46.438 --> 00:04:50.775
+And the price change estimate: minus duration times the shift,
+
+69
+00:04:50.775 --> 00:04:54.412
+plus a half times convexity times the shift squared.
+
+70
+00:04:55.032 --> 00:04:58.319
+It uses the same three values as effective duration,
+
+71
+00:04:58.319 --> 00:05:00.721
+but the shift is squared, with no two.
+
+72
+00:05:01.341 --> 00:05:05.578
+The trick: a callable bond's convexity is negative when rates are low.
+
+73
+00:05:05.578 --> 00:05:09.451
+A putable bond's is positive, and more than the straight bond's.
+
+74
+00:05:10.071 --> 00:05:13.525
+The example: Hana's three point three percent callable.
+
+75
+00:05:13.525 --> 00:05:16.978
+The top line is minus nought point one seven eight one.
+
+76
+00:05:16.978 --> 00:05:21.123
+Divide by nought point oh oh three squared times ninety-nine point
+
+77
+00:05:21.123 --> 00:05:25.016
+nine eight one nine: about minus one hundred and ninety-eight.
+
+78
+00:05:32.806 --> 00:05:35.119
+Card seven, capped and floored floaters.
+
+79
+00:05:35.119 --> 00:05:38.357
+A capped floater pays the lower of the rate and the cap.
+
+80
+00:05:38.357 --> 00:05:41.827
+A floored floater pays the higher of the rate and the floor.
+
+81
+00:05:42.447 --> 00:05:45.709
+The rate at each node sets the coupon paid a year later,
+
+82
+00:05:45.709 --> 00:05:48.505
+and you always discount at that node's own rate.
+
+83
+00:05:49.125 --> 00:05:52.164
+The trick: the cap protects the issuer, so it comes off.
+
+84
+00:05:52.164 --> 00:05:54.226
+The floor protects you, so it's added.
+
+85
+00:05:54.846 --> 00:05:57.487
+The example: Mortlake's three-year floater.
+
+86
+00:05:57.487 --> 00:06:00.004
+Capped at three point seven five percent,
+
+87
+00:06:00.004 --> 00:06:02.767
+the cap is worth nought point five one eight.
+
+88
+00:06:02.767 --> 00:06:07.679
+With a three and a half percent floor, the floor is worth one point three seven.
+
+89
+00:06:15.469 --> 00:06:17.997
+Card eight, the convertible bond ratios.
+
+90
+00:06:17.997 --> 00:06:21.978
+Conversion value is the share price times the conversion ratio.
+
+91
+00:06:21.978 --> 00:06:26.971
+The minimum value is the higher of the conversion value and the straight value.
+
+92
+00:06:26.971 --> 00:06:31.015
+The premium per share is the convertible's price over the ratio,
+
+93
+00:06:31.015 --> 00:06:35.881
+minus the share price, and the premium ratio divides that by the share price.
+
+94
+00:06:36.501 --> 00:06:39.061
+The conversion ratio is shares per bond,
+
+95
+00:06:39.061 --> 00:06:42.453
+and the conversion price is par divided by the ratio.
+
+96
+00:06:43.073 --> 00:06:44.643
+The trick: work per share.
+
+97
+00:06:44.643 --> 00:06:47.663
+Divide the convertible's price by the ratio first.
+
+98
+00:06:48.283 --> 00:06:50.240
+The example: Ventnor Robotics.
+
+99
+00:06:50.240 --> 00:06:54.154
+Twenty-five times thirty-two forty is eight hundred and ten.
+
+100
+00:06:54.154 --> 00:06:57.480
+A thousand and fifty over twenty-five is forty-two.
+
+101
+00:06:57.480 --> 00:07:00.546
+Forty-two minus thirty-two forty is nine sixty,
+
+102
+00:07:00.546 --> 00:07:04.721
+which is twenty-nine point six three percent of the share price.
+
+103
+00:07:12.511 --> 00:07:13.127
+Card nine.
+
+104
+00:07:13.127 --> 00:07:16.330
+The premium over straight value is the convertible's
+
+105
+00:07:16.330 --> 00:07:18.855
+price over its straight value, minus one.
+
+106
+00:07:18.855 --> 00:07:21.442
+And the convertible is the straight value,
+
+107
+00:07:21.442 --> 00:07:25.630
+plus the call on the shares, minus the issuer's call, plus your put.
+
+108
+00:07:26.250 --> 00:07:29.790
+The straight value is the convertible valued as a plain bond.
+
+109
+00:07:30.410 --> 00:07:34.265
+The trick: the premium over straight value measures the downside.
+
+110
+00:07:34.265 --> 00:07:38.712
+And the pieces are just the second lesson's identity, with one more option.
+
+111
+00:07:39.332 --> 00:07:40.743
+The example: Ventnor.
+
+112
+00:07:40.743 --> 00:07:46.321
+A thousand and fifty over nine sixty, minus one, is nine point three eight percent.
+
+113
+00:07:46.321 --> 00:07:49.009
+And nine sixty, plus a hundred and five,
+
+114
+00:07:49.009 --> 00:07:52.570
+minus twenty-five, plus ten, is a thousand and fifty.
+
+115
+00:08:00.360 --> 00:08:01.526
+LOS one to three.
+
+116
+00:08:01.526 --> 00:08:03.652
+First ask who holds the option.
+
+117
+00:08:03.652 --> 00:08:08.246
+The issuer's options lower the bond's value to you; yours raise it.
+
+118
+00:08:08.866 --> 00:08:11.760
+American means any time after the lockout.
+
+119
+00:08:11.760 --> 00:08:13.070
+European, one date.
+
+120
+00:08:13.070 --> 00:08:14.792
+Bermudan, a set of dates.
+
+121
+00:08:15.412 --> 00:08:19.854
+An extendible bond is the longer bond, putable on the original date.
+
+122
+00:08:19.854 --> 00:08:23.316
+And an estate put lets the heirs put the bond at par.
+
+123
+00:08:23.936 --> 00:08:27.020
+A sinking fund bond can come with a call provision,
+
+124
+00:08:27.020 --> 00:08:31.374
+an acceleration provision and a delivery option, all three the issuer's.
+
+125
+00:08:31.994 --> 00:08:35.435
+In the tree, calibrate first, then apply the rule only
+
+126
+00:08:35.435 --> 00:08:38.812
+at exercise nodes, and carry the exercise value back.
+
+127
+00:08:48.602 --> 00:08:49.851
+LOS four to eight.
+
+128
+00:08:49.851 --> 00:08:53.180
+Higher volatility makes every option worth more:
+
+129
+00:08:53.180 --> 00:08:57.826
+callable bonds fall, putable bonds rise, straight bonds don't move.
+
+130
+00:08:58.446 --> 00:09:01.465
+When rates fall, the call gains and the put loses.
+
+131
+00:09:01.465 --> 00:09:03.216
+When rates rise, the reverse.
+
+132
+00:09:03.836 --> 00:09:07.368
+As the curve goes from upward sloping to flat to inverted,
+
+133
+00:09:07.368 --> 00:09:10.109
+the call gains value and the put loses value.
+
+134
+00:09:10.729 --> 00:09:15.318
+The call is used at the bottom of the tree, where rates are low; the put at the top.
+
+135
+00:09:15.938 --> 00:09:17.744
+And with higher volatility,
+
+136
+00:09:17.744 --> 00:09:21.623
+a callable bond's O A S falls, and a putable bond's rises.
+
+137
+00:09:31.413 --> 00:09:32.732
+LOS nine to twelve.
+
+138
+00:09:32.732 --> 00:09:36.620
+Effective duration is a curve duration, and callable and
+
+139
+00:09:36.620 --> 00:09:41.063
+putable bonds have durations no longer than the straight bond's.
+
+140
+00:09:41.683 --> 00:09:45.911
+The yardstick: cash zero, a zero-coupon bond about its maturity,
+
+141
+00:09:45.911 --> 00:09:50.602
+a fixed-rate bond less, and a floater about the time to its next reset.
+
+142
+00:09:51.222 --> 00:09:54.198
+A callable bond has the smaller down-duration;
+
+143
+00:09:54.198 --> 00:09:56.720
+a putable bond the smaller up-duration.
+
+144
+00:09:57.340 --> 00:10:01.937
+Key rate durations sit at maturity when the option is unlikely to be used,
+
+145
+00:10:01.937 --> 00:10:05.167
+and move to the exercise date when it's very likely.
+
+146
+00:10:05.787 --> 00:10:09.654
+And convexity: a callable bond's is negative when rates are low;
+
+147
+00:10:09.654 --> 00:10:13.521
+a putable bond's is positive, and more than the straight bond's.
+
+148
+00:10:23.311 --> 00:10:25.086
+LOS thirteen to seventeen.
+
+149
+00:10:25.086 --> 00:10:28.637
+A cap protects the issuer, and a floor protects you.
+
+150
+00:10:28.637 --> 00:10:31.369
+Higher volatility makes both worth more.
+
+151
+00:10:31.989 --> 00:10:36.818
+A convertible's ratio is adjusted for splits, stock dividends and large cash
+
+152
+00:10:36.818 --> 00:10:41.837
+dividends, and a change-of-control clause can give you a put or a better ratio.
+
+153
+00:10:42.457 --> 00:10:44.693
+An issuer call forces conversion.
+
+154
+00:10:44.693 --> 00:10:48.554
+A hard put pays cash; with a soft put the issuer chooses.
+
+155
+00:10:48.554 --> 00:10:53.092
+And know exchangeable, mandatory and contingent convertibles apart.
+
+156
+00:10:53.712 --> 00:10:56.125
+Busted, a convertible acts like a bond;
+
+157
+00:10:56.125 --> 00:10:59.094
+hybrid, like both; equity-like, like the shares.
+
+158
+00:10:59.714 --> 00:11:03.603
+And against the shares it has less upside and much less downside,
+
+159
+00:11:03.603 --> 00:11:08.270
+while against a straight bond it pays a lower coupon but shares in the upside.
+
+160
+00:11:18.060 --> 00:11:21.763
+To finish: nine formulas, from the identities and the node
+
+161
+00:11:21.763 --> 00:11:25.338
+rule to durations, convexity, floaters and convertibles.
+
+162
+00:11:25.957 --> 00:11:28.773
+The node rule is the one everything else rests on.
+
+163
+00:11:29.393 --> 00:11:33.057
+Know the direction of every volatility and curve effect,
+
+164
+00:11:33.057 --> 00:11:35.936
+on option values, bond values and the O A S.
+
+165
+00:11:36.556 --> 00:11:39.273
+And for convertibles, work per share first.
+
+166
+00:11:39.273 --> 00:11:40.537
+Next up: item set A.

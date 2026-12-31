@@ -1,0 +1,253 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.572
+A convertible looks complicated, but you can break it into pieces you already know.
+
+2
+00:00:05.192 --> 00:00:09.597
+A plain convertible is a straight bond plus a call option on the shares.
+
+3
+00:00:09.597 --> 00:00:13.634
+You own the bond, and the right to swap it for twenty-five shares.
+
+4
+00:00:14.254 --> 00:00:19.195
+Many convertibles are also callable, by the issuer, and some are putable, by you.
+
+5
+00:00:19.195 --> 00:00:23.159
+Then the value is the straight bond, plus the call on the shares,
+
+6
+00:00:23.159 --> 00:00:27.002
+minus the issuer's call on the bond, plus your put on the bond.
+
+7
+00:00:27.622 --> 00:00:30.297
+It's the same idea as the second lesson:
+
+8
+00:00:30.297 --> 00:00:34.710
+a bond with options is a straight bond, plus or minus its options.
+
+9
+00:00:34.710 --> 00:00:38.388
+A convertible just adds one more option, on the shares.
+
+10
+00:00:39.758 --> 00:00:41.788
+Here's Ventnor's convertible again,
+
+11
+00:00:41.788 --> 00:00:45.326
+and suppose it's also callable by Ventnor and putable by you.
+
+12
+00:00:45.946 --> 00:00:47.929
+The straight value is nine sixty.
+
+13
+00:00:47.929 --> 00:00:51.896
+The call option on twenty-five shares is worth a hundred and five.
+
+14
+00:00:52.516 --> 00:00:56.566
+Ventnor's right to call the bond works against you: minus twenty-five.
+
+15
+00:00:56.566 --> 00:00:57.607
+Your put adds ten.
+
+16
+00:00:58.227 --> 00:01:00.545
+Nine sixty, plus a hundred and five,
+
+17
+00:01:00.545 --> 00:01:03.764
+minus twenty-five, plus ten: a thousand and fifty.
+
+18
+00:01:03.764 --> 00:01:06.596
+That matches the market price, so there's no
+
+19
+00:01:06.596 --> 00:01:09.751
+arbitrage between the convertible and its pieces.
+
+20
+00:01:11.121 --> 00:01:14.248
+Why does a convertible need the arbitrage-free framework?
+
+21
+00:01:14.868 --> 00:01:16.913
+Because two things move its value.
+
+22
+00:01:16.913 --> 00:01:21.304
+Interest rates drive the straight value and the call and put on the bond.
+
+23
+00:01:21.304 --> 00:01:24.011
+The share price drives the conversion option.
+
+24
+00:01:24.631 --> 00:01:25.692
+And they interact.
+
+25
+00:01:25.692 --> 00:01:29.939
+Ventnor will call when the shares are high, which forces you to convert.
+
+26
+00:01:29.939 --> 00:01:32.770
+So you can't really value each piece on its own.
+
+27
+00:01:33.390 --> 00:01:37.678
+So the model lets both the rate and the share price move, node by node.
+
+28
+00:01:37.678 --> 00:01:40.396
+At each node you take the best of converting,
+
+29
+00:01:40.396 --> 00:01:44.200
+putting or holding on, and the issuer calls when that suits it.
+
+30
+00:01:44.820 --> 00:01:47.424
+And everything is calibrated to the market:
+
+31
+00:01:47.424 --> 00:01:51.602
+the benchmark curve plus Ventnor's spread, and Ventnor's share price.
+
+32
+00:01:51.602 --> 00:01:53.782
+That's what makes it arbitrage-free.
+
+33
+00:01:53.782 --> 00:01:56.991
+In the exam it's about the idea, not the calculation.
+
+34
+00:01:58.361 --> 00:01:59.541
+What moves each piece?
+
+35
+00:02:00.161 --> 00:02:03.113
+If the share price rises, the call on the shares
+
+36
+00:02:03.113 --> 00:02:06.064
+is worth more, so the convertible is worth more.
+
+37
+00:02:06.064 --> 00:02:09.816
+Higher share price volatility does the same, like any option.
+
+38
+00:02:10.436 --> 00:02:13.047
+Higher interest rate volatility makes both
+
+39
+00:02:13.047 --> 00:02:15.657
+the issuer's call and your put worth more.
+
+40
+00:02:15.657 --> 00:02:18.455
+One lowers the value and the other raises it,
+
+41
+00:02:18.455 --> 00:02:21.314
+so the net effect depends on which gains more.
+
+42
+00:02:21.934 --> 00:02:26.436
+If rates rise, or Ventnor's credit spread widens, the straight value falls.
+
+43
+00:02:26.436 --> 00:02:30.698
+That hurts most when the shares are low and the bond is all you've got.
+
+44
+00:02:31.318 --> 00:02:35.277
+And higher dividends on the shares make the call on the shares worth less,
+
+45
+00:02:35.277 --> 00:02:38.167
+because you don't get the dividends until you convert.
+
+46
+00:02:39.537 --> 00:02:40.168
+Your turn.
+
+47
+00:02:40.168 --> 00:02:45.086
+A convertible has a straight value of nine twenty, a call option on the shares
+
+48
+00:02:45.086 --> 00:02:50.004
+worth a hundred and forty, and an issuer's call on the bond worth thirty-five.
+
+49
+00:02:50.004 --> 00:02:50.950
+There's no put.
+
+50
+00:02:50.950 --> 00:02:51.959
+What's it worth?
+
+51
+00:02:51.959 --> 00:02:55.111
+And if share price volatility rises, what changes?
+
+52
+00:03:06.251 --> 00:03:09.831
+Nine twenty, plus a hundred and forty, minus thirty-five.
+
+53
+00:03:09.831 --> 00:03:11.526
+A thousand and twenty-five.
+
+54
+00:03:12.146 --> 00:03:15.348
+And if share price volatility rises, the call on the
+
+55
+00:03:15.348 --> 00:03:18.611
+shares gains value, so the convertible is worth more.
+
+56
+00:03:19.981 --> 00:03:20.535
+To recap.
+
+57
+00:03:20.535 --> 00:03:24.714
+A plain convertible is the straight value plus a call on the shares.
+
+58
+00:03:25.334 --> 00:03:29.124
+With options on the bond, take off the issuer's call and add your put.
+
+59
+00:03:29.744 --> 00:03:32.716
+Rates and the share price both move and interact,
+
+60
+00:03:32.716 --> 00:03:35.870
+so the arbitrage-free model lets both move together.
+
+61
+00:03:36.490 --> 00:03:40.668
+A higher share price, or more share volatility, raises the value.
+
+62
+00:03:40.668 --> 00:03:44.332
+Higher rates, wider spreads or bigger dividends lower it.
+
+63
+00:03:44.332 --> 00:03:49.090
+Next up: how a convertible behaves next to a straight bond and the shares.

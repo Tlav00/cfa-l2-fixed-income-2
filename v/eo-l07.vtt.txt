@@ -1,0 +1,297 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:02.195
+Mortlake Water isn't the government.
+
+2
+00:00:02.195 --> 00:00:04.789
+It can default, so its bonds trade at a lower
+
+3
+00:00:04.789 --> 00:00:07.209
+price than the government tree gives them.
+
+4
+00:00:07.829 --> 00:00:11.232
+The option-adjusted spread, or O A S, measures that gap.
+
+5
+00:00:11.232 --> 00:00:15.425
+It's the constant spread you add to every rate in the benchmark tree,
+
+6
+00:00:15.425 --> 00:00:18.828
+so that the tree's value equals the bond's market price.
+
+7
+00:00:19.448 --> 00:00:23.818
+It's called option-adjusted because the tree has already valued the option.
+
+8
+00:00:23.818 --> 00:00:26.498
+So what's left in the spread is pay for credit
+
+9
+00:00:26.498 --> 00:00:29.062
+risk and liquidity risk, not for the option.
+
+10
+00:00:29.682 --> 00:00:32.784
+It's one spread, added at every node in every year.
+
+11
+00:00:32.784 --> 00:00:35.704
+Like a Z-spread, except it's added to the tree's
+
+12
+00:00:35.704 --> 00:00:38.380
+one-year rates instead of to the spot curve.
+
+13
+00:00:39.750 --> 00:00:40.928
+How do you find it?
+
+14
+00:00:40.928 --> 00:00:42.107
+By trial and error.
+
+15
+00:00:42.107 --> 00:00:47.133
+Mortlake's four percent callable bond trades at a hundred and one point oh seven.
+
+16
+00:00:47.753 --> 00:00:52.208
+With no spread, the government tree gives a hundred and one point three five.
+
+17
+00:00:52.208 --> 00:00:53.713
+Too high, so add a spread.
+
+18
+00:00:54.333 --> 00:00:58.080
+With ten basis points, a hundred and one point one six.
+
+19
+00:00:58.080 --> 00:00:59.102
+Still too high.
+
+20
+00:00:59.102 --> 00:01:01.827
+With twenty, a hundred point nine seven.
+
+21
+00:01:01.827 --> 00:01:02.372
+Too low.
+
+22
+00:01:02.992 --> 00:01:07.141
+With fifteen basis points, a hundred and one point oh six eight.
+
+23
+00:01:07.141 --> 00:01:08.243
+That's the price.
+
+24
+00:01:08.243 --> 00:01:11.031
+So the O A S is about fifteen basis points.
+
+25
+00:01:11.651 --> 00:01:14.470
+In the exam, the O A S is usually given to you.
+
+26
+00:01:14.470 --> 00:01:17.470
+What you need is what it means, and what moves it.
+
+27
+00:01:18.840 --> 00:01:21.779
+Here's the tree with fifteen basis points added.
+
+28
+00:01:21.779 --> 00:01:24.902
+Every rate is nought point one five percent higher:
+
+29
+00:01:24.902 --> 00:01:28.209
+two point four becomes two point five five, and so on.
+
+30
+00:01:28.829 --> 00:01:32.187
+Then you do exactly the same steps as before: discount,
+
+31
+00:01:32.187 --> 00:01:35.424
+apply the call rule at each call date, and step back.
+
+32
+00:01:36.044 --> 00:01:38.936
+At the bottom of year two, the bond is still called.
+
+33
+00:01:38.936 --> 00:01:41.605
+At year one, the lower node is still called too.
+
+34
+00:01:42.225 --> 00:01:46.164
+And today's value comes out at a hundred and one point oh six eight:
+
+35
+00:01:46.164 --> 00:01:48.423
+the market price, to the nearest penny.
+
+36
+00:01:49.043 --> 00:01:51.548
+The higher rates mean lower values everywhere,
+
+37
+00:01:51.548 --> 00:01:55.741
+but the calls still happen at the bottom of the tree, where rates are lowest.
+
+38
+00:01:57.111 --> 00:01:57.993
+What's it for?
+
+39
+00:01:57.993 --> 00:01:59.379
+Mainly relative value.
+
+40
+00:01:59.379 --> 00:02:02.150
+You compare a bond's O A S with the O A S of
+
+41
+00:02:02.150 --> 00:02:05.048
+bonds with the same credit risk and liquidity.
+
+42
+00:02:05.048 --> 00:02:06.938
+If it's higher than its peers,
+
+43
+00:02:06.938 --> 00:02:10.466
+the bond pays more for the same risk, so it looks cheap.
+
+44
+00:02:10.466 --> 00:02:12.293
+If it's lower, it looks rich.
+
+45
+00:02:12.913 --> 00:02:16.420
+Compare that with the Z-spread, which ignores the option.
+
+46
+00:02:16.420 --> 00:02:21.097
+For Mortlake's callable bond, the Z-spread is about thirty-two basis points.
+
+47
+00:02:21.717 --> 00:02:23.716
+The difference is the option cost:
+
+48
+00:02:23.716 --> 00:02:26.950
+thirty-two minus fifteen, about seventeen basis points.
+
+49
+00:02:26.950 --> 00:02:30.302
+That part of the spread isn't pay for credit risk at all.
+
+50
+00:02:30.302 --> 00:02:32.301
+It's pay for the call you've sold.
+
+51
+00:02:32.721 --> 00:02:36.067
+For a callable bond, the O A S is below the Z-spread.
+
+52
+00:02:36.067 --> 00:02:38.908
+For a putable bond it's above, because you're
+
+53
+00:02:38.908 --> 00:02:42.127
+paying for the put, so the option cost is negative.
+
+54
+00:02:42.547 --> 00:02:44.344
+So compare O A S with O A S.
+
+55
+00:02:44.344 --> 00:02:49.158
+The Z-spread of a callable bond overstates what you're being paid for risk.
+
+56
+00:02:50.528 --> 00:02:51.207
+Your turn.
+
+57
+00:02:51.207 --> 00:02:54.874
+Two callable bonds with the same rating and liquidity.
+
+58
+00:02:54.874 --> 00:02:58.065
+Bond A has an O A S of forty-five basis points.
+
+59
+00:02:58.065 --> 00:03:01.325
+Bond B has sixty, and a Z-spread of ninety-five.
+
+60
+00:03:01.325 --> 00:03:04.652
+Which looks cheaper, and what is B's option cost?
+
+61
+00:03:15.792 --> 00:03:17.063
+Bond B looks cheaper.
+
+62
+00:03:17.063 --> 00:03:21.179
+Once the option is taken out, it pays more spread for the same risk.
+
+63
+00:03:21.799 --> 00:03:26.347
+And its option cost is ninety-five minus sixty: thirty-five basis points.
+
+64
+00:03:26.347 --> 00:03:29.276
+That part of its spread just pays for its call.
+
+65
+00:03:30.646 --> 00:03:31.213
+To recap.
+
+66
+00:03:31.213 --> 00:03:35.313
+The O A S is the constant spread added to every rate in the tree,
+
+67
+00:03:35.313 --> 00:03:38.088
+so the tree's value equals the market price.
+
+68
+00:03:38.708 --> 00:03:42.555
+It's found by trial and error, and usually given in the exam.
+
+69
+00:03:42.555 --> 00:03:45.141
+Mortlake's is about fifteen basis points.
+
+70
+00:03:45.761 --> 00:03:48.744
+A higher O A S than similar bonds means cheap.
+
+71
+00:03:48.744 --> 00:03:49.847
+Lower means rich.
+
+72
+00:03:50.467 --> 00:03:54.068
+And the option cost is the Z-spread minus the O A S:
+
+73
+00:03:54.068 --> 00:03:57.878
+positive for callable bonds, negative for putable ones.
+
+74
+00:03:57.878 --> 00:04:02.033
+Next up: why the O A S depends on the volatility you assume.

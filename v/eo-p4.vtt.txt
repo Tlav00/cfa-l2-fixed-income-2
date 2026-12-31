@@ -1,0 +1,453 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.867
+This is a rapid recall round on bonds with embedded options.
+
+2
+00:00:03.867 --> 00:00:08.176
+Every pattern and trap in the module, with new numbers, all mixed up.
+
+3
+00:00:08.795 --> 00:00:09.326
+Part one.
+
+4
+00:00:09.326 --> 00:00:10.506
+Ten quick questions.
+
+5
+00:00:10.506 --> 00:00:11.508
+Don't solve them.
+
+6
+00:00:11.508 --> 00:00:13.985
+Just say the pattern, and your first move.
+
+7
+00:00:14.605 --> 00:00:15.157
+Part two.
+
+8
+00:00:15.157 --> 00:00:16.813
+Six tempting wrong answers.
+
+9
+00:00:16.813 --> 00:00:18.960
+Name the trap before it's revealed.
+
+10
+00:00:19.580 --> 00:00:22.926
+Mixing question types forces you to pick the right tool,
+
+11
+00:00:22.926 --> 00:00:24.659
+which is what the exam tests.
+
+12
+00:00:24.659 --> 00:00:27.646
+Watch this again in a few days, then a week later.
+
+13
+00:00:29.016 --> 00:00:32.327
+A putable bond is worth a hundred and three point one.
+
+14
+00:00:32.327 --> 00:00:36.620
+The same bond with no put is worth a hundred and one point seven five.
+
+15
+00:00:36.620 --> 00:00:37.908
+What's the put worth?
+
+16
+00:00:43.048 --> 00:00:44.540
+Putable minus straight.
+
+17
+00:00:44.540 --> 00:00:47.459
+A hundred and three point one minus a hundred
+
+18
+00:00:47.459 --> 00:00:50.508
+and one point seven five: one point three five.
+
+19
+00:00:51.678 --> 00:00:54.454
+At a year-one node at two point eight percent,
+
+20
+00:00:54.454 --> 00:00:57.773
+the next values are a hundred point four and a hundred,
+
+21
+00:00:57.773 --> 00:01:01.635
+the coupon is three and a half, and the bond is callable at par.
+
+22
+00:01:01.635 --> 00:01:02.962
+What's the node value?
+
+23
+00:01:08.102 --> 00:01:10.138
+The node value, then the call rule.
+
+24
+00:01:10.138 --> 00:01:12.116
+The average plus three and a half,
+
+25
+00:01:12.116 --> 00:01:15.549
+over one point oh two eight, is a hundred point eight nine.
+
+26
+00:01:15.549 --> 00:01:18.341
+Above the call price, so it's called: a hundred.
+
+27
+00:01:19.511 --> 00:01:22.205
+A callable bond's Z-spread is a hundred and
+
+28
+00:01:22.205 --> 00:01:25.149
+ten basis points, and its O A S is seventy-two.
+
+29
+00:01:25.149 --> 00:01:27.717
+How much of the spread pays for the call?
+
+30
+00:01:32.857 --> 00:01:33.912
+The option cost.
+
+31
+00:01:33.912 --> 00:01:37.603
+The Z-spread minus the O A S: thirty-eight basis points.
+
+32
+00:01:38.773 --> 00:01:42.902
+P V nought is ninety-nine, P V minus ninety-nine point eight,
+
+33
+00:01:42.902 --> 00:01:47.775
+P V plus ninety-eight point three, and the shift is twenty basis points.
+
+34
+00:01:47.775 --> 00:01:49.061
+Effective duration?
+
+35
+00:01:54.201 --> 00:01:55.477
+Effective duration.
+
+36
+00:01:55.477 --> 00:01:58.567
+One point five, over two times nought point oh
+
+37
+00:01:58.567 --> 00:02:01.858
+oh two times ninety-nine: three point seven nine.
+
+38
+00:02:03.028 --> 00:02:04.036
+The same values.
+
+39
+00:02:04.036 --> 00:02:08.321
+Is the convexity positive or negative, and which kind of bond is it?
+
+40
+00:02:13.461 --> 00:02:14.862
+The sign of convexity.
+
+41
+00:02:14.862 --> 00:02:18.238
+Ninety-nine point eight plus ninety-eight point three
+
+42
+00:02:18.238 --> 00:02:21.932
+minus a hundred and ninety-eight is plus nought point one.
+
+43
+00:02:21.932 --> 00:02:25.435
+Positive, so not a callable bond with its call in play.
+
+44
+00:02:26.605 --> 00:02:31.118
+An up-duration of one point two, and a down-duration of three point one.
+
+45
+00:02:31.118 --> 00:02:32.372
+Callable or putable?
+
+46
+00:02:37.512 --> 00:02:38.820
+One-sided durations.
+
+47
+00:02:38.820 --> 00:02:42.091
+The smaller one is on the way up, so it's putable.
+
+48
+00:02:42.091 --> 00:02:44.969
+The put cushions the losses when rates rise.
+
+49
+00:02:46.139 --> 00:02:50.960
+A three-year floater pays the one-year rate, floored at two and a half percent.
+
+50
+00:02:50.960 --> 00:02:53.767
+At a node, the rate is one point nine percent.
+
+51
+00:02:53.767 --> 00:02:55.780
+What coupon is paid a year later?
+
+52
+00:03:00.920 --> 00:03:01.984
+A floored coupon.
+
+53
+00:03:01.984 --> 00:03:05.987
+The higher of one point nine and two point five: two point five.
+
+54
+00:03:05.987 --> 00:03:08.551
+But you still discount at one point nine.
+
+55
+00:03:09.721 --> 00:03:12.875
+A convertible's price is eleven hundred and forty,
+
+56
+00:03:12.875 --> 00:03:16.282
+its ratio thirty, and its shares trade at thirty-four.
+
+57
+00:03:16.282 --> 00:03:18.994
+What's the market conversion premium ratio?
+
+58
+00:03:24.134 --> 00:03:25.211
+Per share first.
+
+59
+00:03:25.211 --> 00:03:27.970
+Eleven forty over thirty is thirty-eight.
+
+60
+00:03:27.970 --> 00:03:31.604
+Four over thirty-four: eleven point seven six percent.
+
+61
+00:03:32.774 --> 00:03:36.002
+The yield curve goes from upward sloping to inverted.
+
+62
+00:03:36.002 --> 00:03:38.256
+What happens to a call, and to a put?
+
+63
+00:03:43.396 --> 00:03:44.111
+Curve shape.
+
+64
+00:03:44.111 --> 00:03:48.580
+Lower future rates in the tree, so the call is worth more and the put less.
+
+65
+00:03:49.750 --> 00:03:54.528
+A ten-year bond with a coupon far above market rates is callable in year two.
+
+66
+00:03:54.528 --> 00:03:56.638
+Where is its key rate sensitivity?
+
+67
+00:04:01.778 --> 00:04:03.537
+Key rates with a likely call.
+
+68
+00:04:03.537 --> 00:04:06.145
+The call is very likely, so the sensitivity
+
+69
+00:04:06.145 --> 00:04:08.692
+sits at the two-year point, the call date.
+
+70
+00:04:09.862 --> 00:04:13.119
+A callable node is worth a hundred and one point three,
+
+71
+00:04:13.119 --> 00:04:16.199
+the coupon is four, and the call price is a hundred.
+
+72
+00:04:16.199 --> 00:04:19.575
+The tempting answer: compare a hundred with a hundred and
+
+73
+00:04:19.575 --> 00:04:23.129
+five point three, then add the four, for a hundred and four.
+
+74
+00:04:29.269 --> 00:04:31.678
+Putting the coupon into the comparison.
+
+75
+00:04:31.678 --> 00:04:36.744
+Compare a hundred and one point three with a hundred: the node is worth a hundred.
+
+76
+00:04:36.744 --> 00:04:38.783
+The coupon goes in one step back.
+
+77
+00:04:39.953 --> 00:04:41.131
+Volatility rises.
+
+78
+00:04:41.131 --> 00:04:45.221
+What happens to a putable bond's O A S at its market price?
+
+79
+00:04:45.221 --> 00:04:50.351
+The tempting answer: it falls, because higher volatility lowers the O A S.
+
+80
+00:04:56.491 --> 00:04:57.537
+Callable logic.
+
+81
+00:04:57.537 --> 00:05:00.466
+For a putable bond, the put is worth more,
+
+82
+00:05:00.466 --> 00:05:03.674
+the model value rises, and so the O A S rises.
+
+83
+00:05:04.844 --> 00:05:07.541
+A capped floater node at four point two percent,
+
+84
+00:05:07.541 --> 00:05:09.563
+with a three and a half percent cap.
+
+85
+00:05:09.563 --> 00:05:10.968
+What's the discount rate?
+
+86
+00:05:10.968 --> 00:05:14.057
+The tempting answer: three and a half percent, the cap.
+
+87
+00:05:20.197 --> 00:05:21.548
+Discounting at the cap.
+
+88
+00:05:21.548 --> 00:05:23.957
+The coupon is capped at three point five,
+
+89
+00:05:23.957 --> 00:05:27.716
+but you discount at the node's own rate, four point two percent.
+
+90
+00:05:28.886 --> 00:05:32.305
+Effective duration with a twenty-five basis point shift.
+
+91
+00:05:32.305 --> 00:05:36.030
+The tempting answer: use nought point two five for the shift.
+
+92
+00:05:42.170 --> 00:05:42.547
+Units.
+
+93
+00:05:42.547 --> 00:05:46.064
+Twenty-five basis points is nought point oh oh two five.
+
+94
+00:05:47.234 --> 00:05:50.477
+A callable bond's O A S is ninety basis points,
+
+95
+00:05:50.477 --> 00:05:54.756
+its peers' seventy-five, and its Z-spread a hundred and fifty.
+
+96
+00:05:54.756 --> 00:06:00.070
+The tempting answer: overvalued, because the Z-spread is far above the O A S.
+
+97
+00:06:06.210 --> 00:06:07.836
+Comparing Z with O A S.
+
+98
+00:06:07.836 --> 00:06:10.169
+That gap is just the option cost.
+
+99
+00:06:10.169 --> 00:06:15.048
+Compare O A S with O A S: ninety against seventy-five, so it's cheap.
+
+100
+00:06:16.218 --> 00:06:17.460
+A busted convertible.
+
+101
+00:06:17.460 --> 00:06:18.998
+What moves its price most?
+
+102
+00:06:18.998 --> 00:06:21.186
+The tempting answer: the share price.
+
+103
+00:06:27.326 --> 00:06:28.374
+Busted means bond.
+
+104
+00:06:28.374 --> 00:06:32.622
+Rates and credit spreads move it, because it trades like a straight bond.
+
+105
+00:06:33.792 --> 00:06:34.327
+To recap.
+
+106
+00:06:34.327 --> 00:06:39.253
+The identities and the node rule: the lower value for a call, the higher for a put.
+
+107
+00:06:39.873 --> 00:06:43.725
+Spreads: the option cost is the Z-spread minus the O A S,
+
+108
+00:06:43.725 --> 00:06:45.955
+and you compare O A S with O A S.
+
+109
+00:06:46.575 --> 00:06:50.830
+Durations and convexity: one-sided durations show the option,
+
+110
+00:06:50.830 --> 00:06:54.038
+and a negative convexity means a call in play.
+
+111
+00:06:54.658 --> 00:06:57.935
+Floaters: coupon from the node, discount at the node.
+
+112
+00:06:57.935 --> 00:07:00.284
+And for convertibles, per share first.
+
+113
+00:07:00.284 --> 00:07:03.747
+Rewatch this in a few days, then try the question pages.

@@ -26,3 +26,6 @@ eo-p3
 eo-p4
 eo-x01
 eo-x02
+eo-x03
+eo-x05
+eo-x06

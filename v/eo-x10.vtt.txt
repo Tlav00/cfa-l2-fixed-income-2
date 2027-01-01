@@ -1,0 +1,1453 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.861
+Bonds with Embedded Options, LOS 10: exam cases.
+
+2
+00:00:04.481 --> 00:00:09.570
+The LOS: compare effective durations of callable, putable, and straight bonds.
+
+3
+00:00:10.190 --> 00:00:13.362
+In plain words: an option can only shorten a bond.
+
+4
+00:00:13.362 --> 00:00:17.676
+A callable bond gets shorter as rates fall and the call gets closer;
+
+5
+00:00:17.676 --> 00:00:21.862
+a putable bond gets shorter as rates rise and the put gets closer.
+
+6
+00:00:21.862 --> 00:00:24.336
+When the option is far from being used,
+
+7
+00:00:24.336 --> 00:00:27.635
+the bond’s duration is close to the straight bond’s.
+
+8
+00:00:28.255 --> 00:00:32.939
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+9
+00:00:32.939 --> 00:00:37.688
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+10
+00:00:37.688 --> 00:00:42.567
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+11
+00:00:44.537 --> 00:00:45.249
+The ranking.
+
+12
+00:00:45.249 --> 00:00:46.673
+At every level of rates.
+
+13
+00:00:47.293 --> 00:00:47.803
+Callable.
+
+14
+00:00:47.803 --> 00:00:49.728
+The call gets more or less likely.
+
+15
+00:00:50.348 --> 00:00:50.799
+Putable.
+
+16
+00:00:50.799 --> 00:00:52.657
+The put gets more or less likely.
+
+17
+00:00:53.827 --> 00:00:56.525
+The more likely the option is to be used,
+
+18
+00:00:56.525 --> 00:01:01.000
+the more the bond behaves like a bond maturing on the exercise date.
+
+19
+00:01:01.000 --> 00:01:03.896
+To remember it: Likely exercise: short bond.
+
+20
+00:01:04.516 --> 00:01:07.572
+A callable bond deep in the money has an effective
+
+21
+00:01:07.572 --> 00:01:10.261
+duration close to the time to its call date.
+
+22
+00:01:10.261 --> 00:01:13.685
+To remember it: Sure to be called: duration to the call.
+
+23
+00:01:14.305 --> 00:01:18.132
+A callable bond with a low coupon is far from being called,
+
+24
+00:01:18.132 --> 00:01:21.115
+so its duration is close to a straight bond’s.
+
+25
+00:01:21.115 --> 00:01:23.710
+To remember it: Low coupon call: sleeps.
+
+26
+00:01:24.330 --> 00:01:26.969
+There is no general ranking between a callable
+
+27
+00:01:26.969 --> 00:01:29.838
+and a putable bond: it depends on where rates are.
+
+28
+00:01:29.838 --> 00:01:34.026
+To remember it: Compare each with the straight bond, not with each other.
+
+29
+00:01:35.196 --> 00:01:37.976
+When it says “which bond’s duration changes most”:
+
+30
+00:01:37.976 --> 00:01:40.534
+The one whose option is moving into the money.
+
+31
+00:01:41.154 --> 00:01:45.090
+When it says “close to the straight bond’s”: Its option is far out of the money.
+
+32
+00:01:45.710 --> 00:01:49.790
+When it says “close to one year”: It is almost sure to be exercised in a year.
+
+33
+00:01:50.410 --> 00:01:54.683
+When it says “higher than the straight bond”: Never, for a callable or putable bond.
+
+34
+00:01:55.853 --> 00:01:59.720
+LOS 5: the level of rates moves the value of each option.
+
+35
+00:02:00.340 --> 00:02:03.852
+LOS 9: effective duration from shifted values.
+
+36
+00:02:04.472 --> 00:02:10.307
+LOS 11: one-sided and key rate durations show the same effect in more detail.
+
+37
+00:02:10.927 --> 00:02:15.074
+LOS 12: the changing duration is what convexity measures.
+
+38
+00:02:16.244 --> 00:02:18.693
+Case 1: Cotswold Investment Trust.
+
+39
+00:02:18.693 --> 00:02:22.799
+Questions 1 to 4, twelve points, 10 minutes at exam pace.
+
+40
+00:02:23.419 --> 00:02:26.386
+Read the four questions first, so you know what to hunt for.
+
+41
+00:02:27.006 --> 00:02:30.632
+Then read the case once, marking the numbers each question needs.
+
+42
+00:02:31.252 --> 00:02:33.154
+Budget 3 minutes a question.
+
+43
+00:02:33.154 --> 00:02:37.842
+A long calculation can take 4; a concept question should take 1 or 2.
+
+44
+00:02:38.462 --> 00:02:39.784
+Stuck after 4 minutes?
+
+45
+00:02:39.784 --> 00:02:41.826
+Pick your best answer and move on.
+
+46
+00:02:41.826 --> 00:02:44.168
+There is no penalty for a wrong answer.
+
+47
+00:02:45.338 --> 00:02:47.060
+Cotswold Investment Trust.
+
+48
+00:02:47.060 --> 00:02:50.768
+Three Dunmore Energy bonds and their effective durations
+
+49
+00:02:50.768 --> 00:02:54.212
+at three levels of rates: which moves most, and why.
+
+50
+00:02:54.832 --> 00:02:56.182
+Read the whole case now.
+
+51
+00:02:56.182 --> 00:02:58.884
+Pause the video if you need longer on this page.
+
+52
+00:03:01.554 --> 00:03:02.953
+And the four questions.
+
+53
+00:03:02.953 --> 00:03:06.361
+Do them now, at exam pace: about 10 minutes for the set.
+
+54
+00:03:07.531 --> 00:03:11.137
+Here is the whole case and all four questions on one screen.
+
+55
+00:03:11.137 --> 00:03:13.842
+Pause the video now and do them at exam pace.
+
+56
+00:03:13.842 --> 00:03:17.869
+Write down your answers, and how sure you are, before you carry on.
+
+57
+00:03:22.489 --> 00:03:22.761
+Done?
+
+58
+00:03:22.761 --> 00:03:26.352
+Let's go through it together, the way you'd tackle it in the exam.
+
+59
+00:03:27.822 --> 00:03:29.488
+Let's read the case together.
+
+60
+00:03:29.488 --> 00:03:33.107
+As we go, I'll mark what matters, and which question it is for.
+
+61
+00:03:34.127 --> 00:03:37.756
+Exhibit 1: three bonds’ durations at three rate levels.
+
+62
+00:03:37.756 --> 00:03:39.075
+Look along each row.
+
+63
+00:03:39.995 --> 00:03:40.823
+Paragraph 4.
+
+64
+00:03:40.823 --> 00:03:45.373
+Mark: neither bond with an option has a higher effective duration.
+
+65
+00:03:45.373 --> 00:03:46.959
+That is for Question 4.
+
+66
+00:03:47.879 --> 00:03:48.862
+Paragraph 5.
+
+67
+00:03:48.862 --> 00:03:50.993
+Mark: rises as rates rise.
+
+68
+00:03:50.993 --> 00:03:52.877
+That is for Question 4.
+
+69
+00:03:53.797 --> 00:03:55.453
+That is everything we need.
+
+70
+00:03:55.453 --> 00:03:57.048
+Now, question by question.
+
+71
+00:03:58.618 --> 00:03:59.491
+Question 1.
+
+72
+00:03:59.491 --> 00:04:05.439
+If the curve falls by 100 bp, which bond’s effective duration changes most?
+
+73
+00:04:05.439 --> 00:04:07.343
+A, The option-free bond.
+
+74
+00:04:07.343 --> 00:04:09.008
+B, The callable bond.
+
+75
+00:04:09.008 --> 00:04:10.595
+C, The putable bond.
+
+76
+00:04:11.215 --> 00:04:13.442
+So what is it really asking?
+
+77
+00:04:13.442 --> 00:04:18.532
+Compare each bond’s duration today with its duration at −100 bp.
+
+78
+00:04:19.152 --> 00:04:20.212
+Where do we look?
+
+79
+00:04:20.212 --> 00:04:20.835
+Exhibit 1.
+
+80
+00:04:21.455 --> 00:04:22.924
+So, the numbers we need.
+
+81
+00:04:23.544 --> 00:04:29.062
+Today: 4.56, 3.33, 2.67, from Exhibit 1.
+
+82
+00:04:29.682 --> 00:04:36.552
+−100 bp: 4.61, 1.38, 3.87, from Exhibit 1.
+
+83
+00:04:37.722 --> 00:04:38.447
+The rule.
+
+84
+00:04:38.447 --> 00:04:40.299
+Rates ↓: callable ED ↓.
+
+85
+00:04:40.299 --> 00:04:43.118
+And our numbers are right under it.
+
+86
+00:04:43.738 --> 00:04:44.600
+Your turn first.
+
+87
+00:04:44.600 --> 00:04:48.695
+Have a go with these numbers, then press play and we will check it together.
+
+88
+00:04:51.815 --> 00:04:53.278
+Right, here's how I'd work it.
+
+89
+00:04:54.098 --> 00:04:58.801
+First, option-free: 4.56 to 4.61.
+
+90
+00:04:58.801 --> 00:05:02.078
+Callable: 3.33 to 1.38.
+
+91
+00:05:02.078 --> 00:05:05.213
+Putable: 2.67 to 3.87.
+
+92
+00:05:05.833 --> 00:05:10.510
+Then, the callable bond changes most: falling rates make the call very likely.
+
+93
+00:05:11.680 --> 00:05:12.913
+Which one would you pick?
+
+94
+00:05:12.913 --> 00:05:14.542
+Let us check each option in turn.
+
+95
+00:05:16.362 --> 00:05:22.842
+A is incorrect because the option-free bond barely moves, from 4.56 to 4.61.
+
+96
+00:05:23.462 --> 00:05:27.199
+B is correct because the callable bond falls
+
+97
+00:05:27.199 --> 00:05:31.021
+from 3.33 to 1.38 as the call becomes likely.
+
+98
+00:05:31.641 --> 00:05:36.024
+C is incorrect because the putable bond moves by 1.20,
+
+99
+00:05:36.024 --> 00:05:38.865
+less than the callable bond’s 1.95.
+
+100
+00:05:39.485 --> 00:05:40.789
+So the answer is B.
+
+101
+00:05:41.409 --> 00:05:44.652
+Remember it: Rates down: the callable bond shortens.
+
+102
+00:05:45.272 --> 00:05:46.631
+Time: 30 seconds.
+
+103
+00:05:48.401 --> 00:05:49.222
+Question 2.
+
+104
+00:05:49.222 --> 00:05:52.881
+If the curve rises by 100 bp, the callable bond’s
+
+105
+00:05:52.881 --> 00:05:57.212
+effective duration is close to the option-free bond’s most
+
+106
+00:05:57.212 --> 00:06:01.393
+likely because: A, the call becomes unlikely to be used.
+
+107
+00:06:01.393 --> 00:06:03.932
+B, the call becomes more valuable.
+
+108
+00:06:03.932 --> 00:06:06.769
+C, the bond’s coupon rises with rates.
+
+109
+00:06:07.389 --> 00:06:09.004
+So what is it really asking?
+
+110
+00:06:09.004 --> 00:06:11.829
+At higher rates, is the bond near its call price?
+
+111
+00:06:12.449 --> 00:06:13.509
+Where do we look?
+
+112
+00:06:13.509 --> 00:06:14.132
+Exhibit 1.
+
+113
+00:06:14.752 --> 00:06:16.221
+So, the numbers we need.
+
+114
+00:06:16.841 --> 00:06:23.436
++100 bp: straight 4.51, callable 4.33, from Exhibit 1.
+
+115
+00:06:24.606 --> 00:06:25.279
+The rule.
+
+116
+00:06:25.279 --> 00:06:27.896
+Rates ↑: callable ED → straight ED.
+
+117
+00:06:27.896 --> 00:06:30.514
+And our numbers are right under it.
+
+118
+00:06:31.134 --> 00:06:31.996
+Your turn first.
+
+119
+00:06:31.996 --> 00:06:36.090
+Have a go with these numbers, then press play and we will check it together.
+
+120
+00:06:39.210 --> 00:06:40.674
+Right, here's how I'd work it.
+
+121
+00:06:41.494 --> 00:06:48.299
+First, at +100 bp the bond trades well below 100, so Dunmore is unlikely to call.
+
+122
+00:06:48.919 --> 00:06:52.134
+Then, with the call far out of the money,
+
+123
+00:06:52.134 --> 00:06:56.761
+the bond behaves like the straight bond: 4.33 against 4.51.
+
+124
+00:06:57.931 --> 00:06:59.164
+Which one would you pick?
+
+125
+00:06:59.164 --> 00:07:00.793
+Let us check each option in turn.
+
+126
+00:07:02.613 --> 00:07:05.824
+A is correct because higher rates push the bond’s value
+
+127
+00:07:05.824 --> 00:07:09.153
+below the call price, so the call is unlikely to be used.
+
+128
+00:07:09.773 --> 00:07:14.091
+B is incorrect because higher rates make the call less valuable, not more.
+
+129
+00:07:14.711 --> 00:07:18.680
+C is incorrect because the coupon is fixed at 3.4%.
+
+130
+00:07:19.300 --> 00:07:20.559
+So the answer is A.
+
+131
+00:07:21.179 --> 00:07:23.351
+Remember it: Low price, sleeping call.
+
+132
+00:07:23.971 --> 00:07:25.349
+Time: 20 seconds.
+
+133
+00:07:27.119 --> 00:07:27.903
+Question 3.
+
+134
+00:07:27.903 --> 00:07:32.679
+If the curve rises by 100 bp, the putable bond’s effective duration
+
+135
+00:07:32.679 --> 00:07:37.384
+falls most likely because: A, the put becomes unlikely to be used.
+
+136
+00:07:37.384 --> 00:07:43.301
+B, the put becomes more likely to be used, so the bond behaves like a shorter bond.
+
+137
+00:07:43.301 --> 00:07:47.364
+C, the straight bond’s duration falls by the same amount.
+
+138
+00:07:47.984 --> 00:07:49.550
+So what is it really asking?
+
+139
+00:07:49.550 --> 00:07:52.234
+At higher rates, is the bond near its put price?
+
+140
+00:07:52.854 --> 00:07:53.913
+Where do we look?
+
+141
+00:07:53.913 --> 00:07:54.537
+Exhibit 1.
+
+142
+00:07:55.157 --> 00:07:56.625
+So, the numbers we need.
+
+143
+00:07:57.245 --> 00:08:03.623
+Putable: 2.67 today, 2.18 at +100 bp, from Exhibit 1.
+
+144
+00:08:04.793 --> 00:08:05.506
+The rule.
+
+145
+00:08:05.506 --> 00:08:07.247
+Rates ↑: putable ED ↓.
+
+146
+00:08:07.247 --> 00:08:10.018
+And our numbers are right under it.
+
+147
+00:08:10.638 --> 00:08:11.500
+Your turn first.
+
+148
+00:08:11.500 --> 00:08:15.595
+Have a go with these numbers, then press play and we will check it together.
+
+149
+00:08:18.715 --> 00:08:20.179
+Right, here's how I'd work it.
+
+150
+00:08:20.999 --> 00:08:24.303
+First, higher rates push the straight value below 100,
+
+151
+00:08:24.303 --> 00:08:26.567
+so the put is more likely to be used.
+
+152
+00:08:27.187 --> 00:08:34.041
+Then, the bond behaves more like one maturing on the put date: 2.67 falls to 2.18.
+
+153
+00:08:35.211 --> 00:08:36.444
+Which one would you pick?
+
+154
+00:08:36.444 --> 00:08:38.073
+Let us check each option in turn.
+
+155
+00:08:39.893 --> 00:08:43.791
+A is incorrect because higher rates make the put more likely, not less.
+
+156
+00:08:44.411 --> 00:08:47.230
+B is correct because the put moves into the money,
+
+157
+00:08:47.230 --> 00:08:49.316
+so the bond acts like a shorter bond.
+
+158
+00:08:49.936 --> 00:08:57.320
+C is incorrect because the straight bond’s duration only falls from 4.56 to 4.51.
+
+159
+00:08:57.940 --> 00:08:59.244
+So the answer is B.
+
+160
+00:08:59.864 --> 00:09:02.830
+Remember it: Rates up: the putable bond shortens.
+
+161
+00:09:03.450 --> 00:09:04.828
+Time: 20 seconds.
+
+162
+00:09:06.598 --> 00:09:07.392
+Question 4.
+
+163
+00:09:07.392 --> 00:09:10.133
+Which of Lowe’s statements is correct?
+
+164
+00:09:10.133 --> 00:09:11.576
+A, Statement 1 only.
+
+165
+00:09:11.576 --> 00:09:13.019
+B, Statement 2 only.
+
+166
+00:09:13.019 --> 00:09:14.389
+C, Both statements.
+
+167
+00:09:15.009 --> 00:09:16.784
+So what is it really asking?
+
+168
+00:09:16.784 --> 00:09:17.861
+Scan each column.
+
+169
+00:09:17.861 --> 00:09:20.903
+Which way does the putable bond’s duration move?
+
+170
+00:09:21.523 --> 00:09:22.649
+Where do we look?
+
+171
+00:09:22.649 --> 00:09:24.834
+Paragraphs 4 and 5 and Exhibit 1.
+
+172
+00:09:25.454 --> 00:09:27.058
+So, what we need from the case.
+
+173
+00:09:27.678 --> 00:09:32.867
+Statements: never above straight; putable rises with rates, from paragraphs 4 and 5.
+
+174
+00:09:34.037 --> 00:09:34.666
+The rule.
+
+175
+00:09:34.666 --> 00:09:37.459
+ED callable , ED putable ≤ ED straight .
+
+176
+00:09:37.459 --> 00:09:39.903
+And our numbers are right under it.
+
+177
+00:09:40.523 --> 00:09:41.385
+Your turn first.
+
+178
+00:09:41.385 --> 00:09:45.480
+Have a go with these numbers, then press play and we will check it together.
+
+179
+00:09:48.600 --> 00:09:50.063
+Right, here's how I'd work it.
+
+180
+00:09:50.883 --> 00:09:55.022
+First, Statement 1: in every column, both are below the straight bond.
+
+181
+00:09:55.022 --> 00:09:55.495
+Correct.
+
+182
+00:09:56.115 --> 00:10:02.822
+Then, Statement 2: the putable bond falls from 2.67 to 2.18 as rates rise.
+
+183
+00:10:02.822 --> 00:10:03.728
+Incorrect.
+
+184
+00:10:04.898 --> 00:10:06.132
+Which one would you pick?
+
+185
+00:10:06.132 --> 00:10:07.760
+Let us check each option in turn.
+
+186
+00:10:09.580 --> 00:10:13.278
+A is correct because both options can only shorten the bond,
+
+187
+00:10:13.278 --> 00:10:16.483
+and the putable bond’s duration falls as rates rise.
+
+188
+00:10:17.103 --> 00:10:19.968
+B is incorrect because Statement 2 is wrong:
+
+189
+00:10:19.968 --> 00:10:23.093
+the putable bond’s duration falls as rates rise.
+
+190
+00:10:23.713 --> 00:10:26.248
+C is incorrect because Statement 2 is wrong.
+
+191
+00:10:26.868 --> 00:10:28.127
+So the answer is A.
+
+192
+00:10:28.747 --> 00:10:30.864
+Remember it: Options shorten bonds.
+
+193
+00:10:31.484 --> 00:10:32.843
+Time: 30 seconds.
+
+194
+00:10:33.463 --> 00:10:34.306
+Still unsure?
+
+195
+00:10:34.306 --> 00:10:38.775
+Rewatch the embedded options lesson on comparing effective durations.
+
+196
+00:10:40.545 --> 00:10:41.332
+That's case 1.
+
+197
+00:10:41.332 --> 00:10:43.186
+Check your answers against these.
+
+198
+00:10:43.806 --> 00:10:45.335
+Here is what this case trained.
+
+199
+00:10:47.505 --> 00:10:49.317
+Case 2: Eskdale Partners.
+
+200
+00:10:49.317 --> 00:10:53.448
+Questions 5 to 8, twelve points, 10 minutes at exam pace.
+
+201
+00:10:54.068 --> 00:10:57.881
+Same routine: questions first, then the case, 3 minutes a question.
+
+202
+00:10:59.051 --> 00:11:00.099
+Eskdale Partners.
+
+203
+00:11:00.099 --> 00:11:02.812
+Three callable bonds with different coupons,
+
+204
+00:11:02.812 --> 00:11:05.340
+and why their durations are so different.
+
+205
+00:11:05.960 --> 00:11:07.310
+Read the whole case now.
+
+206
+00:11:07.310 --> 00:11:10.012
+Pause the video if you need longer on this page.
+
+207
+00:11:12.682 --> 00:11:14.081
+And the four questions.
+
+208
+00:11:14.081 --> 00:11:17.489
+Do them now, at exam pace: about 10 minutes for the set.
+
+209
+00:11:18.659 --> 00:11:22.265
+Here is the whole case and all four questions on one screen.
+
+210
+00:11:22.265 --> 00:11:24.970
+Pause the video now and do them at exam pace.
+
+211
+00:11:24.970 --> 00:11:28.997
+Write down your answers, and how sure you are, before you carry on.
+
+212
+00:11:33.617 --> 00:11:33.889
+Done?
+
+213
+00:11:33.889 --> 00:11:37.480
+Let's go through it together, the way you'd tackle it in the exam.
+
+214
+00:11:38.950 --> 00:11:40.616
+Let's read the case together.
+
+215
+00:11:40.616 --> 00:11:44.235
+As we go, I'll mark what matters, and which question it is for.
+
+216
+00:11:45.255 --> 00:11:49.177
+Exhibit 1: three callable bonds that differ only in their coupon.
+
+217
+00:11:50.097 --> 00:11:52.163
+Paragraph 2: where market rates are.
+
+218
+00:11:52.163 --> 00:11:54.287
+That tells us which calls are likely.
+
+219
+00:11:55.207 --> 00:11:56.214
+Paragraph 4.
+
+220
+00:11:56.214 --> 00:12:00.496
+Mark: lower than that of the 3.5% option-free bond.
+
+221
+00:12:00.496 --> 00:12:02.427
+That is for Question 8.
+
+222
+00:12:03.347 --> 00:12:04.230
+Paragraph 5.
+
+223
+00:12:04.230 --> 00:12:05.480
+Mark: would rise.
+
+224
+00:12:05.480 --> 00:12:07.172
+That is for Question 8.
+
+225
+00:12:08.092 --> 00:12:09.748
+That is everything we need.
+
+226
+00:12:09.748 --> 00:12:11.343
+Now, question by question.
+
+227
+00:12:12.913 --> 00:12:13.925
+Question 5.
+
+228
+00:12:13.925 --> 00:12:20.183
+Which bond’s effective duration is closest to an option-free bond’s?
+
+229
+00:12:20.183 --> 00:12:22.576
+A, The 2.0% callable bond.
+
+230
+00:12:22.576 --> 00:12:24.969
+B, The 3.5% callable bond.
+
+231
+00:12:24.969 --> 00:12:27.362
+C, The 5.5% callable bond.
+
+232
+00:12:27.982 --> 00:12:29.612
+So what is it really asking?
+
+233
+00:12:29.612 --> 00:12:31.824
+Which call is least likely to be used?
+
+234
+00:12:32.444 --> 00:12:33.496
+Where do we look?
+
+235
+00:12:33.496 --> 00:12:35.106
+Exhibit 1 and paragraph 2.
+
+236
+00:12:35.726 --> 00:12:37.194
+So, the numbers we need.
+
+237
+00:12:37.814 --> 00:12:43.483
+Durations: 4.66, 3.31, 0.98, from Exhibit 1.
+
+238
+00:12:44.103 --> 00:12:47.688
+Market rates: a little above 3%, from paragraph 2.
+
+239
+00:12:48.858 --> 00:12:49.660
+The formula.
+
+240
+00:12:49.660 --> 00:12:52.597
+Call far out of the money: ED ≈ straight ED.
+
+241
+00:12:52.597 --> 00:12:54.934
+And our numbers are right under it.
+
+242
+00:12:55.554 --> 00:12:56.416
+Your turn first.
+
+243
+00:12:56.416 --> 00:13:00.511
+Have a go with these numbers, then press play and we will check it together.
+
+244
+00:13:03.631 --> 00:13:05.094
+Right, here's how I'd work it.
+
+245
+00:13:05.914 --> 00:13:09.227
+First, A 2.0% coupon is well below market rates,
+
+246
+00:13:09.227 --> 00:13:12.955
+so the bond trades below 100 and the call is unlikely.
+
+247
+00:13:13.575 --> 00:13:17.364
+Then, it behaves like an option-free bond: 4.66.
+
+248
+00:13:18.534 --> 00:13:19.767
+Which one would you pick?
+
+249
+00:13:19.767 --> 00:13:21.396
+Let us check each option in turn.
+
+250
+00:13:23.216 --> 00:13:27.699
+A is correct because the 2.0% bond is unlikely to be called,
+
+251
+00:13:27.699 --> 00:13:31.958
+so its duration, 4.66, is close to an option-free bond’s.
+
+252
+00:13:32.578 --> 00:13:38.200
+B is incorrect because the 3.5% bond is near the money,
+
+253
+00:13:38.200 --> 00:13:42.595
+and its duration, 3.31, is well below 4.55.
+
+254
+00:13:43.215 --> 00:13:48.534
+C is incorrect because the 5.5% bond is almost sure to be called.
+
+255
+00:13:49.154 --> 00:13:50.413
+So the answer is A.
+
+256
+00:13:51.033 --> 00:13:53.271
+Remember it: Low coupon call: sleeps.
+
+257
+00:13:53.891 --> 00:13:55.269
+Time: 20 seconds.
+
+258
+00:13:57.039 --> 00:13:57.844
+Question 6.
+
+259
+00:13:57.844 --> 00:14:03.547
+The 5.5% callable bond’s effective duration is close to 1 most likely because:
+
+260
+00:14:03.547 --> 00:14:07.422
+A, its high coupon pays back the price within a year.
+
+261
+00:14:07.422 --> 00:14:11.444
+B, it is almost sure to be called at the end of year 1,
+
+262
+00:14:11.444 --> 00:14:13.857
+so it behaves like a 1-year bond.
+
+263
+00:14:13.857 --> 00:14:16.197
+C, its coupon resets every year.
+
+264
+00:14:16.817 --> 00:14:19.089
+So what is it really asking?
+
+265
+00:14:19.089 --> 00:14:23.309
+Where is a 5.5% bond priced when rates are about 3%?
+
+266
+00:14:23.929 --> 00:14:24.981
+Where do we look?
+
+267
+00:14:24.981 --> 00:14:26.590
+Exhibit 1 and paragraph 2.
+
+268
+00:14:27.210 --> 00:14:28.679
+So, the numbers we need.
+
+269
+00:14:29.299 --> 00:14:34.115
+5.5% bond: duration 0.98, from Exhibit 1.
+
+270
+00:14:35.285 --> 00:14:35.792
+The rule.
+
+271
+00:14:35.792 --> 00:14:38.047
+Sure to be called: duration to the call.
+
+272
+00:14:38.047 --> 00:14:40.020
+And our numbers are right under it.
+
+273
+00:14:40.640 --> 00:14:41.502
+Your turn first.
+
+274
+00:14:41.502 --> 00:14:45.596
+Have a go with these numbers, then press play and we will check it together.
+
+275
+00:14:48.716 --> 00:14:50.180
+Right, here's how I'd work it.
+
+276
+00:14:51.000 --> 00:14:56.212
+First, A 5.5% coupon with rates near 3% is worth well above 100,
+
+277
+00:14:56.212 --> 00:14:59.470
+so Ferrar will call at the first chance.
+
+278
+00:15:00.090 --> 00:15:04.888
+Then, the bond is effectively a 1-year bond: duration 0.98.
+
+279
+00:15:06.058 --> 00:15:07.292
+Which one would you pick?
+
+280
+00:15:07.292 --> 00:15:08.920
+Let us check each option in turn.
+
+281
+00:15:10.740 --> 00:15:14.773
+A is incorrect because duration is about the timing of cash flows,
+
+282
+00:15:14.773 --> 00:15:17.217
+not how quickly coupons repay the price.
+
+283
+00:15:17.837 --> 00:15:20.930
+B is correct because the bond will almost surely be
+
+284
+00:15:20.930 --> 00:15:24.023
+called at year 1, so it behaves like a 1-year bond.
+
+285
+00:15:24.643 --> 00:15:28.311
+C is incorrect because the coupon is fixed; it does not reset.
+
+286
+00:15:28.931 --> 00:15:30.235
+So the answer is B.
+
+287
+00:15:30.855 --> 00:15:33.824
+Remember it: Sure to be called: duration to the call.
+
+288
+00:15:34.444 --> 00:15:35.822
+Time: 20 seconds.
+
+289
+00:15:37.592 --> 00:15:39.038
+Question 7.
+
+290
+00:15:39.038 --> 00:15:45.481
+Ranked from highest to lowest effective duration,
+
+291
+00:15:45.481 --> 00:15:50.872
+the three bonds are: A, 5.5%, 3.5%, 2.0%.
+
+292
+00:15:50.872 --> 00:15:53.501
+B, 3.5%, 2.0%, 5.5%.
+
+293
+00:15:53.501 --> 00:15:56.131
+C, 2.0%, 3.5%, 5.5%.
+
+294
+00:15:56.751 --> 00:15:58.429
+So what is it really asking?
+
+295
+00:15:58.429 --> 00:16:00.107
+Read Exhibit 1 and order it.
+
+296
+00:16:00.727 --> 00:16:01.787
+Where do we look?
+
+297
+00:16:01.787 --> 00:16:02.410
+Exhibit 1.
+
+298
+00:16:03.030 --> 00:16:04.499
+So, the numbers we need.
+
+299
+00:16:05.119 --> 00:16:10.787
+Durations: 4.66, 3.31, 0.98, from Exhibit 1.
+
+300
+00:16:11.957 --> 00:16:12.497
+The rule.
+
+301
+00:16:12.497 --> 00:16:14.956
+Higher coupon, closer call, shorter bond.
+
+302
+00:16:14.956 --> 00:16:17.055
+And our numbers are right under it.
+
+303
+00:16:17.675 --> 00:16:18.537
+Your turn first.
+
+304
+00:16:18.537 --> 00:16:22.632
+Have a go with these numbers, then press play and we will check it together.
+
+305
+00:16:25.752 --> 00:16:27.215
+Right, here's how I'd work it.
+
+306
+00:16:28.035 --> 00:16:32.899
+First, 4.66 > 3.31 > 0.98.
+
+307
+00:16:33.519 --> 00:16:40.089
+So 2.0%, 3.5%, 5.5%: the higher the coupon, the closer the call.
+
+308
+00:16:41.259 --> 00:16:42.492
+Which one would you pick?
+
+309
+00:16:42.492 --> 00:16:44.121
+Let us check each option in turn.
+
+310
+00:16:45.941 --> 00:16:48.564
+A is incorrect because it reverses the order.
+
+311
+00:16:49.184 --> 00:16:53.507
+B is incorrect because the 2.0% bond has the highest duration.
+
+312
+00:16:54.127 --> 00:16:58.963
+C is correct because the durations are 4.66, 3.31 and 0.98:
+
+313
+00:16:58.963 --> 00:17:04.947
+the higher the coupon, the more likely the call and the shorter the bond.
+
+314
+00:17:05.567 --> 00:17:06.837
+So the answer is C.
+
+315
+00:17:07.457 --> 00:17:10.703
+Remember it: Higher coupon, closer call, shorter bond.
+
+316
+00:17:11.323 --> 00:17:12.701
+Time: 20 seconds.
+
+317
+00:17:14.471 --> 00:17:15.280
+Question 8.
+
+318
+00:17:15.280 --> 00:17:18.074
+Which of Rees’s statements is correct?
+
+319
+00:17:18.074 --> 00:17:19.544
+A, Statement 1 only.
+
+320
+00:17:19.544 --> 00:17:21.015
+B, Statement 2 only.
+
+321
+00:17:21.015 --> 00:17:22.412
+C, Both statements.
+
+322
+00:17:23.032 --> 00:17:25.693
+So what is it really asking?
+
+323
+00:17:25.693 --> 00:17:27.879
+Compare 3.31 with 4.55.
+
+324
+00:17:27.879 --> 00:17:33.581
+What happens to the call on a 5.5% bond if rates rise a lot?
+
+325
+00:17:34.201 --> 00:17:35.305
+Where do we look?
+
+326
+00:17:35.305 --> 00:17:36.538
+Paragraphs 4 and 5.
+
+327
+00:17:37.158 --> 00:17:38.627
+So, the numbers we need.
+
+328
+00:17:39.247 --> 00:17:42.588
+Option-free: 4.55, from paragraph 1.
+
+329
+00:17:43.208 --> 00:17:47.537
+3.5% callable: 3.31, from Exhibit 1.
+
+330
+00:17:48.707 --> 00:17:49.351
+The rule.
+
+331
+00:17:49.351 --> 00:17:52.215
+Rates ↑: callable ED ↑ towards straight.
+
+332
+00:17:52.215 --> 00:17:54.722
+And our numbers are right under it.
+
+333
+00:17:55.342 --> 00:17:56.204
+Your turn first.
+
+334
+00:17:56.204 --> 00:18:00.298
+Have a go with these numbers, then press play and we will check it together.
+
+335
+00:18:03.418 --> 00:18:04.882
+Right, here's how I'd work it.
+
+336
+00:18:05.702 --> 00:18:09.791
+First, Statement 1: 3.31 against 4.55.
+
+337
+00:18:09.791 --> 00:18:10.651
+Correct.
+
+338
+00:18:11.271 --> 00:18:15.934
+Then, Statement 2: if rates rose far enough, the 5.5% call would
+
+339
+00:18:15.934 --> 00:18:20.815
+become unlikely, and the bond would lengthen towards a 5-year bond.
+
+340
+00:18:20.815 --> 00:18:21.397
+Correct.
+
+341
+00:18:22.567 --> 00:18:23.801
+Which one would you pick?
+
+342
+00:18:23.801 --> 00:18:25.429
+Let us check each option in turn.
+
+343
+00:18:27.249 --> 00:18:30.232
+A is incorrect because Statement 2 is also correct.
+
+344
+00:18:30.852 --> 00:18:33.936
+B is incorrect because Statement 1 is also correct.
+
+345
+00:18:34.556 --> 00:18:38.949
+C is correct because the call shortens the 3.5% bond,
+
+346
+00:18:38.949 --> 00:18:45.415
+and rising rates make the 5.5% bond’s call less likely, so its duration rises.
+
+347
+00:18:46.035 --> 00:18:47.305
+So the answer is C.
+
+348
+00:18:47.925 --> 00:18:51.340
+Remember it: Rates up: the call sleeps, the duration grows.
+
+349
+00:18:51.960 --> 00:18:53.319
+Time: 30 seconds.
+
+350
+00:18:53.939 --> 00:18:54.781
+Still unsure?
+
+351
+00:18:54.781 --> 00:18:59.251
+Rewatch the embedded options lesson on comparing effective durations.
+
+352
+00:19:01.021 --> 00:19:01.807
+That's case 2.
+
+353
+00:19:01.807 --> 00:19:03.661
+Check your answers against these.
+
+354
+00:19:04.281 --> 00:19:05.811
+Here is what this case trained.
+
+355
+00:19:07.981 --> 00:19:09.370
+Options shorten bonds.
+
+356
+00:19:09.370 --> 00:19:13.284
+Callable and putable durations never beat the straight bond’s.
+
+357
+00:19:13.904 --> 00:19:15.839
+Rates down: callable shortens.
+
+358
+00:19:15.839 --> 00:19:17.193
+The call gets closer.
+
+359
+00:19:17.813 --> 00:19:19.546
+Rates up: putable shortens.
+
+360
+00:19:19.546 --> 00:19:20.830
+The put gets closer.
+
+361
+00:19:21.450 --> 00:19:23.309
+Likely exercise: short bond.
+
+362
+00:19:23.309 --> 00:19:26.893
+Deep in the money means duration to the exercise date.
+
+363
+00:19:27.513 --> 00:19:31.387
+Next: LOS 11, one-sided and key rate durations.

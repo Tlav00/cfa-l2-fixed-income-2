@@ -1,0 +1,1405 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.880
+Bonds with Embedded Options, LOS 9: exam cases.
+
+2
+00:00:04.500 --> 00:00:10.294
+The LOS: calculate and interpret effective duration of a callable or putable bond.
+
+3
+00:00:10.914 --> 00:00:15.461
+In plain words: shift the benchmark curve down and up, rebuild the tree,
+
+4
+00:00:15.461 --> 00:00:20.009
+value the bond again with the same OAS, and see how far the price moves.
+
+5
+00:00:20.009 --> 00:00:21.714
+That is effective duration.
+
+6
+00:00:21.714 --> 00:00:25.125
+It is the right measure when the cash flows themselves
+
+7
+00:00:25.125 --> 00:00:28.977
+change with rates, as they do for callable and putable bonds.
+
+8
+00:00:29.597 --> 00:00:34.281
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+9
+00:00:34.281 --> 00:00:39.030
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+10
+00:00:39.030 --> 00:00:43.909
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+11
+00:00:45.879 --> 00:00:47.621
+Effective duration.
+
+12
+00:00:47.621 --> 00:00:51.837
+PV₋ after the curve falls, PV₊ after it rises.
+
+13
+00:00:51.837 --> 00:00:53.578
+ΔCurve in decimals.
+
+14
+00:00:54.198 --> 00:00:55.140
+Price change.
+
+15
+00:00:55.140 --> 00:00:58.038
+Add convexity for bigger moves (LOS 12).
+
+16
+00:00:58.658 --> 00:00:59.120
+Floater.
+
+17
+00:00:59.120 --> 00:01:01.832
+The coupon catches up with rates at each reset.
+
+18
+00:01:03.002 --> 00:01:06.536
+Shift the benchmark par curve, recalibrate the tree,
+
+19
+00:01:06.536 --> 00:01:09.663
+and revalue the bond holding its OAS constant.
+
+20
+00:01:09.663 --> 00:01:12.722
+To remember it: Move the curve, hold the OAS.
+
+21
+00:01:13.342 --> 00:01:16.445
+Use effective duration, not modified duration,
+
+22
+00:01:16.445 --> 00:01:19.009
+when the cash flows change with rates.
+
+23
+00:01:19.009 --> 00:01:22.923
+To remember it: Moving cash flows need effective duration.
+
+24
+00:01:23.543 --> 00:01:26.333
+Effective duration is measured against a shift
+
+25
+00:01:26.333 --> 00:01:29.304
+of the benchmark curve, not the bond’s own yield.
+
+26
+00:01:29.304 --> 00:01:31.306
+To remember it: Curve, not yield.
+
+27
+00:01:31.926 --> 00:01:35.910
+Both a call and a put can only shorten a bond: neither bond with
+
+28
+00:01:35.910 --> 00:01:39.957
+an option has a higher effective duration than the straight bond.
+
+29
+00:01:39.957 --> 00:01:42.323
+To remember it: Options shorten bonds.
+
+30
+00:01:43.493 --> 00:01:49.242
+When it says “the effective duration is closest to”:
+
+31
+00:01:49.242 --> 00:01:52.890
+(PV₋ − PV₊) ÷ (2 × ΔCurve × PV₀).
+
+32
+00:01:53.510 --> 00:02:00.577
+When it says “the estimated price after a rise of”: PV₀ × (1 − ED × ΔCurve).
+
+33
+00:02:01.197 --> 00:02:05.625
+When it says “why effective duration”: Because the cash flows change with rates.
+
+34
+00:02:06.245 --> 00:02:10.752
+When it says “a floating-rate bond’s duration”: About the time to the next reset.
+
+35
+00:02:11.922 --> 00:02:17.429
+Level I: modified duration assumes fixed cash flows; effective duration does not.
+
+36
+00:02:18.049 --> 00:02:22.192
+LOS 7: the OAS is held constant when the curve is shifted.
+
+37
+00:02:22.812 --> 00:02:28.222
+LOS 10: compare the effective durations of straight, callable and putable bonds.
+
+38
+00:02:28.842 --> 00:02:35.506
+LOS 11 and 12: one-sided durations, key rates and convexity use the same values.
+
+39
+00:02:36.676 --> 00:02:38.619
+Case 1: Abbotsbury Capital.
+
+40
+00:02:38.619 --> 00:02:42.722
+Questions 1 to 4, twelve points, 10 minutes at exam pace.
+
+41
+00:02:43.342 --> 00:02:46.309
+Read the four questions first, so you know what to hunt for.
+
+42
+00:02:46.929 --> 00:02:50.555
+Then read the case once, marking the numbers each question needs.
+
+43
+00:02:51.175 --> 00:02:53.077
+Budget 3 minutes a question.
+
+44
+00:02:53.077 --> 00:02:57.765
+A long calculation can take 4; a concept question should take 1 or 2.
+
+45
+00:02:58.385 --> 00:02:59.706
+Stuck after 4 minutes?
+
+46
+00:02:59.706 --> 00:03:01.749
+Pick your best answer and move on.
+
+47
+00:03:01.749 --> 00:03:04.091
+There is no penalty for a wrong answer.
+
+48
+00:03:05.261 --> 00:03:06.492
+Abbotsbury Capital.
+
+49
+00:03:06.492 --> 00:03:11.157
+A Hartland Rail callable bond: its effective duration, a price estimate,
+
+50
+00:03:11.157 --> 00:03:15.303
+why effective duration is the right measure, and two statements.
+
+51
+00:03:15.923 --> 00:03:17.274
+Read the whole case now.
+
+52
+00:03:17.274 --> 00:03:19.975
+Pause the video if you need longer on this page.
+
+53
+00:03:22.645 --> 00:03:24.045
+And the four questions.
+
+54
+00:03:24.045 --> 00:03:27.452
+Do them now, at exam pace: about 10 minutes for the set.
+
+55
+00:03:28.622 --> 00:03:32.228
+Here is the whole case and all four questions on one screen.
+
+56
+00:03:32.228 --> 00:03:34.933
+Pause the video now and do them at exam pace.
+
+57
+00:03:34.933 --> 00:03:38.960
+Write down your answers, and how sure you are, before you carry on.
+
+58
+00:03:43.580 --> 00:03:43.852
+Done?
+
+59
+00:03:43.852 --> 00:03:47.443
+Let's go through it together, the way you'd tackle it in the exam.
+
+60
+00:03:48.913 --> 00:03:50.579
+Let's read the case together.
+
+61
+00:03:50.579 --> 00:03:54.198
+As we go, I'll mark what matters, and which question it is for.
+
+62
+00:03:55.218 --> 00:03:56.122
+Paragraph 1.
+
+63
+00:03:56.122 --> 00:03:59.211
+Mark: callable at 100 on any coupon date.
+
+64
+00:03:59.211 --> 00:04:00.943
+That is for Question 3.
+
+65
+00:04:01.863 --> 00:04:07.963
+Exhibit 1: the bond’s value with the curve down, unchanged and up by 25 bp.
+
+66
+00:04:08.883 --> 00:04:09.793
+Paragraph 4.
+
+67
+00:04:09.793 --> 00:04:12.141
+Mark: holding the OAS constant.
+
+68
+00:04:12.141 --> 00:04:13.883
+That is for Question 4.
+
+69
+00:04:14.803 --> 00:04:15.954
+Paragraph 5.
+
+70
+00:04:15.954 --> 00:04:18.065
+Mark: rise above 4.54.
+
+71
+00:04:18.065 --> 00:04:20.271
+That is for Question 4.
+
+72
+00:04:21.191 --> 00:04:22.847
+That is everything we need.
+
+73
+00:04:22.847 --> 00:04:24.442
+Now, question by question.
+
+74
+00:04:26.012 --> 00:04:27.231
+Question 1.
+
+75
+00:04:27.231 --> 00:04:34.654
+The effective duration of the callable bond is closest to: A, 5.35.
+
+76
+00:04:34.654 --> 00:04:35.541
+B, 4.54.
+
+77
+00:04:35.541 --> 00:04:36.427
+C, 2.67.
+
+78
+00:04:37.047 --> 00:04:39.040
+So what is it really asking?
+
+79
+00:04:39.040 --> 00:04:43.169
+Down value minus up value, over 2 × shift × today’s value.
+
+80
+00:04:43.789 --> 00:04:44.849
+Where do we look?
+
+81
+00:04:44.849 --> 00:04:45.472
+Exhibit 1.
+
+82
+00:04:46.092 --> 00:04:47.561
+So, the numbers we need.
+
+83
+00:04:48.181 --> 00:04:54.938
+Values: 101.4766, 100.8351, 100.1286, from Exhibit 1.
+
+84
+00:04:55.558 --> 00:05:00.648
+Shift: 25 bp = 0.0025, from paragraph 2.
+
+85
+00:05:01.818 --> 00:05:03.194
+The formula.
+
+86
+00:05:03.194 --> 00:05:08.125
+ED = (PV − − PV + ) ÷ (2 × ΔCurve × PV 0 ).
+
+87
+00:05:08.125 --> 00:05:12.138
+And our numbers are right under it.
+
+88
+00:05:12.758 --> 00:05:13.621
+Your turn first.
+
+89
+00:05:13.621 --> 00:05:17.715
+Have a go with these numbers, then press play and we will check it together.
+
+90
+00:05:20.835 --> 00:05:22.299
+Right, here's how I'd work it.
+
+91
+00:05:23.119 --> 00:05:33.024
+First, (101.4766 − 100.1286) ÷ (2 × 0.0025 × 100.8351)
+
+92
+00:05:33.644 --> 00:05:40.374
+Then, = 1.3480 ÷ 0.504175 = 2.67
+
+93
+00:05:41.544 --> 00:05:42.778
+Which one would you pick?
+
+94
+00:05:42.778 --> 00:05:44.406
+Let us check each option in turn.
+
+95
+00:05:46.226 --> 00:05:50.807
+A is incorrect because 5.35 forgets the 2 in the denominator.
+
+96
+00:05:51.427 --> 00:05:56.275
+B is incorrect because 4.54 is the option-free bond’s duration.
+
+97
+00:05:56.895 --> 00:06:09.743
+C is correct because (101.4766 − 100.1286) ÷ (2 × 0.0025 × 100.8351) = 2.67.
+
+98
+00:06:10.363 --> 00:06:11.634
+So the answer is C.
+
+99
+00:06:12.254 --> 00:06:15.799
+Remember it: Down minus up, over 2Δ times today.
+
+100
+00:06:16.419 --> 00:06:17.728
+Time: about a minute.
+
+101
+00:06:19.498 --> 00:06:20.722
+Question 2.
+
+102
+00:06:20.722 --> 00:06:27.065
+Using only effective duration, the estimated value of the
+
+103
+00:06:27.065 --> 00:06:33.408
+bond if the curve rises by 50 bp is closest to: A, 99.49.
+
+104
+00:06:33.408 --> 00:06:34.409
+B, 98.54.
+
+105
+00:06:34.409 --> 00:06:35.522
+C, 100.16.
+
+106
+00:06:36.142 --> 00:06:39.480
+So what is it really asking?
+
+107
+00:06:39.480 --> 00:06:42.223
+PV₀ × (1 − ED × 0.005).
+
+108
+00:06:42.843 --> 00:06:43.917
+Where do we look?
+
+109
+00:06:43.917 --> 00:06:45.498
+Exhibit 1 and Question 1.
+
+110
+00:06:46.118 --> 00:06:47.586
+So, the numbers we need.
+
+111
+00:06:48.206 --> 00:06:51.119
+Value: 100.8351, from Exhibit 1.
+
+112
+00:06:51.739 --> 00:06:54.358
+ED: 2.67, from Question 1.
+
+113
+00:06:54.978 --> 00:06:59.561
+Rise: 50 bp = 0.005, from Question 2.
+
+114
+00:07:00.731 --> 00:07:02.018
+The formula.
+
+115
+00:07:02.018 --> 00:07:04.056
+%ΔP ≈ −ED × ΔCurve.
+
+116
+00:07:04.056 --> 00:07:07.809
+And our numbers are right under it.
+
+117
+00:07:08.429 --> 00:07:09.291
+Your turn first.
+
+118
+00:07:09.291 --> 00:07:13.386
+Have a go with these numbers, then press play and we will check it together.
+
+119
+00:07:16.506 --> 00:07:17.969
+Right, here's how I'd work it.
+
+120
+00:07:18.789 --> 00:07:27.771
+First, %ΔP ≈ −2.67 × 0.005 = −1.337%
+
+121
+00:07:28.391 --> 00:07:35.521
+Then, 100.8351 × (1 − 0.01337) = 99.49
+
+122
+00:07:36.691 --> 00:07:37.925
+Which one would you pick?
+
+123
+00:07:37.925 --> 00:07:39.553
+Let us check each option in turn.
+
+124
+00:07:41.373 --> 00:07:47.721
+A is correct because the value falls by about 1.34%, to 99.49.
+
+125
+00:07:48.341 --> 00:07:53.984
+B is incorrect because 98.54 uses the option-free bond’s duration.
+
+126
+00:07:54.604 --> 00:08:02.543
+C is incorrect because 100.16 uses a 25 bp rise instead of 50 bp.
+
+127
+00:08:03.163 --> 00:08:04.422
+So the answer is A.
+
+128
+00:08:05.042 --> 00:08:07.773
+Remember it: Duration × shift, then apply.
+
+129
+00:08:08.393 --> 00:08:09.702
+Time: about a minute.
+
+130
+00:08:11.472 --> 00:08:12.262
+Question 3.
+
+131
+00:08:12.262 --> 00:08:16.503
+Ahmed uses effective duration rather than modified duration
+
+132
+00:08:16.503 --> 00:08:20.887
+most likely because: A, the bond has a fixed 5-year maturity.
+
+133
+00:08:20.887 --> 00:08:25.991
+B, the bond’s cash flows change when rates change, because of the call.
+
+134
+00:08:25.991 --> 00:08:30.160
+C, modified duration cannot be computed for a coupon bond.
+
+135
+00:08:30.780 --> 00:08:32.445
+So what is it really asking?
+
+136
+00:08:32.445 --> 00:08:35.774
+What does modified duration assume about the cash flows?
+
+137
+00:08:36.394 --> 00:08:37.480
+Where do we look?
+
+138
+00:08:37.480 --> 00:08:38.247
+Paragraph 1.
+
+139
+00:08:38.867 --> 00:08:40.472
+So, what we need from the case.
+
+140
+00:08:41.092 --> 00:08:44.431
+Bond: callable on any coupon date, from paragraph 1.
+
+141
+00:08:45.601 --> 00:08:46.147
+The rule.
+
+142
+00:08:46.147 --> 00:08:48.699
+Moving cash flows need effective duration.
+
+143
+00:08:48.699 --> 00:08:50.826
+And our numbers are right under it.
+
+144
+00:08:51.446 --> 00:08:52.308
+Your turn first.
+
+145
+00:08:52.308 --> 00:08:56.403
+Have a go with these numbers, then press play and we will check it together.
+
+146
+00:08:59.523 --> 00:09:00.986
+Right, here's how I'd work it.
+
+147
+00:09:01.806 --> 00:09:05.700
+First, modified duration assumes the cash flows stay fixed.
+
+148
+00:09:06.320 --> 00:09:10.076
+Then, A callable bond’s cash flows change when rates change:
+
+149
+00:09:10.076 --> 00:09:12.142
+effective duration captures that.
+
+150
+00:09:13.312 --> 00:09:14.545
+Which one would you pick?
+
+151
+00:09:14.545 --> 00:09:16.174
+Let us check each option in turn.
+
+152
+00:09:17.994 --> 00:09:22.464
+A is incorrect because the call means the bond may not run its full 5 years.
+
+153
+00:09:23.084 --> 00:09:27.273
+B is correct because the call changes the cash flows as rates move,
+
+154
+00:09:27.273 --> 00:09:29.836
+which only effective duration allows for.
+
+155
+00:09:30.456 --> 00:09:33.325
+C is incorrect because modified duration can be
+
+156
+00:09:33.325 --> 00:09:36.804
+computed for any fixed cash flows; it is just wrong here.
+
+157
+00:09:37.424 --> 00:09:38.727
+So the answer is B.
+
+158
+00:09:39.347 --> 00:09:42.582
+Remember it: Moving cash flows need effective duration.
+
+159
+00:09:43.202 --> 00:09:44.580
+Time: 20 seconds.
+
+160
+00:09:46.350 --> 00:09:47.162
+Question 4.
+
+161
+00:09:47.162 --> 00:09:50.041
+Which of Ahmed’s statements is correct?
+
+162
+00:09:50.041 --> 00:09:51.518
+A, Statement 1 only.
+
+163
+00:09:51.518 --> 00:09:52.994
+B, Statement 2 only.
+
+164
+00:09:52.994 --> 00:09:54.397
+C, Both statements.
+
+165
+00:09:55.017 --> 00:09:56.719
+So what is it really asking?
+
+166
+00:09:56.719 --> 00:09:57.874
+What is held fixed?
+
+167
+00:09:57.874 --> 00:10:01.338
+What happens to a callable bond’s duration as rates fall?
+
+168
+00:10:01.958 --> 00:10:03.062
+Where do we look?
+
+169
+00:10:03.062 --> 00:10:04.296
+Paragraphs 4 and 5.
+
+170
+00:10:04.916 --> 00:10:06.384
+So, the numbers we need.
+
+171
+00:10:07.004 --> 00:10:13.689
+Statements: OAS held; ED above 4.54 if rates fell, from paragraphs 4 and 5.
+
+172
+00:10:14.859 --> 00:10:15.584
+The rule.
+
+173
+00:10:15.584 --> 00:10:17.436
+Rates ↓: callable ED ↓.
+
+174
+00:10:17.436 --> 00:10:20.255
+And our numbers are right under it.
+
+175
+00:10:20.875 --> 00:10:21.737
+Your turn first.
+
+176
+00:10:21.737 --> 00:10:25.832
+Have a go with these numbers, then press play and we will check it together.
+
+177
+00:10:28.952 --> 00:10:30.415
+Right, here's how I'd work it.
+
+178
+00:10:31.235 --> 00:10:35.381
+First, Statement 1: shift the curve, recalibrate, hold the OAS.
+
+179
+00:10:35.381 --> 00:10:35.907
+Correct.
+
+180
+00:10:36.527 --> 00:10:40.999
+Then, Statement 2: as rates fall the call gets more likely,
+
+181
+00:10:40.999 --> 00:10:44.106
+so the duration falls further below 4.54.
+
+182
+00:10:44.106 --> 00:10:44.864
+Incorrect.
+
+183
+00:10:46.034 --> 00:10:47.268
+Which one would you pick?
+
+184
+00:10:47.268 --> 00:10:48.896
+Let us check each option in turn.
+
+185
+00:10:50.716 --> 00:10:53.529
+A is correct because the OAS is held constant,
+
+186
+00:10:53.529 --> 00:10:57.565
+and falling rates shorten a callable bond rather than lengthen it.
+
+187
+00:10:58.185 --> 00:11:01.008
+B is incorrect because Statement 2 is wrong:
+
+188
+00:11:01.008 --> 00:11:05.177
+a callable bond’s duration never rises above the straight bond’s.
+
+189
+00:11:05.797 --> 00:11:08.333
+C is incorrect because Statement 2 is wrong.
+
+190
+00:11:08.953 --> 00:11:10.212
+So the answer is A.
+
+191
+00:11:10.832 --> 00:11:13.395
+Remember it: Move the curve, hold the OAS.
+
+192
+00:11:14.015 --> 00:11:15.374
+Time: 30 seconds.
+
+193
+00:11:15.994 --> 00:11:16.818
+Still unsure?
+
+194
+00:11:16.818 --> 00:11:20.496
+Rewatch the embedded options lesson on effective duration.
+
+195
+00:11:22.266 --> 00:11:23.052
+That's case 1.
+
+196
+00:11:23.052 --> 00:11:24.906
+Check your answers against these.
+
+197
+00:11:25.526 --> 00:11:27.055
+Here is what this case trained.
+
+198
+00:11:29.225 --> 00:11:31.018
+Case 2: Bampton Partners.
+
+199
+00:11:31.018 --> 00:11:35.104
+Questions 5 to 8, twelve points, 10 minutes at exam pace.
+
+200
+00:11:35.724 --> 00:11:39.537
+Same routine: questions first, then the case, 3 minutes a question.
+
+201
+00:11:40.707 --> 00:11:41.846
+Bampton Partners.
+
+202
+00:11:41.846 --> 00:11:45.263
+A Corwen Grid putable bond: its effective duration,
+
+203
+00:11:45.263 --> 00:11:48.947
+a price move, a floating-rate bond, and two statements.
+
+204
+00:11:49.567 --> 00:11:50.918
+Read the whole case now.
+
+205
+00:11:50.918 --> 00:11:53.620
+Pause the video if you need longer on this page.
+
+206
+00:11:56.290 --> 00:11:57.689
+And the four questions.
+
+207
+00:11:57.689 --> 00:12:01.097
+Do them now, at exam pace: about 10 minutes for the set.
+
+208
+00:12:02.267 --> 00:12:05.873
+Here is the whole case and all four questions on one screen.
+
+209
+00:12:05.873 --> 00:12:08.578
+Pause the video now and do them at exam pace.
+
+210
+00:12:08.578 --> 00:12:12.605
+Write down your answers, and how sure you are, before you carry on.
+
+211
+00:12:17.225 --> 00:12:17.497
+Done?
+
+212
+00:12:17.497 --> 00:12:21.088
+Let's go through it together, the way you'd tackle it in the exam.
+
+213
+00:12:22.558 --> 00:12:24.224
+Let's read the case together.
+
+214
+00:12:24.224 --> 00:12:27.842
+As we go, I'll mark what matters, and which question it is for.
+
+215
+00:12:28.862 --> 00:12:32.954
+Exhibit 1: the putable bond’s values for a 20 bp shift.
+
+216
+00:12:33.874 --> 00:12:36.760
+Paragraph 3: a floater, and when it next resets.
+
+217
+00:12:37.680 --> 00:12:38.519
+Paragraph 5.
+
+218
+00:12:38.519 --> 00:12:42.157
+Mark: the put limits the price fall when rates rise.
+
+219
+00:12:42.157 --> 00:12:43.766
+That is for Question 8.
+
+220
+00:12:44.686 --> 00:12:45.515
+Paragraph 6.
+
+221
+00:12:45.515 --> 00:12:47.863
+Mark: not to the bond’s own yield.
+
+222
+00:12:47.863 --> 00:12:49.451
+That is for Question 8.
+
+223
+00:12:50.371 --> 00:12:52.028
+That is everything we need.
+
+224
+00:12:52.028 --> 00:12:53.623
+Now, question by question.
+
+225
+00:12:55.193 --> 00:12:56.435
+Question 5.
+
+226
+00:12:56.435 --> 00:13:03.888
+The effective duration of the putable bond is closest to: A, 2.09.
+
+227
+00:13:03.888 --> 00:13:04.791
+B, 4.17.
+
+228
+00:13:04.791 --> 00:13:05.694
+C, 3.76.
+
+229
+00:13:06.314 --> 00:13:08.337
+So what is it really asking?
+
+230
+00:13:08.337 --> 00:13:11.011
+The same formula, with a 20 bp shift.
+
+231
+00:13:11.631 --> 00:13:12.690
+Where do we look?
+
+232
+00:13:12.690 --> 00:13:13.314
+Exhibit 1.
+
+233
+00:13:13.934 --> 00:13:15.402
+So, the numbers we need.
+
+234
+00:13:16.022 --> 00:13:21.619
+Values: 100.4491, 100.0000, 99.6149, from Exhibit 1.
+
+235
+00:13:22.239 --> 00:13:26.609
+Shift: 20 bp = 0.002, from paragraph 2.
+
+236
+00:13:27.779 --> 00:13:29.155
+The formula.
+
+237
+00:13:29.155 --> 00:13:34.086
+ED = (PV − − PV + ) ÷ (2 × ΔCurve × PV 0 ).
+
+238
+00:13:34.086 --> 00:13:38.100
+And our numbers are right under it.
+
+239
+00:13:38.720 --> 00:13:39.582
+Your turn first.
+
+240
+00:13:39.582 --> 00:13:43.677
+Have a go with these numbers, then press play and we will check it together.
+
+241
+00:13:46.797 --> 00:13:48.260
+Right, here's how I'd work it.
+
+242
+00:13:49.080 --> 00:14:02.511
+(100.4491 − 99.6149) ÷ (2 × 0.002 × 100.0000) = 0.8342 ÷ 0.4 = 2.09
+
+243
+00:14:03.681 --> 00:14:04.914
+Which one would you pick?
+
+244
+00:14:04.914 --> 00:14:06.543
+Let us check each option in turn.
+
+245
+00:14:08.363 --> 00:14:19.168
+A is correct because (100.4491 − 99.6149) ÷ (2 × 0.002 × 100) = 2.09.
+
+246
+00:14:19.788 --> 00:14:24.570
+B is incorrect because 4.17 forgets the 2 in the denominator.
+
+247
+00:14:25.190 --> 00:14:30.353
+C is incorrect because 3.76 is the option-free bond’s duration.
+
+248
+00:14:30.973 --> 00:14:32.232
+So the answer is A.
+
+249
+00:14:32.852 --> 00:14:36.397
+Remember it: Down minus up, over 2Δ times today.
+
+250
+00:14:37.017 --> 00:14:38.326
+Time: about a minute.
+
+251
+00:14:40.096 --> 00:14:41.336
+Question 6.
+
+252
+00:14:41.336 --> 00:14:47.534
+Using effective duration, if the curve falls by 100 bp,
+
+253
+00:14:47.534 --> 00:14:54.634
+the putable bond’s value would change by closest to: A, −2.09%.
+
+254
+00:14:54.634 --> 00:14:55.761
+B, +2.09%.
+
+255
+00:14:55.761 --> 00:14:56.888
+C, +4.17%.
+
+256
+00:14:57.508 --> 00:15:00.853
+So what is it really asking?
+
+257
+00:15:00.853 --> 00:15:04.914
+−ED × ΔCurve, with ΔCurve = −0.01.
+
+258
+00:15:05.534 --> 00:15:06.643
+Where do we look?
+
+259
+00:15:06.643 --> 00:15:07.361
+Question 5.
+
+260
+00:15:07.981 --> 00:15:09.450
+So, the numbers we need.
+
+261
+00:15:10.070 --> 00:15:12.654
+ED: 2.09, from Question 5.
+
+262
+00:15:13.274 --> 00:15:17.775
+Fall: 100 bp = 0.01, from Question 6.
+
+263
+00:15:18.945 --> 00:15:20.232
+The formula.
+
+264
+00:15:20.232 --> 00:15:22.270
+%ΔP ≈ −ED × ΔCurve.
+
+265
+00:15:22.270 --> 00:15:26.023
+And our numbers are right under it.
+
+266
+00:15:26.643 --> 00:15:27.505
+Your turn first.
+
+267
+00:15:27.505 --> 00:15:31.600
+Have a go with these numbers, then press play and we will check it together.
+
+268
+00:15:34.720 --> 00:15:36.183
+Right, here's how I'd work it.
+
+269
+00:15:37.003 --> 00:15:42.976
+−2.09 × (−0.01) = +2.09%
+
+270
+00:15:44.146 --> 00:15:45.380
+Which one would you pick?
+
+271
+00:15:45.380 --> 00:15:47.008
+Let us check each option in turn.
+
+272
+00:15:48.828 --> 00:15:52.767
+A is incorrect because the sign is wrong: lower rates raise the price.
+
+273
+00:15:53.387 --> 00:16:01.881
+B is correct because a 1% fall in rates raises the value by about ED × 1% = 2.09%.
+
+274
+00:16:02.501 --> 00:16:06.852
+C is incorrect because 4.17% doubles the duration.
+
+275
+00:16:07.472 --> 00:16:08.776
+So the answer is B.
+
+276
+00:16:09.396 --> 00:16:11.384
+Remember it: Rates down, price up.
+
+277
+00:16:12.004 --> 00:16:13.382
+Time: 20 seconds.
+
+278
+00:16:15.152 --> 00:16:16.171
+Question 7.
+
+279
+00:16:16.171 --> 00:16:23.766
+The effective duration of Corwen Grid’s floating-rate bond is closest to: A, 0.25.
+
+280
+00:16:23.766 --> 00:16:24.507
+B, 2.09.
+
+281
+00:16:24.507 --> 00:16:25.248
+C, 4.00.
+
+282
+00:16:25.868 --> 00:16:27.465
+So what is it really asking?
+
+283
+00:16:27.465 --> 00:16:30.202
+How long until the coupon catches up with rates?
+
+284
+00:16:30.822 --> 00:16:31.896
+Where do we look?
+
+285
+00:16:31.896 --> 00:16:32.654
+Paragraph 3.
+
+286
+00:16:33.274 --> 00:16:34.879
+So, what we need from the case.
+
+287
+00:16:35.499 --> 00:16:38.107
+Next reset: three months, from paragraph 3.
+
+288
+00:16:39.277 --> 00:16:40.124
+The formula.
+
+289
+00:16:40.124 --> 00:16:42.735
+Floater: ED ≈ time to the next reset.
+
+290
+00:16:42.735 --> 00:16:45.205
+And our numbers are right under it.
+
+291
+00:16:45.825 --> 00:16:46.687
+Your turn first.
+
+292
+00:16:46.687 --> 00:16:50.781
+Have a go with these numbers, then press play and we will check it together.
+
+293
+00:16:53.901 --> 00:16:55.365
+Right, here's how I'd work it.
+
+294
+00:16:56.185 --> 00:16:59.616
+First, at the next reset the coupon moves to market rates,
+
+295
+00:16:59.616 --> 00:17:01.390
+so the price returns near par.
+
+296
+00:17:02.010 --> 00:17:07.171
+Then, only the next three months of coupon are fixed: ED ≈ 0.25.
+
+297
+00:17:08.341 --> 00:17:09.574
+Which one would you pick?
+
+298
+00:17:09.574 --> 00:17:11.203
+Let us check each option in turn.
+
+299
+00:17:13.023 --> 00:17:15.808
+A is correct because a floater’s price is only
+
+300
+00:17:15.808 --> 00:17:18.714
+exposed until its next reset, three months away.
+
+301
+00:17:19.334 --> 00:17:23.823
+B is incorrect because 2.09 is the putable bond’s duration.
+
+302
+00:17:24.443 --> 00:17:28.157
+C is incorrect because 4.00 treats the floater like a fixed-rate bond.
+
+303
+00:17:28.777 --> 00:17:30.036
+So the answer is A.
+
+304
+00:17:30.656 --> 00:17:33.687
+Remember it: Floater: duration to the next reset.
+
+305
+00:17:34.307 --> 00:17:35.685
+Time: 20 seconds.
+
+306
+00:17:37.455 --> 00:17:38.245
+Question 8.
+
+307
+00:17:38.245 --> 00:17:41.116
+Which of Fraser’s statements is correct?
+
+308
+00:17:41.116 --> 00:17:42.552
+A, Statement 1 only.
+
+309
+00:17:42.552 --> 00:17:43.988
+B, Statement 2 only.
+
+310
+00:17:43.988 --> 00:17:45.353
+C, Both statements.
+
+311
+00:17:45.973 --> 00:17:47.529
+So what is it really asking?
+
+312
+00:17:47.529 --> 00:17:49.585
+What does the put do when rates rise?
+
+313
+00:17:49.585 --> 00:17:50.474
+What is shifted?
+
+314
+00:17:51.094 --> 00:17:52.239
+Where do we look?
+
+315
+00:17:52.239 --> 00:17:53.519
+Paragraphs 5 and 6.
+
+316
+00:17:54.139 --> 00:17:55.744
+So, what we need from the case.
+
+317
+00:17:56.364 --> 00:18:01.145
+Statements: put limits the fall; benchmark curve, from paragraphs 5 and 6.
+
+318
+00:18:02.315 --> 00:18:02.896
+The rule.
+
+319
+00:18:02.896 --> 00:18:05.475
+ED: benchmark curve shift, OAS constant.
+
+320
+00:18:05.475 --> 00:18:07.732
+And our numbers are right under it.
+
+321
+00:18:08.352 --> 00:18:09.215
+Your turn first.
+
+322
+00:18:09.215 --> 00:18:13.309
+Have a go with these numbers, then press play and we will check it together.
+
+323
+00:18:16.429 --> 00:18:17.893
+Right, here's how I'd work it.
+
+324
+00:18:18.713 --> 00:18:22.593
+First, Statement 1: the put floors the price,
+
+325
+00:18:22.593 --> 00:18:26.300
+so the bond reacts less: 2.09 against 3.76.
+
+326
+00:18:26.300 --> 00:18:26.990
+Correct.
+
+327
+00:18:27.610 --> 00:18:31.877
+Then, Statement 2: the benchmark curve is shifted, with the OAS held.
+
+328
+00:18:31.877 --> 00:18:32.372
+Correct.
+
+329
+00:18:33.542 --> 00:18:34.776
+Which one would you pick?
+
+330
+00:18:34.776 --> 00:18:36.404
+Let us check each option in turn.
+
+331
+00:18:38.224 --> 00:18:41.206
+A is incorrect because Statement 2 is also correct.
+
+332
+00:18:41.826 --> 00:18:44.910
+B is incorrect because Statement 1 is also correct.
+
+333
+00:18:45.530 --> 00:18:48.738
+C is correct because the put cushions rising rates,
+
+334
+00:18:48.738 --> 00:18:52.637
+and effective duration is defined against the benchmark curve.
+
+335
+00:18:53.257 --> 00:18:54.527
+So the answer is C.
+
+336
+00:18:55.147 --> 00:18:56.811
+Remember it: Curve, not yield.
+
+337
+00:18:57.431 --> 00:18:58.790
+Time: 30 seconds.
+
+338
+00:18:59.410 --> 00:19:00.235
+Still unsure?
+
+339
+00:19:00.235 --> 00:19:03.912
+Rewatch the embedded options lesson on effective duration.
+
+340
+00:19:05.682 --> 00:19:06.468
+That's case 2.
+
+341
+00:19:06.468 --> 00:19:08.322
+Check your answers against these.
+
+342
+00:19:08.942 --> 00:19:10.471
+Here is what this case trained.
+
+343
+00:19:12.641 --> 00:19:17.662
+Down minus up, over 2Δ times today.
+
+344
+00:19:17.662 --> 00:19:23.112
+ED = (PV₋ − PV₊) ÷ (2 × ΔCurve × PV₀).
+
+345
+00:19:23.732 --> 00:19:25.613
+Move the curve, hold the OAS.
+
+346
+00:19:25.613 --> 00:19:27.753
+Recalibrate the tree and revalue.
+
+347
+00:19:28.373 --> 00:19:30.958
+Moving cash flows need effective duration.
+
+348
+00:19:30.958 --> 00:19:33.235
+Calls and puts change the cash flows.
+
+349
+00:19:33.855 --> 00:19:35.200
+Options shorten bonds.
+
+350
+00:19:35.200 --> 00:19:39.051
+Neither bond with an option beats the straight bond’s duration.
+
+351
+00:19:39.671 --> 00:19:43.037
+Next: LOS 10, comparing effective durations.

@@ -31,3 +31,5 @@ eo-x05
 eo-x06
 eo-x07
 eo-x08
+eo-x09
+eo-x10

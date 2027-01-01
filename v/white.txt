@@ -40,3 +40,4 @@ eo-x13
 eo-x14
 eo-x15
 eo-x16
+eo-x17

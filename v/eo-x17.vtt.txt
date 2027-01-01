@@ -1,0 +1,1425 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.245
+Bonds with Embedded Options, LOS 17: exam cases.
+
+2
+00:00:04.865 --> 00:00:08.325
+The LOS: compare the risk–return characteristics of a
+
+3
+00:00:08.325 --> 00:00:11.784
+convertible bond with the risk–return characteristics
+
+4
+00:00:11.784 --> 00:00:15.309
+of a straight bond and of the underlying common stock.
+
+5
+00:00:15.929 --> 00:00:19.877
+In plain words: a convertible sits between a bond and the shares.
+
+6
+00:00:19.877 --> 00:00:24.372
+When the shares are far below the conversion price it behaves like a bond;
+
+7
+00:00:24.372 --> 00:00:28.988
+when they are far above, it behaves like the shares; in between it is a mix.
+
+8
+00:00:28.988 --> 00:00:33.908
+It falls less than the shares, but because you pay a premium, it also rises less.
+
+9
+00:00:34.528 --> 00:00:39.212
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+10
+00:00:39.212 --> 00:00:43.961
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+11
+00:00:43.961 --> 00:00:48.840
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+12
+00:00:50.810 --> 00:00:51.208
+Return.
+
+13
+00:00:51.208 --> 00:00:54.562
+Compare the convertible with the shares over the same move.
+
+14
+00:00:55.182 --> 00:00:55.966
+Three zones.
+
+15
+00:00:55.966 --> 00:00:58.773
+A busted convertible is the bond-like case.
+
+16
+00:00:59.393 --> 00:01:00.183
+The trade-off.
+
+17
+00:01:00.183 --> 00:01:03.175
+The floor protects; the premium paid limits the gain.
+
+18
+00:01:04.345 --> 00:01:08.331
+A busted convertible (shares far below the conversion price) moves
+
+19
+00:01:08.331 --> 00:01:12.317
+with interest rates and the issuer’s credit, like a straight bond.
+
+20
+00:01:12.317 --> 00:01:14.733
+To remember it: Shares low: it’s a bond.
+
+21
+00:01:15.353 --> 00:01:19.036
+A convertible deep in the money moves almost one-for-one with
+
+22
+00:01:19.036 --> 00:01:22.720
+its conversion value, so it carries most of the shares’ risk.
+
+23
+00:01:22.720 --> 00:01:25.437
+To remember it: Shares high: it’s the shares.
+
+24
+00:01:26.057 --> 00:01:28.819
+In the hybrid zone, the convertible responds
+
+25
+00:01:28.819 --> 00:01:31.518
+to both the shares and to rates and credit.
+
+26
+00:01:31.518 --> 00:01:34.154
+To remember it: In between: a bit of both.
+
+27
+00:01:34.774 --> 00:01:38.028
+Compared with the shares, a convertible gives up part
+
+28
+00:01:38.028 --> 00:01:41.099
+of the upside in exchange for downside protection.
+
+29
+00:01:41.099 --> 00:01:43.678
+To remember it: Safer, but you pay for it.
+
+30
+00:01:44.848 --> 00:01:49.543
+When it says “the return on the convertible”: New price over old price, minus 1.
+
+31
+00:01:50.163 --> 00:01:53.842
+When it says “behaves most like”: Find which zone the share price is in.
+
+32
+00:01:54.462 --> 00:01:58.040
+When it says “most sensitive to”: Bond-like: rates and credit.
+
+33
+00:01:58.040 --> 00:01:59.656
+Share-like: the share price.
+
+34
+00:02:00.276 --> 00:02:03.949
+When it says “compared with the shares”: Less downside, less upside.
+
+35
+00:02:05.119 --> 00:02:08.391
+LOS 15: the conversion premium and the floor.
+
+36
+00:02:09.011 --> 00:02:12.555
+LOS 16: the call on the shares drives the upside.
+
+37
+00:02:13.175 --> 00:02:16.735
+Credit (FI2): a busted convertible is a credit instrument.
+
+38
+00:02:17.355 --> 00:02:19.701
+Portfolio management (later topics):
+
+39
+00:02:19.701 --> 00:02:23.221
+convertibles as a mix of equity and fixed income risk.
+
+40
+00:02:24.391 --> 00:02:26.581
+Case 1: Wolvercote Investments.
+
+41
+00:02:26.581 --> 00:02:30.607
+Questions 1 to 4, twelve points, 10 minutes at exam pace.
+
+42
+00:02:31.227 --> 00:02:34.194
+Read the four questions first, so you know what to hunt for.
+
+43
+00:02:34.814 --> 00:02:38.440
+Then read the case once, marking the numbers each question needs.
+
+44
+00:02:39.060 --> 00:02:40.962
+Budget 3 minutes a question.
+
+45
+00:02:40.962 --> 00:02:45.650
+A long calculation can take 4; a concept question should take 1 or 2.
+
+46
+00:02:46.270 --> 00:02:47.592
+Stuck after 4 minutes?
+
+47
+00:02:47.592 --> 00:02:49.634
+Pick your best answer and move on.
+
+48
+00:02:49.634 --> 00:02:51.976
+There is no penalty for a wrong answer.
+
+49
+00:02:53.146 --> 00:02:54.547
+Wolvercote Investments.
+
+50
+00:02:54.547 --> 00:02:58.202
+An Ashcombe Media convertible in a good year and a bad year:
+
+51
+00:02:58.202 --> 00:03:02.221
+its returns against the shares, and what that says about its risk.
+
+52
+00:03:02.841 --> 00:03:04.192
+Read the whole case now.
+
+53
+00:03:04.192 --> 00:03:06.894
+Pause the video if you need longer on this page.
+
+54
+00:03:09.564 --> 00:03:10.963
+And the four questions.
+
+55
+00:03:10.963 --> 00:03:14.370
+Do them now, at exam pace: about 10 minutes for the set.
+
+56
+00:03:15.540 --> 00:03:19.147
+Here is the whole case and all four questions on one screen.
+
+57
+00:03:19.147 --> 00:03:21.851
+Pause the video now and do them at exam pace.
+
+58
+00:03:21.851 --> 00:03:25.878
+Write down your answers, and how sure you are, before you carry on.
+
+59
+00:03:30.498 --> 00:03:30.771
+Done?
+
+60
+00:03:30.771 --> 00:03:34.362
+Let's go through it together, the way you'd tackle it in the exam.
+
+61
+00:03:35.832 --> 00:03:37.498
+Let's read the case together.
+
+62
+00:03:37.498 --> 00:03:41.116
+As we go, I'll mark what matters, and which question it is for.
+
+63
+00:03:42.136 --> 00:03:45.513
+Paragraph 1: the ratio, the prices and the straight value.
+
+64
+00:03:46.433 --> 00:03:48.761
+Exhibit 1: a good year and a bad year.
+
+65
+00:03:49.681 --> 00:03:50.483
+Paragraph 4.
+
+66
+00:03:50.483 --> 00:03:53.293
+Mark: gives up part of the shares’ upside.
+
+67
+00:03:53.293 --> 00:03:54.831
+That is for Question 4.
+
+68
+00:03:55.751 --> 00:03:56.603
+Paragraph 5.
+
+69
+00:03:56.603 --> 00:03:58.733
+Mark: larger than it is today.
+
+70
+00:03:58.733 --> 00:04:00.365
+That is for Question 4.
+
+71
+00:04:01.285 --> 00:04:02.942
+That is everything we need.
+
+72
+00:04:02.942 --> 00:04:04.537
+Now, question by question.
+
+73
+00:04:06.107 --> 00:04:07.538
+Question 1.
+
+74
+00:04:07.538 --> 00:04:16.648
+In Scenario A, the return on the convertible is closest to: A, 26.92%.
+
+75
+00:04:16.648 --> 00:04:17.950
+B, 44.44%.
+
+76
+00:04:17.950 --> 00:04:19.251
+C, 21.21%.
+
+77
+00:04:19.871 --> 00:04:21.589
+So what is it really asking?
+
+78
+00:04:21.589 --> 00:04:23.676
+New price over old price, minus 1.
+
+79
+00:04:24.296 --> 00:04:25.388
+Where do we look?
+
+80
+00:04:25.388 --> 00:04:27.059
+Paragraph 1 and Exhibit 1.
+
+81
+00:04:27.679 --> 00:04:29.148
+So, the numbers we need.
+
+82
+00:04:29.768 --> 00:04:32.772
+Today: 1,040, from paragraph 1.
+
+83
+00:04:33.392 --> 00:04:37.248
+Scenario A: 1,320, from Exhibit 1.
+
+84
+00:04:38.418 --> 00:04:39.407
+The formula.
+
+85
+00:04:39.407 --> 00:04:41.631
+Return = (new − old) ÷ old.
+
+86
+00:04:41.631 --> 00:04:44.515
+And our numbers are right under it.
+
+87
+00:04:45.135 --> 00:04:45.997
+Your turn first.
+
+88
+00:04:45.997 --> 00:04:50.092
+Have a go with these numbers, then press play and we will check it together.
+
+89
+00:04:53.212 --> 00:04:54.675
+Right, here's how I'd work it.
+
+90
+00:04:55.495 --> 00:05:04.886
+First, (1,320 − 1,040) ÷ 1,040 = 26.92%
+
+91
+00:05:05.506 --> 00:05:11.405
+Then, the shares return 44.44%: the convertible keeps a little over half of it.
+
+92
+00:05:12.575 --> 00:05:13.809
+Which one would you pick?
+
+93
+00:05:13.809 --> 00:05:15.437
+Let us check each option in turn.
+
+94
+00:05:17.257 --> 00:05:25.887
+A is correct because the convertible rises from 1,040 to 1,320: 26.92%.
+
+95
+00:05:26.507 --> 00:05:31.280
+B is incorrect because 44.44% is the shares’ return.
+
+96
+00:05:31.900 --> 00:05:38.353
+C is incorrect because 21.21% divides by the new price instead of the old one.
+
+97
+00:05:38.973 --> 00:05:40.232
+So the answer is A.
+
+98
+00:05:40.852 --> 00:05:42.249
+Remember it: Less upside.
+
+99
+00:05:42.869 --> 00:05:44.228
+Time: 30 seconds.
+
+100
+00:05:45.998 --> 00:05:47.535
+Question 2.
+
+101
+00:05:47.535 --> 00:05:57.455
+In Scenario B, the return on the convertible is closest to: A, −33.33%.
+
+102
+00:05:57.455 --> 00:05:58.852
+B, −7.21%.
+
+103
+00:05:58.852 --> 00:06:00.249
+C, −7.77%.
+
+104
+00:06:00.869 --> 00:06:02.637
+So what is it really asking?
+
+105
+00:06:02.637 --> 00:06:04.468
+The same formula, Scenario B.
+
+106
+00:06:05.088 --> 00:06:06.180
+Where do we look?
+
+107
+00:06:06.180 --> 00:06:07.851
+Paragraph 1 and Exhibit 1.
+
+108
+00:06:08.471 --> 00:06:09.939
+So, the numbers we need.
+
+109
+00:06:10.559 --> 00:06:13.564
+Today: 1,040, from paragraph 1.
+
+110
+00:06:14.184 --> 00:06:17.779
+Scenario B: 965, from Exhibit 1.
+
+111
+00:06:18.949 --> 00:06:19.937
+The formula.
+
+112
+00:06:19.937 --> 00:06:22.162
+Return = (new − old) ÷ old.
+
+113
+00:06:22.162 --> 00:06:25.045
+And our numbers are right under it.
+
+114
+00:06:25.665 --> 00:06:26.528
+Your turn first.
+
+115
+00:06:26.528 --> 00:06:30.622
+Have a go with these numbers, then press play and we will check it together.
+
+116
+00:06:33.742 --> 00:06:35.206
+Right, here's how I'd work it.
+
+117
+00:06:36.026 --> 00:06:45.285
+First, (965 − 1,040) ÷ 1,040 = −7.21%
+
+118
+00:06:45.905 --> 00:06:53.077
+Then, the shares lose 33.33%: the floor of 950 holds the convertible up.
+
+119
+00:06:54.247 --> 00:06:55.481
+Which one would you pick?
+
+120
+00:06:55.481 --> 00:06:57.110
+Let us check each option in turn.
+
+121
+00:06:58.930 --> 00:07:04.129
+A is incorrect because −33.33% is the shares’ return.
+
+122
+00:07:04.749 --> 00:07:13.113
+B is correct because the convertible falls from 1,040 to 965: −7.21%.
+
+123
+00:07:13.733 --> 00:07:20.909
+C is incorrect because −7.77% divides by the new price instead of the old one.
+
+124
+00:07:21.529 --> 00:07:22.832
+So the answer is B.
+
+125
+00:07:23.452 --> 00:07:24.954
+Remember it: Less downside.
+
+126
+00:07:25.574 --> 00:07:26.933
+Time: 30 seconds.
+
+127
+00:07:28.703 --> 00:07:29.444
+Question 3.
+
+128
+00:07:29.444 --> 00:07:33.081
+In Scenario B, the convertible most likely behaves: A,
+
+129
+00:07:33.081 --> 00:07:37.055
+like the shares, because it still converts into 25 of them.
+
+130
+00:07:37.055 --> 00:07:42.376
+B, like a straight bond, because the shares are far below the conversion price.
+
+131
+00:07:42.376 --> 00:07:45.407
+C, like cash, because it trades close to par.
+
+132
+00:07:46.027 --> 00:07:47.677
+So what is it really asking?
+
+133
+00:07:47.677 --> 00:07:50.269
+Where is 24.00 against the conversion price,
+
+134
+00:07:50.269 --> 00:07:52.625
+and where is the bond against its floor?
+
+135
+00:07:53.245 --> 00:07:54.338
+Where do we look?
+
+136
+00:07:54.338 --> 00:07:56.009
+Paragraph 1 and Exhibit 1.
+
+137
+00:07:56.629 --> 00:07:58.097
+So, the numbers we need.
+
+138
+00:07:58.717 --> 00:08:01.658
+Ratio: 25 shares, from paragraph 1.
+
+139
+00:08:02.278 --> 00:08:05.600
+Straight value: 950, from paragraph 1.
+
+140
+00:08:06.220 --> 00:08:09.143
+Scenario B shares: 24.00, from Exhibit 1.
+
+141
+00:08:10.313 --> 00:08:10.843
+The rule.
+
+142
+00:08:10.843 --> 00:08:13.731
+Shares far below the conversion price: bond-like.
+
+143
+00:08:13.731 --> 00:08:15.794
+And our numbers are right under it.
+
+144
+00:08:16.414 --> 00:08:17.276
+Your turn first.
+
+145
+00:08:17.276 --> 00:08:21.371
+Have a go with these numbers, then press play and we will check it together.
+
+146
+00:08:24.491 --> 00:08:25.954
+Right, here's how I'd work it.
+
+147
+00:08:26.774 --> 00:08:32.071
+First, conversion value at 24.00 is 25 × 24 = 600,
+
+148
+00:08:32.071 --> 00:08:35.884
+far below the straight value of 950.
+
+149
+00:08:36.504 --> 00:08:40.313
+Then, at 965 the bond trades just above its floor:
+
+150
+00:08:40.313 --> 00:08:44.426
+it behaves like a straight bond, a busted convertible.
+
+151
+00:08:45.596 --> 00:08:46.830
+Which one would you pick?
+
+152
+00:08:46.830 --> 00:08:48.458
+Let us check each option in turn.
+
+153
+00:08:50.278 --> 00:08:53.379
+A is incorrect because with a conversion value of
+
+154
+00:08:53.379 --> 00:08:56.544
+600 the conversion option is far out of the money.
+
+155
+00:08:57.164 --> 00:09:00.919
+B is correct because the bond trades close to its straight value,
+
+156
+00:09:00.919 --> 00:09:03.520
+so rates and credit drive it, not the shares.
+
+157
+00:09:04.140 --> 00:09:06.387
+C is incorrect because it still carries
+
+158
+00:09:06.387 --> 00:09:09.037
+interest rate and credit risk; it is not cash.
+
+159
+00:09:09.657 --> 00:09:10.961
+So the answer is B.
+
+160
+00:09:11.581 --> 00:09:13.733
+Remember it: Shares low: it’s a bond.
+
+161
+00:09:14.353 --> 00:09:15.712
+Time: 30 seconds.
+
+162
+00:09:17.482 --> 00:09:18.265
+Question 4.
+
+163
+00:09:18.265 --> 00:09:21.114
+Which of Fisher’s statements is correct?
+
+164
+00:09:21.114 --> 00:09:22.538
+A, Statement 1 only.
+
+165
+00:09:22.538 --> 00:09:23.963
+B, Statement 2 only.
+
+166
+00:09:23.963 --> 00:09:25.316
+C, Both statements.
+
+167
+00:09:25.936 --> 00:09:27.778
+So what is it really asking?
+
+168
+00:09:27.778 --> 00:09:29.094
+Compare the returns.
+
+169
+00:09:29.094 --> 00:09:33.436
+What is the premium over conversion value today and in Scenario A?
+
+170
+00:09:34.056 --> 00:09:35.182
+Where do we look?
+
+171
+00:09:35.182 --> 00:09:37.367
+Paragraphs 4 and 5 and Exhibit 1.
+
+172
+00:09:37.987 --> 00:09:39.455
+So, the numbers we need.
+
+173
+00:09:40.075 --> 00:09:45.903
+Premium today: 1,040 − 25 × 36.00, from paragraph 1.
+
+174
+00:09:46.523 --> 00:09:52.801
+Premium in A: 1,320 − 25 × 52.00, from Exhibit 1.
+
+175
+00:09:53.971 --> 00:09:54.920
+The formula.
+
+176
+00:09:54.920 --> 00:09:58.558
+Premium over CV = CB price − conversion value.
+
+177
+00:09:58.558 --> 00:10:01.327
+And our numbers are right under it.
+
+178
+00:10:01.947 --> 00:10:02.809
+Your turn first.
+
+179
+00:10:02.809 --> 00:10:06.903
+Have a go with these numbers, then press play and we will check it together.
+
+180
+00:10:10.023 --> 00:10:11.487
+Right, here's how I'd work it.
+
+181
+00:10:12.307 --> 00:10:24.012
+First, Statement 1: 26.92% against 44.44% up, −7.21% against −33.33% down.
+
+182
+00:10:24.012 --> 00:10:25.278
+Correct.
+
+183
+00:10:25.898 --> 00:10:36.082
+Then, Statement 2: today 1,040 − 900 = 140; in Scenario A, 1,320 − 1,300 = 20.
+
+184
+00:10:36.082 --> 00:10:38.694
+The premium shrinks.
+
+185
+00:10:38.694 --> 00:10:39.999
+Incorrect.
+
+186
+00:10:41.169 --> 00:10:42.403
+Which one would you pick?
+
+187
+00:10:42.403 --> 00:10:44.032
+Let us check each option in turn.
+
+188
+00:10:45.852 --> 00:10:50.276
+A is correct because the convertible gains and loses less than the shares,
+
+189
+00:10:50.276 --> 00:10:54.162
+and its premium over conversion value shrinks as the shares rise.
+
+190
+00:10:54.782 --> 00:11:00.434
+B is incorrect because Statement 2 is wrong: the premium falls from 140 to 20.
+
+191
+00:11:01.054 --> 00:11:03.590
+C is incorrect because Statement 2 is wrong.
+
+192
+00:11:04.210 --> 00:11:05.469
+So the answer is A.
+
+193
+00:11:06.089 --> 00:11:08.294
+Remember it: Safer, but you pay for it.
+
+194
+00:11:08.914 --> 00:11:10.223
+Time: about a minute.
+
+195
+00:11:10.843 --> 00:11:11.744
+Still unsure?
+
+196
+00:11:11.744 --> 00:11:17.150
+Rewatch the embedded options lesson on convertible vs straight bond vs shares.
+
+197
+00:11:18.920 --> 00:11:19.706
+That's case 1.
+
+198
+00:11:19.706 --> 00:11:21.560
+Check your answers against these.
+
+199
+00:11:22.180 --> 00:11:23.710
+Here is what this case trained.
+
+200
+00:11:25.880 --> 00:11:27.715
+Case 2: Yarcombe Pensions.
+
+201
+00:11:27.715 --> 00:11:31.737
+Questions 5 to 8, twelve points, 10 minutes at exam pace.
+
+202
+00:11:32.357 --> 00:11:36.170
+Same routine: questions first, then the case, 3 minutes a question.
+
+203
+00:11:37.340 --> 00:11:38.467
+Yarcombe Pensions.
+
+204
+00:11:38.467 --> 00:11:42.725
+Three convertibles in three zones: bond-like, hybrid and share-like.
+
+205
+00:11:42.725 --> 00:11:44.479
+Which risk matters for each?
+
+206
+00:11:45.099 --> 00:11:46.449
+Read the whole case now.
+
+207
+00:11:46.449 --> 00:11:49.151
+Pause the video if you need longer on this page.
+
+208
+00:11:51.821 --> 00:11:53.220
+And the four questions.
+
+209
+00:11:53.220 --> 00:11:56.628
+Do them now, at exam pace: about 10 minutes for the set.
+
+210
+00:11:57.798 --> 00:12:01.404
+Here is the whole case and all four questions on one screen.
+
+211
+00:12:01.404 --> 00:12:04.109
+Pause the video now and do them at exam pace.
+
+212
+00:12:04.109 --> 00:12:08.136
+Write down your answers, and how sure you are, before you carry on.
+
+213
+00:12:12.756 --> 00:12:13.028
+Done?
+
+214
+00:12:13.028 --> 00:12:16.619
+Let's go through it together, the way you'd tackle it in the exam.
+
+215
+00:12:18.089 --> 00:12:19.755
+Let's read the case together.
+
+216
+00:12:19.755 --> 00:12:23.374
+As we go, I'll mark what matters, and which question it is for.
+
+217
+00:12:24.394 --> 00:12:28.516
+Paragraph 1: three share prices against the same conversion price.
+
+218
+00:12:28.516 --> 00:12:30.265
+Each is in a different zone.
+
+219
+00:12:31.185 --> 00:12:32.023
+Paragraph 4.
+
+220
+00:12:32.023 --> 00:12:34.747
+Mark: main risk is the issuer’s credit.
+
+221
+00:12:34.747 --> 00:12:36.354
+That is for Question 8.
+
+222
+00:12:37.274 --> 00:12:38.092
+Paragraph 5.
+
+223
+00:12:38.092 --> 00:12:41.024
+Mark: strong protection if its shares fall.
+
+224
+00:12:41.024 --> 00:12:42.592
+That is for Question 8.
+
+225
+00:12:43.512 --> 00:12:45.168
+That is everything we need.
+
+226
+00:12:45.168 --> 00:12:46.763
+Now, question by question.
+
+227
+00:12:48.333 --> 00:12:49.169
+Question 5.
+
+228
+00:12:49.169 --> 00:12:55.097
+Bond X is most sensitive to: A, interest rates and the issuer’s credit spread.
+
+229
+00:12:55.097 --> 00:12:56.540
+B, its share price.
+
+230
+00:12:56.540 --> 00:12:58.364
+C, its conversion ratio.
+
+231
+00:12:58.984 --> 00:13:00.528
+So what is it really asking?
+
+232
+00:13:00.528 --> 00:13:02.955
+Where is 12.00 against the conversion price?
+
+233
+00:13:03.575 --> 00:13:04.661
+Where do we look?
+
+234
+00:13:04.661 --> 00:13:05.427
+Paragraph 1.
+
+235
+00:13:06.047 --> 00:13:07.516
+So, the numbers we need.
+
+236
+00:13:08.136 --> 00:13:12.133
+Bond X: shares 12.00, conversion price 40.00, from paragraph 1.
+
+237
+00:13:13.303 --> 00:13:13.833
+The rule.
+
+238
+00:13:13.833 --> 00:13:16.721
+Shares far below the conversion price: bond-like.
+
+239
+00:13:16.721 --> 00:13:18.784
+And our numbers are right under it.
+
+240
+00:13:19.404 --> 00:13:20.266
+Your turn first.
+
+241
+00:13:20.266 --> 00:13:24.361
+Have a go with these numbers, then press play and we will check it together.
+
+242
+00:13:27.481 --> 00:13:28.944
+Right, here's how I'd work it.
+
+243
+00:13:29.764 --> 00:13:33.624
+First, 12.00 is far below 40.00, so conversion is a distant hope.
+
+244
+00:13:34.244 --> 00:13:37.687
+Then, the bond trades on its straight value: rates and credit.
+
+245
+00:13:38.857 --> 00:13:40.091
+Which one would you pick?
+
+246
+00:13:40.091 --> 00:13:41.719
+Let us check each option in turn.
+
+247
+00:13:43.539 --> 00:13:47.609
+A is correct because a busted convertible behaves like a straight bond.
+
+248
+00:13:48.229 --> 00:13:51.290
+B is incorrect because the shares are so far below
+
+249
+00:13:51.290 --> 00:13:54.474
+the conversion price that small moves barely matter.
+
+250
+00:13:55.094 --> 00:13:58.397
+C is incorrect because the ratio is fixed in the terms.
+
+251
+00:13:59.017 --> 00:14:00.276
+So the answer is A.
+
+252
+00:14:00.896 --> 00:14:03.048
+Remember it: Shares low: it’s a bond.
+
+253
+00:14:03.668 --> 00:14:05.046
+Time: 20 seconds.
+
+254
+00:14:06.816 --> 00:14:07.636
+Question 6.
+
+255
+00:14:07.636 --> 00:14:11.137
+Bond Z is most sensitive to: A, interest rates.
+
+256
+00:14:11.137 --> 00:14:12.552
+B, its share price.
+
+257
+00:14:12.552 --> 00:14:14.564
+C, the issuer’s call price.
+
+258
+00:14:15.184 --> 00:14:16.900
+So what is it really asking?
+
+259
+00:14:16.900 --> 00:14:19.596
+Where is 75.00 against the conversion price?
+
+260
+00:14:20.216 --> 00:14:21.302
+Where do we look?
+
+261
+00:14:21.302 --> 00:14:22.069
+Paragraph 1.
+
+262
+00:14:22.689 --> 00:14:24.157
+So, the numbers we need.
+
+263
+00:14:24.777 --> 00:14:27.764
+Bond Z: shares 75.00, from paragraph 1.
+
+264
+00:14:28.934 --> 00:14:29.442
+The rule.
+
+265
+00:14:29.442 --> 00:14:32.267
+Shares far above the conversion price: share-like.
+
+266
+00:14:32.267 --> 00:14:34.244
+And our numbers are right under it.
+
+267
+00:14:34.864 --> 00:14:35.726
+Your turn first.
+
+268
+00:14:35.726 --> 00:14:39.821
+Have a go with these numbers, then press play and we will check it together.
+
+269
+00:14:42.941 --> 00:14:44.405
+Right, here's how I'd work it.
+
+270
+00:14:45.225 --> 00:14:47.450
+First, 75.00 is far above 40.00,
+
+271
+00:14:47.450 --> 00:14:51.831
+so the bond is worth its conversion value plus a small premium.
+
+272
+00:14:52.451 --> 00:14:55.448
+Then, it moves almost one-for-one with the share price.
+
+273
+00:14:56.618 --> 00:14:57.852
+Which one would you pick?
+
+274
+00:14:57.852 --> 00:14:59.480
+Let us check each option in turn.
+
+275
+00:15:01.300 --> 00:15:03.859
+A is incorrect because the bond’s value is far
+
+276
+00:15:03.859 --> 00:15:06.585
+above its straight value, so rates barely matter.
+
+277
+00:15:07.205 --> 00:15:10.150
+B is correct because a convertible deep in the money
+
+278
+00:15:10.150 --> 00:15:13.435
+tracks its conversion value, so the share price drives it.
+
+279
+00:15:14.055 --> 00:15:18.171
+C is incorrect because nothing in the case says Bond Z is callable.
+
+280
+00:15:18.791 --> 00:15:20.095
+So the answer is B.
+
+281
+00:15:20.715 --> 00:15:22.959
+Remember it: Shares high: it’s the shares.
+
+282
+00:15:23.579 --> 00:15:24.957
+Time: 20 seconds.
+
+283
+00:15:26.727 --> 00:15:27.518
+Question 7.
+
+284
+00:15:27.518 --> 00:15:31.259
+Bond Y most likely behaves: A, like a straight bond.
+
+285
+00:15:31.259 --> 00:15:32.626
+B, like the shares.
+
+286
+00:15:32.626 --> 00:15:37.589
+C, as a hybrid, sensitive to both the shares and to rates and credit.
+
+287
+00:15:38.209 --> 00:15:39.845
+So what is it really asking?
+
+288
+00:15:39.845 --> 00:15:42.415
+Where is 41.00 against the conversion price?
+
+289
+00:15:43.035 --> 00:15:44.121
+Where do we look?
+
+290
+00:15:44.121 --> 00:15:44.887
+Paragraph 1.
+
+291
+00:15:45.507 --> 00:15:46.976
+So, the numbers we need.
+
+292
+00:15:47.596 --> 00:15:50.415
+Bond Y: shares 41.00, from paragraph 1.
+
+293
+00:15:51.585 --> 00:15:52.359
+The formula.
+
+294
+00:15:52.359 --> 00:15:54.551
+Shares ≈ conversion price: hybrid.
+
+295
+00:15:54.551 --> 00:15:56.807
+And our numbers are right under it.
+
+296
+00:15:57.427 --> 00:15:58.289
+Your turn first.
+
+297
+00:15:58.289 --> 00:16:02.384
+Have a go with these numbers, then press play and we will check it together.
+
+298
+00:16:05.504 --> 00:16:06.967
+Right, here's how I'd work it.
+
+299
+00:16:07.787 --> 00:16:11.606
+First, 41.00 is close to 40.00: the option is near the money.
+
+300
+00:16:12.226 --> 00:16:15.479
+Then, both the shares and the straight value matter: a hybrid.
+
+301
+00:16:16.649 --> 00:16:17.883
+Which one would you pick?
+
+302
+00:16:17.883 --> 00:16:19.511
+Let us check each option in turn.
+
+303
+00:16:21.331 --> 00:16:25.997
+A is incorrect because the conversion option is too close to the money to ignore.
+
+304
+00:16:26.617 --> 00:16:29.439
+B is incorrect because the bond is not yet deep
+
+305
+00:16:29.439 --> 00:16:32.321
+enough in the money to track the shares closely.
+
+306
+00:16:32.941 --> 00:16:36.258
+C is correct because near the conversion price the bond
+
+307
+00:16:36.258 --> 00:16:39.393
+responds to both the shares and to rates and credit.
+
+308
+00:16:40.013 --> 00:16:41.283
+So the answer is C.
+
+309
+00:16:41.903 --> 00:16:44.017
+Remember it: In between: a bit of both.
+
+310
+00:16:44.637 --> 00:16:46.015
+Time: 20 seconds.
+
+311
+00:16:47.785 --> 00:16:48.588
+Question 8.
+
+312
+00:16:48.588 --> 00:16:51.437
+Which of Oduya’s statements is correct?
+
+313
+00:16:51.437 --> 00:16:52.898
+A, Statement 1 only.
+
+314
+00:16:52.898 --> 00:16:54.359
+B, Statement 2 only.
+
+315
+00:16:54.359 --> 00:16:55.747
+C, Both statements.
+
+316
+00:16:56.367 --> 00:16:57.922
+So what is it really asking?
+
+317
+00:16:57.922 --> 00:17:00.811
+How far above its floor is a bond deep in the money?
+
+318
+00:17:01.431 --> 00:17:02.535
+Where do we look?
+
+319
+00:17:02.535 --> 00:17:03.768
+Paragraphs 4 and 5.
+
+320
+00:17:04.388 --> 00:17:05.993
+So, what we need from the case.
+
+321
+00:17:06.613 --> 00:17:10.861
+Statements: X is credit; Z protected, from paragraphs 4 and 5.
+
+322
+00:17:12.031 --> 00:17:12.531
+The rule.
+
+323
+00:17:12.531 --> 00:17:14.695
+Far above the floor: little protection.
+
+324
+00:17:14.695 --> 00:17:16.638
+And our numbers are right under it.
+
+325
+00:17:17.258 --> 00:17:18.120
+Your turn first.
+
+326
+00:17:18.120 --> 00:17:22.215
+Have a go with these numbers, then press play and we will check it together.
+
+327
+00:17:25.335 --> 00:17:26.798
+Right, here's how I'd work it.
+
+328
+00:17:27.618 --> 00:17:31.661
+First, Statement 1: a busted convertible is a credit instrument.
+
+329
+00:17:31.661 --> 00:17:32.167
+Correct.
+
+330
+00:17:32.787 --> 00:17:36.741
+Then, Statement 2: Bond Z trades far above its straight value,
+
+331
+00:17:36.741 --> 00:17:40.377
+so the shares can fall a long way before the floor helps.
+
+332
+00:17:40.377 --> 00:17:41.014
+Incorrect.
+
+333
+00:17:42.184 --> 00:17:43.418
+Which one would you pick?
+
+334
+00:17:43.418 --> 00:17:45.046
+Let us check each option in turn.
+
+335
+00:17:46.866 --> 00:17:50.429
+A is correct because Bond X behaves like a straight bond,
+
+336
+00:17:50.429 --> 00:17:55.242
+while Bond Z sits far above its floor and offers little near-term protection.
+
+337
+00:17:55.862 --> 00:17:58.651
+B is incorrect because Statement 2 is wrong:
+
+338
+00:17:58.651 --> 00:18:02.897
+a deep in-the-money convertible falls almost as much as the shares.
+
+339
+00:18:03.517 --> 00:18:06.053
+C is incorrect because Statement 2 is wrong.
+
+340
+00:18:06.673 --> 00:18:07.931
+So the answer is A.
+
+341
+00:18:08.551 --> 00:18:11.943
+Remember it: Shares high: it’s the shares, with the shares’ risk.
+
+342
+00:18:12.563 --> 00:18:13.922
+Time: 30 seconds.
+
+343
+00:18:14.542 --> 00:18:15.443
+Still unsure?
+
+344
+00:18:15.443 --> 00:18:20.849
+Rewatch the embedded options lesson on convertible vs straight bond vs shares.
+
+345
+00:18:22.619 --> 00:18:23.405
+That's case 2.
+
+346
+00:18:23.405 --> 00:18:25.259
+Check your answers against these.
+
+347
+00:18:25.879 --> 00:18:27.408
+Here is what this case trained.
+
+348
+00:18:29.578 --> 00:18:31.134
+Shares low: it’s a bond.
+
+349
+00:18:31.134 --> 00:18:33.986
+Rates and credit drive a busted convertible.
+
+350
+00:18:34.606 --> 00:18:36.339
+Shares high: it’s the shares.
+
+351
+00:18:36.339 --> 00:18:38.193
+It tracks its conversion value.
+
+352
+00:18:38.813 --> 00:18:40.424
+In between: a bit of both.
+
+353
+00:18:40.424 --> 00:18:41.416
+The hybrid zone.
+
+354
+00:18:42.036 --> 00:18:43.669
+Safer, but you pay for it.
+
+355
+00:18:43.669 --> 00:18:46.370
+Less downside, less upside than the shares.
+
+356
+00:18:46.990 --> 00:18:50.952
+Next: the end-of-topic exam for bonds with embedded options.

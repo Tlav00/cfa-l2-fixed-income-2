@@ -29,3 +29,5 @@ eo-x02
 eo-x03
 eo-x05
 eo-x06
+eo-x07
+eo-x08

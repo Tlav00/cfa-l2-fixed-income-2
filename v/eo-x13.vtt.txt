@@ -1,0 +1,1441 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:04.117
+Bonds with Embedded Options, LOS 13: exam cases.
+
+2
+00:00:04.737 --> 00:00:09.207
+The LOS: calculate the value of a capped or floored floating-rate bond.
+
+3
+00:00:09.827 --> 00:00:13.997
+In plain words: a floater pays the one-year rate set at each node,
+
+4
+00:00:13.997 --> 00:00:16.588
+so on its own it is worth par everywhere.
+
+5
+00:00:16.588 --> 00:00:19.557
+A cap stops the coupon rising above a set rate:
+
+6
+00:00:19.557 --> 00:00:22.842
+that is the issuer’s option, so it takes value away.
+
+7
+00:00:22.842 --> 00:00:25.496
+A floor stops it falling below a set rate:
+
+8
+00:00:25.496 --> 00:00:28.529
+that is the investor’s option, so it adds value.
+
+9
+00:00:29.149 --> 00:00:33.832
+First, the toolkit: every formula and rule you need, with memory tricks.
+
+10
+00:00:33.832 --> 00:00:38.581
+Then 2 full exam cases, four questions each, laid out like the real exam.
+
+11
+00:00:38.581 --> 00:00:43.460
+Do each case at exam pace, then I'll show you how to tackle every question.
+
+12
+00:00:45.430 --> 00:00:46.161
+Node value.
+
+13
+00:00:46.161 --> 00:00:48.951
+Coupon = the node rate, capped or floored.
+
+14
+00:00:48.951 --> 00:00:50.679
+Discount at the node rate.
+
+15
+00:00:51.299 --> 00:00:52.143
+Capped floater.
+
+16
+00:00:52.143 --> 00:00:53.495
+The cap is the issuer’s.
+
+17
+00:00:54.115 --> 00:00:55.102
+Floored floater.
+
+18
+00:00:55.102 --> 00:00:56.831
+The floor is the investor’s.
+
+19
+00:00:56.831 --> 00:00:57.942
+A collar has both.
+
+20
+00:00:59.112 --> 00:01:00.975
+Cap or floor the coupon only.
+
+21
+00:01:00.975 --> 00:01:03.481
+Always discount at the node’s own rate.
+
+22
+00:01:03.481 --> 00:01:06.950
+To remember it: Cap the coupon, not the discount rate.
+
+23
+00:01:07.570 --> 00:01:11.300
+Check every node, today included: the first coupon is set now.
+
+24
+00:01:11.300 --> 00:01:13.286
+To remember it: Today counts too.
+
+25
+00:01:13.906 --> 00:01:19.027
+Wherever the coupon is not capped or floored, a node is worth exactly 100.
+
+26
+00:01:19.027 --> 00:01:21.241
+To remember it: Plain node: 100.
+
+27
+00:01:21.861 --> 00:01:25.416
+More volatility makes both caps and floors worth more:
+
+28
+00:01:25.416 --> 00:01:28.313
+capped floaters fall, floored floaters rise.
+
+29
+00:01:28.313 --> 00:01:31.934
+To remember it: σ up: cap hurts more, floor helps more.
+
+30
+00:01:33.104 --> 00:01:36.256
+When it says “the value at the node with the highest rate”:
+
+31
+00:01:36.256 --> 00:01:38.553
+Capped coupon, discounted at the node rate.
+
+32
+00:01:39.173 --> 00:01:42.682
+When it says “the value of the cap”: 100 minus the capped floater.
+
+33
+00:01:43.302 --> 00:01:45.732
+When it says “the value of the floored floater”:
+
+34
+00:01:45.732 --> 00:01:47.960
+Check each node and today against the floor.
+
+35
+00:01:48.580 --> 00:01:51.874
+When it says “a collared floater”: 100 − cap + floor.
+
+36
+00:01:53.044 --> 00:01:57.621
+LOS 6: the same backward induction, with the coupon set at each node.
+
+37
+00:01:58.241 --> 00:02:03.283
+LOS 2: cap and floor are options, added or taken away like a put or a call.
+
+38
+00:02:03.903 --> 00:02:07.470
+LOS 4: volatility raises every option’s value.
+
+39
+00:02:08.090 --> 00:02:13.287
+LOS 9: a plain floater’s duration is about the time to its next reset.
+
+40
+00:02:14.457 --> 00:02:15.992
+Case 1: Mortimer Bank.
+
+41
+00:02:15.992 --> 00:02:19.971
+Questions 1 to 4, twelve points, 12 minutes at exam pace.
+
+42
+00:02:20.591 --> 00:02:23.558
+Read the four questions first, so you know what to hunt for.
+
+43
+00:02:24.178 --> 00:02:27.803
+Then read the case once, marking the numbers each question needs.
+
+44
+00:02:28.423 --> 00:02:30.326
+Budget 3 minutes a question.
+
+45
+00:02:30.326 --> 00:02:35.014
+A long calculation can take 4; a concept question should take 1 or 2.
+
+46
+00:02:35.634 --> 00:02:36.955
+Stuck after 4 minutes?
+
+47
+00:02:36.955 --> 00:02:38.998
+Pick your best answer and move on.
+
+48
+00:02:38.998 --> 00:02:41.340
+There is no penalty for a wrong answer.
+
+49
+00:02:42.510 --> 00:02:43.574
+Mortimer Bank.
+
+50
+00:02:43.574 --> 00:02:48.058
+A Ballard Homes floater with a 3.75% cap: a node at year 2,
+
+51
+00:02:48.058 --> 00:02:52.237
+a node at year 1, the whole bond, and who owns the cap.
+
+52
+00:02:52.857 --> 00:02:54.208
+Read the whole case now.
+
+53
+00:02:54.208 --> 00:02:56.910
+Pause the video if you need longer on this page.
+
+54
+00:02:59.580 --> 00:03:00.973
+And the four questions.
+
+55
+00:03:00.973 --> 00:03:04.366
+Do them now, at exam pace: about 12 minutes for the set.
+
+56
+00:03:05.536 --> 00:03:09.142
+Here is the whole case and all four questions on one screen.
+
+57
+00:03:09.142 --> 00:03:11.847
+Pause the video now and do them at exam pace.
+
+58
+00:03:11.847 --> 00:03:15.874
+Write down your answers, and how sure you are, before you carry on.
+
+59
+00:03:20.494 --> 00:03:20.766
+Done?
+
+60
+00:03:20.766 --> 00:03:24.357
+Let's go through it together, the way you'd tackle it in the exam.
+
+61
+00:03:25.827 --> 00:03:27.493
+Let's read the case together.
+
+62
+00:03:27.493 --> 00:03:31.112
+As we go, I'll mark what matters, and which question it is for.
+
+63
+00:03:32.132 --> 00:03:36.082
+Paragraph 1: a floater with a 3.75% cap.
+
+64
+00:03:37.002 --> 00:03:38.900
+Exhibit 1: the tree.
+
+65
+00:03:38.900 --> 00:03:41.463
+Mark the rates above 3.75%.
+
+66
+00:03:42.383 --> 00:03:43.268
+Paragraph 4.
+
+67
+00:03:43.268 --> 00:03:46.071
+Mark: an option held by Ballard Homes.
+
+68
+00:03:46.071 --> 00:03:47.767
+That is for Question 4.
+
+69
+00:03:48.687 --> 00:03:49.503
+Paragraph 5.
+
+70
+00:03:49.503 --> 00:03:51.270
+Mark: would be worth more.
+
+71
+00:03:51.270 --> 00:03:52.834
+That is for Question 4.
+
+72
+00:03:53.754 --> 00:03:55.410
+That is everything we need.
+
+73
+00:03:55.410 --> 00:03:57.005
+Now, question by question.
+
+74
+00:03:58.575 --> 00:03:59.546
+Question 1.
+
+75
+00:03:59.546 --> 00:04:03.961
+The value of the capped floater at the year-2 node
+
+76
+00:04:03.961 --> 00:04:08.110
+with the highest rate is closest to: A, 100.00.
+
+77
+00:04:08.110 --> 00:04:08.904
+B, 98.04.
+
+78
+00:04:08.904 --> 00:04:09.610
+C, 1.96.
+
+79
+00:04:10.230 --> 00:04:12.409
+So what is it really asking?
+
+80
+00:04:12.409 --> 00:04:14.742
+The coupon is capped at 3.75%.
+
+81
+00:04:14.742 --> 00:04:16.765
+Discount at the node rate.
+
+82
+00:04:17.385 --> 00:04:18.444
+Where do we look?
+
+83
+00:04:18.444 --> 00:04:20.063
+Exhibit 1 and paragraph 1.
+
+84
+00:04:20.683 --> 00:04:22.152
+So, the numbers we need.
+
+85
+00:04:22.772 --> 00:04:26.654
+Top year-2 rate: 5.8263%, from Exhibit 1.
+
+86
+00:04:27.274 --> 00:04:30.583
+Cap: 3.75%, from paragraph 1.
+
+87
+00:04:31.753 --> 00:04:32.821
+The formula.
+
+88
+00:04:32.821 --> 00:04:35.846
+V = (100 + min(r, cap)) ÷ (1 + r).
+
+89
+00:04:35.846 --> 00:04:38.961
+And our numbers are right under it.
+
+90
+00:04:39.581 --> 00:04:40.443
+Your turn first.
+
+91
+00:04:40.443 --> 00:04:44.537
+Have a go with these numbers, then press play and we will check it together.
+
+92
+00:04:47.657 --> 00:04:49.121
+Right, here's how I'd work it.
+
+93
+00:04:49.941 --> 00:04:57.109
+First, the node rate, 5.8263%, is above the cap, so the year-3 coupon is 3.75.
+
+94
+00:04:57.729 --> 00:05:05.290
+Then, (100 + 3.75) ÷ 1.058263 = 98.04
+
+95
+00:05:06.460 --> 00:05:07.694
+Which one would you pick?
+
+96
+00:05:07.694 --> 00:05:09.323
+Let us check each option in turn.
+
+97
+00:05:11.143 --> 00:05:14.066
+A is incorrect because 100 ignores the cap:
+
+98
+00:05:14.066 --> 00:05:17.261
+a coupon at the node rate is worth exactly 100.
+
+99
+00:05:17.881 --> 00:05:23.638
+B is correct because the capped coupon, discounted at the node rate, gives 98.04.
+
+100
+00:05:24.258 --> 00:05:29.899
+C is incorrect because 1.96 is the cap’s value at that node, not the bond’s.
+
+101
+00:05:30.519 --> 00:05:31.823
+So the answer is B.
+
+102
+00:05:32.443 --> 00:05:35.266
+Remember it: Cap the coupon, not the discount rate.
+
+103
+00:05:35.886 --> 00:05:37.245
+Time: 30 seconds.
+
+104
+00:05:39.015 --> 00:05:40.113
+Question 2.
+
+105
+00:05:40.113 --> 00:05:48.195
+The value of the capped floater at the upper year-1 node is closest to: A, 98.98.
+
+106
+00:05:48.195 --> 00:05:49.093
+B, 98.77.
+
+107
+00:05:49.093 --> 00:05:50.091
+C, 100.00.
+
+108
+00:05:50.711 --> 00:05:52.393
+So what is it really asking?
+
+109
+00:05:52.393 --> 00:05:54.495
+The rate here is above the cap too.
+
+110
+00:05:54.495 --> 00:05:56.177
+Use the year-2 values ahead.
+
+111
+00:05:56.797 --> 00:05:57.856
+Where do we look?
+
+112
+00:05:57.856 --> 00:05:58.480
+Exhibit 1.
+
+113
+00:05:59.100 --> 00:06:00.568
+So, the numbers we need.
+
+114
+00:06:01.188 --> 00:06:04.958
+Upper year-1 rate: 3.9762%, from Exhibit 1.
+
+115
+00:06:05.578 --> 00:06:11.056
+Year-2 values: 98.0380, 99.8503, from Question 1.
+
+116
+00:06:12.226 --> 00:06:13.446
+The formula.
+
+117
+00:06:13.446 --> 00:06:18.224
+V = [(V H + V L ) ÷ 2 + min(r, cap)] ÷ (1 + r).
+
+118
+00:06:18.224 --> 00:06:21.782
+And our numbers are right under it.
+
+119
+00:06:22.402 --> 00:06:23.264
+Your turn first.
+
+120
+00:06:23.264 --> 00:06:27.358
+Have a go with these numbers, then press play and we will check it together.
+
+121
+00:06:30.478 --> 00:06:31.942
+Right, here's how I'd work it.
+
+122
+00:06:32.762 --> 00:06:44.603
+First, Year 2 ahead: 98.0380 and, for the middle node, 103.75 ÷ 1.039055 = 99.8503.
+
+123
+00:06:45.223 --> 00:07:01.753
+Then, 3.9762% is above 3.75%: [(98.0380 + 99.8503) ÷ 2 + 3.75] ÷ 1.039762 = 98.77
+
+124
+00:07:02.923 --> 00:07:04.157
+Which one would you pick?
+
+125
+00:07:04.157 --> 00:07:05.786
+Let us check each option in turn.
+
+126
+00:07:07.606 --> 00:07:13.765
+A is incorrect because 98.98 pays the uncapped 3.9762% at this node.
+
+127
+00:07:14.385 --> 00:07:21.616
+B is correct because the coupon is capped at 3.75% here too, giving 98.77.
+
+128
+00:07:22.236 --> 00:07:27.514
+C is incorrect because the node is below 100 whenever the cap bites now or later.
+
+129
+00:07:28.134 --> 00:07:29.438
+So the answer is B.
+
+130
+00:07:30.058 --> 00:07:32.178
+Remember it: Check the cap at every node.
+
+131
+00:07:32.798 --> 00:07:34.107
+Time: about a minute.
+
+132
+00:07:35.877 --> 00:07:37.076
+Question 3.
+
+133
+00:07:37.076 --> 00:07:43.946
+The value of the capped floater today is closest to: A, 100.00.
+
+134
+00:07:43.946 --> 00:07:44.927
+B, 99.47.
+
+135
+00:07:44.927 --> 00:07:45.908
+C, 99.36.
+
+136
+00:07:46.528 --> 00:07:48.208
+So what is it really asking?
+
+137
+00:07:48.208 --> 00:07:50.008
+Lower year-1 node, then today.
+
+138
+00:07:50.628 --> 00:07:51.688
+Where do we look?
+
+139
+00:07:51.688 --> 00:07:52.311
+Exhibit 1.
+
+140
+00:07:52.931 --> 00:07:54.400
+So, the numbers we need.
+
+141
+00:07:55.020 --> 00:07:58.999
+Lower year-1 rate: 2.6653%, from Exhibit 1.
+
+142
+00:07:59.619 --> 00:08:02.401
+Today: 2.30%, from Exhibit 1.
+
+143
+00:08:03.571 --> 00:08:04.782
+The formula.
+
+144
+00:08:04.782 --> 00:08:09.019
+V = [(V H + V L ) ÷ 2 + coupon] ÷ (1 + r).
+
+145
+00:08:09.019 --> 00:08:12.551
+And our numbers are right under it.
+
+146
+00:08:13.171 --> 00:08:14.033
+Your turn first.
+
+147
+00:08:14.033 --> 00:08:18.128
+Have a go with these numbers, then press play and we will check it together.
+
+148
+00:08:21.248 --> 00:08:22.711
+Right, here's how I'd work it.
+
+149
+00:08:23.531 --> 00:08:31.425
+First, lower year-1 node: 2.6653% is below the cap:
+
+150
+00:08:31.425 --> 00:08:39.318
+[(99.8503 + 100) ÷ 2 + 2.6653] ÷ 1.026653 = 99.9271
+
+151
+00:08:39.938 --> 00:08:52.086
+Then, Today: [(98.7670 + 99.9271) ÷ 2 + 2.30] ÷ 1.023 = 99.36
+
+152
+00:08:53.256 --> 00:08:54.490
+Which one would you pick?
+
+153
+00:08:54.490 --> 00:08:56.118
+Let us check each option in turn.
+
+154
+00:08:57.938 --> 00:09:01.133
+A is incorrect because 100 is a floater with no cap.
+
+155
+00:09:01.753 --> 00:09:07.403
+B is incorrect because 99.47 misses the cap at the upper year-1 node.
+
+156
+00:09:08.023 --> 00:09:12.104
+C is correct because working back with the cap at
+
+157
+00:09:12.104 --> 00:09:16.101
+each node gives 99.36, so the cap is worth 0.64.
+
+158
+00:09:16.721 --> 00:09:17.992
+So the answer is C.
+
+159
+00:09:18.612 --> 00:09:21.241
+Remember it: Capped = 100 − cap.
+
+160
+00:09:21.861 --> 00:09:23.170
+Time: about a minute.
+
+161
+00:09:24.940 --> 00:09:25.743
+Question 4.
+
+162
+00:09:25.743 --> 00:09:28.445
+Which of Rao’s statements is correct?
+
+163
+00:09:28.445 --> 00:09:29.905
+A, Statement 1 only.
+
+164
+00:09:29.905 --> 00:09:31.365
+B, Statement 2 only.
+
+165
+00:09:31.365 --> 00:09:32.753
+C, Both statements.
+
+166
+00:09:33.373 --> 00:09:35.490
+So what is it really asking?
+
+167
+00:09:35.490 --> 00:09:38.590
+Who benefits when rates rise above 3.75%?
+
+168
+00:09:38.590 --> 00:09:41.615
+What does more volatility do to the cap?
+
+169
+00:09:42.235 --> 00:09:43.339
+Where do we look?
+
+170
+00:09:43.339 --> 00:09:44.573
+Paragraphs 4 and 5.
+
+171
+00:09:45.193 --> 00:09:46.661
+So, the numbers we need.
+
+172
+00:09:47.281 --> 00:09:52.537
+Statements: issuer owns the cap; worth more at 30%, from paragraphs 4 and 5.
+
+173
+00:09:53.707 --> 00:09:54.422
+The rule.
+
+174
+00:09:54.422 --> 00:09:56.727
+σ ↑: cap ↑, capped floater ↓.
+
+175
+00:09:56.727 --> 00:09:59.508
+And our numbers are right under it.
+
+176
+00:10:00.128 --> 00:10:00.990
+Your turn first.
+
+177
+00:10:00.990 --> 00:10:05.085
+Have a go with these numbers, then press play and we will check it together.
+
+178
+00:10:08.205 --> 00:10:09.668
+Right, here's how I'd work it.
+
+179
+00:10:10.488 --> 00:10:15.279
+First, Statement 1: the cap limits what Ballard pays, so it is Ballard’s option.
+
+180
+00:10:15.279 --> 00:10:15.758
+Correct.
+
+181
+00:10:16.378 --> 00:10:21.246
+Then, Statement 2: more volatility makes the cap worth more,
+
+182
+00:10:21.246 --> 00:10:24.735
+so the floater is worth less: 99.07 at 30%.
+
+183
+00:10:24.735 --> 00:10:25.546
+Incorrect.
+
+184
+00:10:26.716 --> 00:10:27.950
+Which one would you pick?
+
+185
+00:10:27.950 --> 00:10:29.578
+Let us check each option in turn.
+
+186
+00:10:31.398 --> 00:10:34.079
+A is correct because the cap protects the issuer,
+
+187
+00:10:34.079 --> 00:10:37.690
+and a wider tree makes it worth more, so the capped floater falls.
+
+188
+00:10:38.310 --> 00:10:42.907
+B is incorrect because Statement 2 is wrong: the capped floater would be worth less.
+
+189
+00:10:43.527 --> 00:10:46.062
+C is incorrect because Statement 2 is wrong.
+
+190
+00:10:46.682 --> 00:10:47.941
+So the answer is A.
+
+191
+00:10:48.561 --> 00:10:50.785
+Remember it: σ up: cap hurts more.
+
+192
+00:10:51.405 --> 00:10:52.764
+Time: 30 seconds.
+
+193
+00:10:53.384 --> 00:10:54.163
+Still unsure?
+
+194
+00:10:54.163 --> 00:10:58.180
+Rewatch the embedded options lesson on capped and floored floaters.
+
+195
+00:10:59.950 --> 00:11:00.737
+That's case 1.
+
+196
+00:11:00.737 --> 00:11:02.591
+Check your answers against these.
+
+197
+00:11:03.211 --> 00:11:04.740
+Here is what this case trained.
+
+198
+00:11:06.910 --> 00:11:09.025
+Case 2: Netherby Pension Fund.
+
+199
+00:11:09.025 --> 00:11:13.045
+Questions 5 to 8, twelve points, 12 minutes at exam pace.
+
+200
+00:11:13.665 --> 00:11:17.478
+Same routine: questions first, then the case, 3 minutes a question.
+
+201
+00:11:18.648 --> 00:11:20.328
+Netherby Pension Fund.
+
+202
+00:11:20.328 --> 00:11:24.071
+A Calder Rail floater with a 2.75% floor: a node,
+
+203
+00:11:24.071 --> 00:11:28.501
+the whole bond, a collar, and two statements about floors.
+
+204
+00:11:29.121 --> 00:11:30.472
+Read the whole case now.
+
+205
+00:11:30.472 --> 00:11:33.173
+Pause the video if you need longer on this page.
+
+206
+00:11:35.843 --> 00:11:37.237
+And the four questions.
+
+207
+00:11:37.237 --> 00:11:40.630
+Do them now, at exam pace: about 12 minutes for the set.
+
+208
+00:11:41.800 --> 00:11:45.406
+Here is the whole case and all four questions on one screen.
+
+209
+00:11:45.406 --> 00:11:48.111
+Pause the video now and do them at exam pace.
+
+210
+00:11:48.111 --> 00:11:52.138
+Write down your answers, and how sure you are, before you carry on.
+
+211
+00:11:56.758 --> 00:11:57.030
+Done?
+
+212
+00:11:57.030 --> 00:12:00.621
+Let's go through it together, the way you'd tackle it in the exam.
+
+213
+00:12:02.091 --> 00:12:03.757
+Let's read the case together.
+
+214
+00:12:03.757 --> 00:12:07.376
+As we go, I'll mark what matters, and which question it is for.
+
+215
+00:12:08.396 --> 00:12:12.367
+Paragraph 1: a floater with a 2.75% floor.
+
+216
+00:12:13.287 --> 00:12:15.957
+Paragraph 2: a capped version, for the collar.
+
+217
+00:12:16.877 --> 00:12:18.611
+Exhibit 1: the tree.
+
+218
+00:12:18.611 --> 00:12:22.512
+Mark the rates below 2.75%, and today’s rate.
+
+219
+00:12:23.432 --> 00:12:24.271
+Paragraph 4.
+
+220
+00:12:24.271 --> 00:12:26.929
+Mark: protects Netherby if rates fall.
+
+221
+00:12:26.929 --> 00:12:28.538
+That is for Question 8.
+
+222
+00:12:29.458 --> 00:12:30.356
+Paragraph 5.
+
+223
+00:12:30.356 --> 00:12:32.226
+Mark: worth at least 100.
+
+224
+00:12:32.226 --> 00:12:33.946
+That is for Question 8.
+
+225
+00:12:34.866 --> 00:12:36.522
+That is everything we need.
+
+226
+00:12:36.522 --> 00:12:38.118
+Now, question by question.
+
+227
+00:12:39.688 --> 00:12:40.729
+Question 5.
+
+228
+00:12:40.729 --> 00:12:45.086
+The value of the floored floater at the year-2
+
+229
+00:12:45.086 --> 00:12:49.916
+node with the lowest rate is closest to: A, 100.00.
+
+230
+00:12:49.916 --> 00:12:50.864
+B, 100.02.
+
+231
+00:12:50.864 --> 00:12:51.811
+C, 102.75.
+
+232
+00:12:52.431 --> 00:12:54.070
+So what is it really asking?
+
+233
+00:12:54.070 --> 00:12:55.709
+The rate is below the floor.
+
+234
+00:12:55.709 --> 00:12:58.285
+Floor the coupon; discount at the node rate.
+
+235
+00:12:58.905 --> 00:12:59.964
+Where do we look?
+
+236
+00:12:59.964 --> 00:13:01.584
+Exhibit 1 and paragraph 1.
+
+237
+00:13:02.204 --> 00:13:03.672
+So, the numbers we need.
+
+238
+00:13:04.292 --> 00:13:08.340
+Bottom year-2 rate: 2.7284%, from Exhibit 1.
+
+239
+00:13:08.960 --> 00:13:12.353
+Floor: 2.75%, from paragraph 1.
+
+240
+00:13:13.523 --> 00:13:14.605
+The formula.
+
+241
+00:13:14.605 --> 00:13:17.851
+V = (100 + max(r, floor)) ÷ (1 + r).
+
+242
+00:13:17.851 --> 00:13:21.007
+And our numbers are right under it.
+
+243
+00:13:21.627 --> 00:13:22.489
+Your turn first.
+
+244
+00:13:22.489 --> 00:13:26.583
+Have a go with these numbers, then press play and we will check it together.
+
+245
+00:13:29.703 --> 00:13:31.167
+Right, here's how I'd work it.
+
+246
+00:13:31.987 --> 00:13:39.840
+First, 2.7284% is below 2.75%, so the year-3 coupon is 2.75.
+
+247
+00:13:40.460 --> 00:13:47.807
+Then, 102.75 ÷ 1.027284 = 100.02
+
+248
+00:13:48.977 --> 00:13:50.211
+Which one would you pick?
+
+249
+00:13:50.211 --> 00:13:51.839
+Let us check each option in turn.
+
+250
+00:13:53.659 --> 00:13:56.536
+A is incorrect because 100 ignores the floor.
+
+251
+00:13:57.156 --> 00:14:02.865
+B is correct because the floored coupon, discounted at the node rate, gives 100.02.
+
+252
+00:14:03.485 --> 00:14:09.054
+C is incorrect because 102.75 is the cash flow, not discounted.
+
+253
+00:14:09.674 --> 00:14:10.978
+So the answer is B.
+
+254
+00:14:11.598 --> 00:14:14.505
+Remember it: Floor the coupon, not the discount rate.
+
+255
+00:14:15.125 --> 00:14:16.484
+Time: 30 seconds.
+
+256
+00:14:18.254 --> 00:14:19.423
+Question 6.
+
+257
+00:14:19.423 --> 00:14:26.224
+The value of the floored floater today is closest to: A, 100.74.
+
+258
+00:14:26.224 --> 00:14:27.287
+B, 100.76.
+
+259
+00:14:27.287 --> 00:14:28.349
+C, 100.00.
+
+260
+00:14:28.969 --> 00:14:30.579
+So what is it really asking?
+
+261
+00:14:30.579 --> 00:14:33.798
+Check the lower year-1 node and today against the floor.
+
+262
+00:14:34.418 --> 00:14:35.477
+Where do we look?
+
+263
+00:14:35.477 --> 00:14:36.101
+Exhibit 1.
+
+264
+00:14:36.721 --> 00:14:38.189
+So, the numbers we need.
+
+265
+00:14:38.809 --> 00:14:42.807
+Lower year-1 rate: 2.7107%, from Exhibit 1.
+
+266
+00:14:43.428 --> 00:14:45.621
+Today: 2.00%, from Exhibit 1.
+
+267
+00:14:46.791 --> 00:14:48.004
+The formula.
+
+268
+00:14:48.004 --> 00:14:52.957
+V = [(V H + V L ) ÷ 2 + max(r, floor)] ÷ (1 + r).
+
+269
+00:14:52.957 --> 00:14:56.496
+And our numbers are right under it.
+
+270
+00:14:57.116 --> 00:14:57.978
+Your turn first.
+
+271
+00:14:57.978 --> 00:15:02.073
+Have a go with these numbers, then press play and we will check it together.
+
+272
+00:15:05.193 --> 00:15:06.656
+Right, here's how I'd work it.
+
+273
+00:15:07.476 --> 00:15:14.897
+First, lower year-1 node: 2.7107% < 2.75%:
+
+274
+00:15:14.897 --> 00:15:23.909
+[(100 + 100.0210) ÷ 2 + 2.75] ÷ 1.027107 = 100.0485
+
+275
+00:15:24.529 --> 00:15:38.454
+Then, Today: 2.00% < 2.75%: [(100 + 100.0485) ÷ 2 + 2.75] ÷ 1.02 = 100.76
+
+276
+00:15:39.624 --> 00:15:40.858
+Which one would you pick?
+
+277
+00:15:40.858 --> 00:15:42.487
+Let us check each option in turn.
+
+278
+00:15:44.307 --> 00:15:47.294
+A is incorrect because 100.74 applies the
+
+279
+00:15:47.294 --> 00:15:50.573
+floor today but misses it at the later nodes.
+
+280
+00:15:51.193 --> 00:15:57.346
+B is correct because flooring the coupon at the lower nodes and today gives 100.76.
+
+281
+00:15:57.966 --> 00:16:01.513
+C is incorrect because 100 is a floater with no floor.
+
+282
+00:16:02.133 --> 00:16:03.436
+So the answer is B.
+
+283
+00:16:04.056 --> 00:16:05.771
+Remember it: Today counts too.
+
+284
+00:16:06.391 --> 00:16:07.700
+Time: about a minute.
+
+285
+00:16:09.470 --> 00:16:10.638
+Question 7.
+
+286
+00:16:10.638 --> 00:16:18.070
+Using your answer to the previous question, a Calder Rail floater with
+
+287
+00:16:18.070 --> 00:16:25.183
+both the 4% cap and the 2.75% floor is worth closest to: A, 100.50.
+
+288
+00:16:25.183 --> 00:16:26.245
+B, 101.02.
+
+289
+00:16:26.245 --> 00:16:27.201
+C, 99.74.
+
+290
+00:16:27.821 --> 00:16:29.864
+So what is it really asking?
+
+291
+00:16:29.864 --> 00:16:31.177
+100 − cap + floor.
+
+292
+00:16:31.797 --> 00:16:32.882
+Where do we look?
+
+293
+00:16:32.882 --> 00:16:34.604
+Paragraph 2 and Question 6.
+
+294
+00:16:35.224 --> 00:16:36.693
+So, the numbers we need.
+
+295
+00:16:37.313 --> 00:16:41.472
+Capped at 4%: 99.74, from paragraph 2.
+
+296
+00:16:42.092 --> 00:16:45.322
+Floored: 100.76, from Question 6.
+
+297
+00:16:46.492 --> 00:16:47.432
+The formula.
+
+298
+00:16:47.432 --> 00:16:50.252
+V collared = 100 − V cap + V floor .
+
+299
+00:16:50.252 --> 00:16:52.994
+And our numbers are right under it.
+
+300
+00:16:53.614 --> 00:16:54.476
+Your turn first.
+
+301
+00:16:54.476 --> 00:16:58.571
+Have a go with these numbers, then press play and we will check it together.
+
+302
+00:17:01.691 --> 00:17:03.154
+Right, here's how I'd work it.
+
+303
+00:17:03.974 --> 00:17:10.255
+First, cap = 100 − 99.74 = 0.26.
+
+304
+00:17:10.255 --> 00:17:15.750
+Floor = 100.76 − 100 = 0.76.
+
+305
+00:17:16.370 --> 00:17:22.526
+Then, 100 − 0.26 + 0.76 = 100.50
+
+306
+00:17:23.696 --> 00:17:24.930
+Which one would you pick?
+
+307
+00:17:24.930 --> 00:17:26.558
+Let us check each option in turn.
+
+308
+00:17:28.378 --> 00:17:31.336
+A is correct because the collar takes off the
+
+309
+00:17:31.336 --> 00:17:34.689
+issuer’s cap and adds the investor’s floor: 100.50.
+
+310
+00:17:35.309 --> 00:17:40.954
+B is incorrect because 101.02 adds the cap instead of subtracting it.
+
+311
+00:17:41.574 --> 00:17:45.716
+C is incorrect because 99.74 leaves out the floor.
+
+312
+00:17:46.336 --> 00:17:47.594
+So the answer is A.
+
+313
+00:17:48.214 --> 00:17:51.547
+Remember it: Collar = 100 − cap + floor.
+
+314
+00:17:52.167 --> 00:17:53.526
+Time: 30 seconds.
+
+315
+00:17:55.296 --> 00:17:56.102
+Question 8.
+
+316
+00:17:56.102 --> 00:17:58.889
+Which of Voss’s statements is correct?
+
+317
+00:17:58.889 --> 00:18:00.355
+A, Statement 1 only.
+
+318
+00:18:00.355 --> 00:18:01.822
+B, Statement 2 only.
+
+319
+00:18:01.822 --> 00:18:03.215
+C, Both statements.
+
+320
+00:18:03.835 --> 00:18:05.949
+So what is it really asking?
+
+321
+00:18:05.949 --> 00:18:09.045
+Who benefits when rates fall below 2.75%?
+
+322
+00:18:09.045 --> 00:18:11.688
+Can a floor ever cost the investor?
+
+323
+00:18:12.308 --> 00:18:13.412
+Where do we look?
+
+324
+00:18:13.412 --> 00:18:14.646
+Paragraphs 4 and 5.
+
+325
+00:18:15.266 --> 00:18:16.734
+So, the numbers we need.
+
+326
+00:18:17.354 --> 00:18:21.927
+Statements: floor protects; worth at least 100, from paragraphs 4 and 5.
+
+327
+00:18:23.097 --> 00:18:24.091
+The formula.
+
+328
+00:18:24.091 --> 00:18:27.405
+V floored = 100 + V floor , V floor ≥ 0.
+
+329
+00:18:27.405 --> 00:18:30.305
+And our numbers are right under it.
+
+330
+00:18:30.925 --> 00:18:31.787
+Your turn first.
+
+331
+00:18:31.787 --> 00:18:35.882
+Have a go with these numbers, then press play and we will check it together.
+
+332
+00:18:39.002 --> 00:18:40.465
+Right, here's how I'd work it.
+
+333
+00:18:41.285 --> 00:18:45.058
+First, Statement 1: the floor keeps the coupon up when rates fall.
+
+334
+00:18:45.058 --> 00:18:45.515
+Correct.
+
+335
+00:18:46.135 --> 00:18:50.940
+Then, Statement 2: the floor can only add value to a floater worth 100.
+
+336
+00:18:50.940 --> 00:18:51.481
+Correct.
+
+337
+00:18:52.651 --> 00:18:53.885
+Which one would you pick?
+
+338
+00:18:53.885 --> 00:18:55.513
+Let us check each option in turn.
+
+339
+00:18:57.333 --> 00:19:00.316
+A is incorrect because Statement 2 is also correct.
+
+340
+00:19:00.936 --> 00:19:04.020
+B is incorrect because Statement 1 is also correct.
+
+341
+00:19:04.640 --> 00:19:08.527
+C is correct because the floor is the investor’s protection against
+
+342
+00:19:08.527 --> 00:19:12.182
+falling rates, and an option can never be worth less than zero.
+
+343
+00:19:12.802 --> 00:19:14.073
+So the answer is C.
+
+344
+00:19:14.693 --> 00:19:17.082
+Remember it: Floor: the investor’s option.
+
+345
+00:19:17.702 --> 00:19:19.061
+Time: 30 seconds.
+
+346
+00:19:19.681 --> 00:19:20.460
+Still unsure?
+
+347
+00:19:20.460 --> 00:19:24.477
+Rewatch the embedded options lesson on capped and floored floaters.
+
+348
+00:19:26.247 --> 00:19:27.034
+That's case 2.
+
+349
+00:19:27.034 --> 00:19:28.888
+Check your answers against these.
+
+350
+00:19:29.508 --> 00:19:31.037
+Here is what this case trained.
+
+351
+00:19:33.207 --> 00:19:36.062
+Cap or floor the coupon, not the discount rate.
+
+352
+00:19:36.062 --> 00:19:38.248
+Discount every node at its own rate.
+
+353
+00:19:38.868 --> 00:19:41.072
+Check every node, today included.
+
+354
+00:19:41.072 --> 00:19:43.343
+Plain nodes are worth exactly 100.
+
+355
+00:19:43.963 --> 00:19:46.008
+Capped = 100 − cap.
+
+356
+00:19:46.008 --> 00:19:48.376
+Floored = 100 + floor.
+
+357
+00:19:48.376 --> 00:19:51.282
+Collar = 100 − cap + floor.
+
+358
+00:19:51.902 --> 00:19:54.613
+σ up: cap hurts more, floor helps more.
+
+359
+00:19:54.613 --> 00:19:56.976
+Both options gain from volatility.
+
+360
+00:19:57.596 --> 00:20:00.915
+Next: LOS 14, convertible bond features.

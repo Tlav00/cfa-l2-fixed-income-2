@@ -36,3 +36,5 @@ eo-x09
 eo-x10
 eo-x11
 eo-x12
+eo-x13
+eo-x14
